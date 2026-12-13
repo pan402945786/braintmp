@@ -1,0 +1,3196 @@
+{
+  "seed": 2874328652,
+  "scheduled": {
+    "method": "T",
+    "width": 8,
+    "parameters": 139,
+    "parametersFloat32Bytes": 556,
+    "serializedModelBytes": 3062,
+    "episodes": 10800,
+    "work": 68854254,
+    "trainMs": 675.9387999999017,
+    "evaluation": {
+      "loss": 0.0007931392678992039,
+      "accuracy": 1,
+      "delayedAccuracy": 1,
+      "delayedLoss": 0.000754482214857679
+    },
+    "structure": [
+      {
+        "epoch": 8,
+        "episodes": 480,
+        "work": 7,
+        "widthBefore": 2,
+        "widthAfter": 3,
+        "grow": true,
+        "paused": false,
+        "atTarget": false,
+        "events": [
+          "grow"
+        ],
+        "proposal": "schedule",
+        "loss": 0.6614065393944311,
+        "delayedLoss": null,
+        "delayedAccuracy": null
+      },
+      {
+        "epoch": 29,
+        "episodes": 1740,
+        "work": 7,
+        "widthBefore": 3,
+        "widthAfter": 4,
+        "grow": true,
+        "paused": false,
+        "atTarget": false,
+        "events": [
+          "grow"
+        ],
+        "proposal": "schedule",
+        "loss": 0.432193484291909,
+        "delayedLoss": null,
+        "delayedAccuracy": null
+      },
+      {
+        "epoch": 60,
+        "episodes": 3600,
+        "work": 7,
+        "widthBefore": 4,
+        "widthAfter": 5,
+        "grow": true,
+        "paused": false,
+        "atTarget": false,
+        "events": [
+          "grow"
+        ],
+        "proposal": "schedule",
+        "loss": 0.005717467962247189,
+        "delayedLoss": null,
+        "delayedAccuracy": null
+      },
+      {
+        "epoch": 72,
+        "episodes": 4320,
+        "work": 7,
+        "widthBefore": 5,
+        "widthAfter": 6,
+        "grow": true,
+        "paused": false,
+        "atTarget": false,
+        "events": [
+          "grow"
+        ],
+        "proposal": "schedule",
+        "loss": 0.0035339619446661578,
+        "delayedLoss": null,
+        "delayedAccuracy": null
+      },
+      {
+        "epoch": 82,
+        "episodes": 4920,
+        "work": 7,
+        "widthBefore": 6,
+        "widthAfter": 7,
+        "grow": true,
+        "paused": false,
+        "atTarget": false,
+        "events": [
+          "grow"
+        ],
+        "proposal": "schedule",
+        "loss": 0.002607686513668724,
+        "delayedLoss": null,
+        "delayedAccuracy": null
+      },
+      {
+        "epoch": 95,
+        "episodes": 5700,
+        "work": 7,
+        "widthBefore": 7,
+        "widthAfter": 8,
+        "grow": true,
+        "paused": false,
+        "atTarget": false,
+        "events": [
+          "grow"
+        ],
+        "proposal": "schedule",
+        "loss": 0.0019185348163606657,
+        "delayedLoss": null,
+        "delayedAccuracy": null
+      }
+    ],
+    "history": [
+      {
+        "epoch": 1,
+        "episodes": 60,
+        "work": 96127,
+        "width": 2,
+        "loss": 1.0651637882163867,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.6091708953936981,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 1.0582048526366485,
+          "accuracy": 0.4666666666666667,
+          "delayedAccuracy": 0.4727272727272727,
+          "delayedLoss": 1.0570711557405712
+        }
+      },
+      {
+        "epoch": 2,
+        "episodes": 120,
+        "work": 192254,
+        "width": 2,
+        "loss": 1.0574730533259016,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.6021039341245162,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 1.055276578756101,
+          "accuracy": 0.4666666666666667,
+          "delayedAccuracy": 0.4727272727272727,
+          "delayedLoss": 1.0567502814499392
+        }
+      },
+      {
+        "epoch": 3,
+        "episodes": 180,
+        "work": 288381,
+        "width": 2,
+        "loss": 1.0539597183859706,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.6521633837916078,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 1.0510811995913745,
+          "accuracy": 0.4666666666666667,
+          "delayedAccuracy": 0.4727272727272727,
+          "delayedLoss": 1.055867041646071
+        }
+      },
+      {
+        "epoch": 4,
+        "episodes": 240,
+        "work": 384508,
+        "width": 2,
+        "loss": 1.048334090842023,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.8308568372356767,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 1.0432522589049662,
+          "accuracy": 0.4666666666666667,
+          "delayedAccuracy": 0.4727272727272727,
+          "delayedLoss": 1.0524878455008062
+        }
+      },
+      {
+        "epoch": 5,
+        "episodes": 300,
+        "work": 480635,
+        "width": 2,
+        "loss": 1.0192942593205065,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 6.323620911238883,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 0.7907669861058231,
+          "accuracy": 0.64,
+          "delayedAccuracy": 0.6436363636363637,
+          "delayedLoss": 0.787925706878777
+        }
+      },
+      {
+        "epoch": 6,
+        "episodes": 360,
+        "work": 576762,
+        "width": 2,
+        "loss": 0.6892660818559001,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 2.142192395253045,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 0.6311372218688573,
+          "accuracy": 0.6820833333333334,
+          "delayedAccuracy": 0.6559090909090909,
+          "delayedLoss": 0.6341649401156496
+        }
+      },
+      {
+        "epoch": 7,
+        "episodes": 420,
+        "work": 672889,
+        "width": 2,
+        "loss": 0.6519046927360843,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 2.136292602878763,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 0.6221307955575958,
+          "accuracy": 0.6591666666666667,
+          "delayedAccuracy": 0.6459090909090909,
+          "delayedLoss": 0.6291066445063558
+        }
+      },
+      {
+        "epoch": 8,
+        "episodes": 480,
+        "work": 769030,
+        "width": 3,
+        "loss": 0.6614065393944311,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 1.9810209230312563,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 0.6572724919176661,
+          "accuracy": 0.6683333333333333,
+          "delayedAccuracy": 0.6563636363636364,
+          "delayedLoss": 0.667030364393829
+        }
+      },
+      {
+        "epoch": 9,
+        "episodes": 540,
+        "work": 917357,
+        "width": 3,
+        "loss": 0.6315991529011743,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 1.9275943784188267,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 0.6477681177596819,
+          "accuracy": 0.6825,
+          "delayedAccuracy": 0.6536363636363637,
+          "delayedLoss": 0.6717797632323436
+        }
+      },
+      {
+        "epoch": 10,
+        "episodes": 600,
+        "work": 1065684,
+        "width": 3,
+        "loss": 0.6425572854076715,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 1.7982587283057856,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 0.6255192989072585,
+          "accuracy": 0.6904166666666667,
+          "delayedAccuracy": 0.6622727272727272,
+          "delayedLoss": 0.6459411241041525
+        }
+      },
+      {
+        "epoch": 11,
+        "episodes": 660,
+        "work": 1214011,
+        "width": 3,
+        "loss": 0.6100759836707873,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 1.883659092831985,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 0.5454683349011404,
+          "accuracy": 0.6920833333333334,
+          "delayedAccuracy": 0.6640909090909091,
+          "delayedLoss": 0.5634803645401539
+        }
+      },
+      {
+        "epoch": 12,
+        "episodes": 720,
+        "work": 1362338,
+        "width": 3,
+        "loss": 0.6277247225328847,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 1.61420204666983,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 0.5710328396829571,
+          "accuracy": 0.6933333333333334,
+          "delayedAccuracy": 0.6654545454545454,
+          "delayedLoss": 0.5912844060314548
+        }
+      },
+      {
+        "epoch": 13,
+        "episodes": 780,
+        "work": 1510665,
+        "width": 3,
+        "loss": 0.6261817111102659,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 1.376270074284226,
+        "saturation": 0,
+        "evaluation": {
+          "loss": 0.5222501463502885,
+          "accuracy": 0.67375,
+          "delayedAccuracy": 0.644090909090909,
+          "delayedLoss": 0.5331455286684066
+        }
+      },
+      {
+        "epoch": 14,
+        "episodes": 840,
+        "work": 1658992,
+        "width": 3,
+        "loss": 0.5644692298896602,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.3376147079761066,
+        "saturation": 0.08333333333333333,
+        "evaluation": {
+          "loss": 0.5054278531693236,
+          "accuracy": 0.6841666666666667,
+          "delayedAccuracy": 0.6554545454545454,
+          "delayedLoss": 0.5105196045798275
+        }
+      },
+      {
+        "epoch": 15,
+        "episodes": 900,
+        "work": 1807319,
+        "width": 3,
+        "loss": 0.50236120285422,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.26559372719427754,
+        "saturation": 0.16666666666666666,
+        "evaluation": {
+          "loss": 0.4998028055910521,
+          "accuracy": 0.685,
+          "delayedAccuracy": 0.6563636363636364,
+          "delayedLoss": 0.5058286138907694
+        }
+      },
+      {
+        "epoch": 16,
+        "episodes": 960,
+        "work": 1955646,
+        "width": 3,
+        "loss": 0.49862067729877363,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.24173502219773016,
+        "saturation": 0.25,
+        "evaluation": {
+          "loss": 0.4963447191377986,
+          "accuracy": 0.6979166666666666,
+          "delayedAccuracy": 0.6704545454545454,
+          "delayedLoss": 0.503303963777139
+        }
+      },
+      {
+        "epoch": 17,
+        "episodes": 1020,
+        "work": 2103973,
+        "width": 3,
+        "loss": 0.49431862210067795,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.2591562560417944,
+        "saturation": 0.25,
+        "evaluation": {
+          "loss": 0.4918644458419377,
+          "accuracy": 0.71375,
+          "delayedAccuracy": 0.6877272727272727,
+          "delayedLoss": 0.5009070415707878
+        }
+      },
+      {
+        "epoch": 18,
+        "episodes": 1080,
+        "work": 2252300,
+        "width": 3,
+        "loss": 0.4898335353337794,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.28804514279300153,
+        "saturation": 0.25,
+        "evaluation": {
+          "loss": 0.4864189652323899,
+          "accuracy": 0.72875,
+          "delayedAccuracy": 0.7040909090909091,
+          "delayedLoss": 0.4980234325336217
+        }
+      },
+      {
+        "epoch": 19,
+        "episodes": 1140,
+        "work": 2400627,
+        "width": 3,
+        "loss": 0.48315043265463414,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.3593184785958762,
+        "saturation": 0.25,
+        "evaluation": {
+          "loss": 0.47921385376030157,
+          "accuracy": 0.72625,
+          "delayedAccuracy": 0.7013636363636364,
+          "delayedLoss": 0.494480696171542
+        }
+      },
+      {
+        "epoch": 20,
+        "episodes": 1200,
+        "work": 2548954,
+        "width": 3,
+        "loss": 0.47585767447869926,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.4498266621944774,
+        "saturation": 0.25,
+        "evaluation": {
+          "loss": 0.4711010743347625,
+          "accuracy": 0.7195833333333334,
+          "delayedAccuracy": 0.6940909090909091,
+          "delayedLoss": 0.48999189090012113
+        }
+      },
+      {
+        "epoch": 21,
+        "episodes": 1260,
+        "work": 2697281,
+        "width": 3,
+        "loss": 0.4673747622283394,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.562369291265712,
+        "saturation": 0.2222222222222222,
+        "evaluation": {
+          "loss": 0.46255608749782356,
+          "accuracy": 0.7120833333333333,
+          "delayedAccuracy": 0.6859090909090909,
+          "delayedLoss": 0.4847508212013091
+        }
+      },
+      {
+        "epoch": 22,
+        "episodes": 1320,
+        "work": 2845608,
+        "width": 3,
+        "loss": 0.4590882925475089,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.6888918346320899,
+        "saturation": 0.16666666666666666,
+        "evaluation": {
+          "loss": 0.45436487528116337,
+          "accuracy": 0.705,
+          "delayedAccuracy": 0.6781818181818182,
+          "delayedLoss": 0.4791267120824246
+        }
+      },
+      {
+        "epoch": 23,
+        "episodes": 1380,
+        "work": 2993935,
+        "width": 3,
+        "loss": 0.4517329120791424,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.8227812576817954,
+        "saturation": 0.1388888888888889,
+        "evaluation": {
+          "loss": 0.4472528514371707,
+          "accuracy": 0.7079166666666666,
+          "delayedAccuracy": 0.6813636363636364,
+          "delayedLoss": 0.4739290579377257
+        }
+      },
+      {
+        "epoch": 24,
+        "episodes": 1440,
+        "work": 3142262,
+        "width": 3,
+        "loss": 0.4454711899764115,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.9627167000622784,
+        "saturation": 0.16666666666666666,
+        "evaluation": {
+          "loss": 0.4417674323957404,
+          "accuracy": 0.7079166666666666,
+          "delayedAccuracy": 0.6813636363636364,
+          "delayedLoss": 0.46988327984885
+        }
+      },
+      {
+        "epoch": 25,
+        "episodes": 1500,
+        "work": 3290589,
+        "width": 3,
+        "loss": 0.44055583067966897,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 1.118241689853046,
+        "saturation": 0.16666666666666666,
+        "evaluation": {
+          "loss": 0.43737220436874774,
+          "accuracy": 0.7129166666666666,
+          "delayedAccuracy": 0.6868181818181818,
+          "delayedLoss": 0.46667364903164926
+        }
+      },
+      {
+        "epoch": 26,
+        "episodes": 1560,
+        "work": 3438916,
+        "width": 3,
+        "loss": 0.436251295098893,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 1.280253095646498,
+        "saturation": 0.16666666666666666,
+        "evaluation": {
+          "loss": 0.43360934241812155,
+          "accuracy": 0.7154166666666667,
+          "delayedAccuracy": 0.6895454545454546,
+          "delayedLoss": 0.46380622692117346
+        }
+      },
+      {
+        "epoch": 27,
+        "episodes": 1620,
+        "work": 3587243,
+        "width": 3,
+        "loss": 0.4327753514600435,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 1.475459763779664,
+        "saturation": 0.16666666666666666,
+        "evaluation": {
+          "loss": 0.4308946556946415,
+          "accuracy": 0.7216666666666667,
+          "delayedAccuracy": 0.6963636363636364,
+          "delayedLoss": 0.46187950667028194
+        }
+      },
+      {
+        "epoch": 28,
+        "episodes": 1680,
+        "work": 3735570,
+        "width": 3,
+        "loss": 0.48194190656828156,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 1.7607054569777234,
+        "saturation": 0.4444444444444444,
+        "evaluation": {
+          "loss": 0.4348126873440594,
+          "accuracy": 0.7166666666666667,
+          "delayedAccuracy": 0.6909090909090909,
+          "delayedLoss": 0.4655447259570672
+        }
+      },
+      {
+        "epoch": 29,
+        "episodes": 1740,
+        "work": 3883913,
+        "width": 4,
+        "loss": 0.432193484291909,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 1.9644485337328241,
+        "saturation": 0.5,
+        "evaluation": {
+          "loss": 0.4289957747298297,
+          "accuracy": 0.7158333333333333,
+          "delayedAccuracy": 0.69,
+          "delayedLoss": 0.46033870696983276
+        }
+      },
+      {
+        "epoch": 30,
+        "episodes": 1800,
+        "work": 4093080,
+        "width": 4,
+        "loss": 0.4270581476222451,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 2.1884313072918338,
+        "saturation": 0.4166666666666667,
+        "evaluation": {
+          "loss": 0.42592255948839863,
+          "accuracy": 0.71625,
+          "delayedAccuracy": 0.6904545454545454,
+          "delayedLoss": 0.45806148868232693
+        }
+      },
+      {
+        "epoch": 31,
+        "episodes": 1860,
+        "work": 4302247,
+        "width": 4,
+        "loss": 0.42210355292325086,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 2.3916770496878357,
+        "saturation": 0.3958333333333333,
+        "evaluation": {
+          "loss": 0.4209042269813575,
+          "accuracy": 0.7220833333333333,
+          "delayedAccuracy": 0.6968181818181818,
+          "delayedLoss": 0.4534460562815658
+        }
+      },
+      {
+        "epoch": 32,
+        "episodes": 1920,
+        "work": 4511414,
+        "width": 4,
+        "loss": 0.4192475742179153,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 2.531100182752145,
+        "saturation": 0.3958333333333333,
+        "evaluation": {
+          "loss": 0.42402741270958005,
+          "accuracy": 0.73,
+          "delayedAccuracy": 0.7054545454545454,
+          "delayedLoss": 0.4575400728986724
+        }
+      },
+      {
+        "epoch": 33,
+        "episodes": 1980,
+        "work": 4720581,
+        "width": 4,
+        "loss": 0.41529244312568975,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 2.7313221009603885,
+        "saturation": 0.3541666666666667,
+        "evaluation": {
+          "loss": 0.43949271729329553,
+          "accuracy": 0.7291666666666666,
+          "delayedAccuracy": 0.7045454545454546,
+          "delayedLoss": 0.47483881553422436
+        }
+      },
+      {
+        "epoch": 34,
+        "episodes": 2040,
+        "work": 4929748,
+        "width": 4,
+        "loss": 0.4269131935812304,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 3.0079513895523773,
+        "saturation": 0.4375,
+        "evaluation": {
+          "loss": 0.4284665468776681,
+          "accuracy": 0.7270833333333333,
+          "delayedAccuracy": 0.7022727272727273,
+          "delayedLoss": 0.4619194250429408
+        }
+      },
+      {
+        "epoch": 35,
+        "episodes": 2100,
+        "work": 5138915,
+        "width": 4,
+        "loss": 0.4228113475975875,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 3.206220978795153,
+        "saturation": 0.4375,
+        "evaluation": {
+          "loss": 0.422564359334951,
+          "accuracy": 0.7320833333333333,
+          "delayedAccuracy": 0.7077272727272728,
+          "delayedLoss": 0.4560892514216976
+        }
+      },
+      {
+        "epoch": 36,
+        "episodes": 2160,
+        "work": 5348082,
+        "width": 4,
+        "loss": 0.421689895075575,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 3.2473151431933243,
+        "saturation": 0.4375,
+        "evaluation": {
+          "loss": 0.4106305912161744,
+          "accuracy": 0.73625,
+          "delayedAccuracy": 0.7122727272727273,
+          "delayedLoss": 0.44354419013303586
+        }
+      },
+      {
+        "epoch": 37,
+        "episodes": 2220,
+        "work": 5557249,
+        "width": 4,
+        "loss": 0.40309483026865833,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 3.1587098430857017,
+        "saturation": 0.4375,
+        "evaluation": {
+          "loss": 0.39750126420893966,
+          "accuracy": 0.7516666666666667,
+          "delayedAccuracy": 0.7290909090909091,
+          "delayedLoss": 0.4296707215690012
+        }
+      },
+      {
+        "epoch": 38,
+        "episodes": 2280,
+        "work": 5766416,
+        "width": 4,
+        "loss": 0.3329511057311436,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 2.150422494927152,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.2420622942925232,
+          "accuracy": 0.8904166666666666,
+          "delayedAccuracy": 0.8804545454545455,
+          "delayedLoss": 0.26032926977675175
+        }
+      },
+      {
+        "epoch": 39,
+        "episodes": 2340,
+        "work": 5975583,
+        "width": 4,
+        "loss": 0.204697284766833,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.8045438000733777,
+        "saturation": 0.25,
+        "evaluation": {
+          "loss": 0.19744143221850308,
+          "accuracy": 0.9004166666666666,
+          "delayedAccuracy": 0.8913636363636364,
+          "delayedLoss": 0.2125521373078767
+        }
+      },
+      {
+        "epoch": 40,
+        "episodes": 2400,
+        "work": 6184750,
+        "width": 4,
+        "loss": 0.20024707419048018,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.5575410029148641,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.1790090689905904,
+          "accuracy": 0.9166666666666666,
+          "delayedAccuracy": 0.9090909090909091,
+          "delayedLoss": 0.1926971055513725
+        }
+      },
+      {
+        "epoch": 41,
+        "episodes": 2460,
+        "work": 6393917,
+        "width": 4,
+        "loss": 0.3063511871753702,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.42763959033865667,
+        "saturation": 0.3125,
+        "evaluation": {
+          "loss": 0.20847797716185595,
+          "accuracy": 0.8820833333333333,
+          "delayedAccuracy": 0.8713636363636363,
+          "delayedLoss": 0.22497866967283991
+        }
+      },
+      {
+        "epoch": 42,
+        "episodes": 2520,
+        "work": 6603084,
+        "width": 4,
+        "loss": 0.20272343451531777,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.3397061990410101,
+        "saturation": 0.3125,
+        "evaluation": {
+          "loss": 0.2001000744304269,
+          "accuracy": 0.88625,
+          "delayedAccuracy": 0.8759090909090909,
+          "delayedLoss": 0.21617030142196805
+        }
+      },
+      {
+        "epoch": 43,
+        "episodes": 2580,
+        "work": 6812251,
+        "width": 4,
+        "loss": 0.19873385186008322,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.3110817813441899,
+        "saturation": 0.3541666666666667,
+        "evaluation": {
+          "loss": 0.19687761045665805,
+          "accuracy": 0.8945833333333333,
+          "delayedAccuracy": 0.885,
+          "delayedLoss": 0.2128664786911711
+        }
+      },
+      {
+        "epoch": 44,
+        "episodes": 2640,
+        "work": 7021418,
+        "width": 4,
+        "loss": 0.19587063121188367,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.3047724866726958,
+        "saturation": 0.3541666666666667,
+        "evaluation": {
+          "loss": 0.19413137928283009,
+          "accuracy": 0.8983333333333333,
+          "delayedAccuracy": 0.889090909090909,
+          "delayedLoss": 0.21002479446806946
+        }
+      },
+      {
+        "epoch": 45,
+        "episodes": 2700,
+        "work": 7230585,
+        "width": 4,
+        "loss": 0.19307034827020425,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.32753876943768007,
+        "saturation": 0.3541666666666667,
+        "evaluation": {
+          "loss": 0.1906106342686029,
+          "accuracy": 0.9,
+          "delayedAccuracy": 0.8909090909090909,
+          "delayedLoss": 0.2063318648651766
+        }
+      },
+      {
+        "epoch": 46,
+        "episodes": 2760,
+        "work": 7439752,
+        "width": 4,
+        "loss": 0.18765052083876163,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.5848739206418544,
+        "saturation": 0.4791666666666667,
+        "evaluation": {
+          "loss": 0.17279252601366,
+          "accuracy": 0.9108333333333334,
+          "delayedAccuracy": 0.9027272727272727,
+          "delayedLoss": 0.18695392267272148
+        }
+      },
+      {
+        "epoch": 47,
+        "episodes": 2820,
+        "work": 7648919,
+        "width": 4,
+        "loss": 0.09920771627782804,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.6847538873632097,
+        "saturation": 0.5208333333333334,
+        "evaluation": {
+          "loss": 0.05572491760924584,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.05910859148319437
+        }
+      },
+      {
+        "epoch": 48,
+        "episodes": 2880,
+        "work": 7858086,
+        "width": 4,
+        "loss": 0.041433319011099715,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.5018286848035135,
+        "saturation": 0.4791666666666667,
+        "evaluation": {
+          "loss": 0.021514691100837754,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.021693817026896798
+        }
+      },
+      {
+        "epoch": 49,
+        "episodes": 2940,
+        "work": 8067253,
+        "width": 4,
+        "loss": 0.016673394321659814,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.35079764142667164,
+        "saturation": 0.4791666666666667,
+        "evaluation": {
+          "loss": 0.013166727479133805,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.012790346245292605
+        }
+      },
+      {
+        "epoch": 50,
+        "episodes": 3000,
+        "work": 8276420,
+        "width": 4,
+        "loss": 0.012953169262084513,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.2757312635335716,
+        "saturation": 0.5208333333333334,
+        "evaluation": {
+          "loss": 0.011491889870011299,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.011139996625174698
+        }
+      },
+      {
+        "epoch": 51,
+        "episodes": 3060,
+        "work": 8485587,
+        "width": 4,
+        "loss": 0.011224331874609623,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.2370288523765239,
+        "saturation": 0.5208333333333334,
+        "evaluation": {
+          "loss": 0.010043593084454603,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.009707390356335364
+        }
+      },
+      {
+        "epoch": 52,
+        "episodes": 3120,
+        "work": 8694754,
+        "width": 4,
+        "loss": 0.01010129544631119,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.21046914667403135,
+        "saturation": 0.5208333333333334,
+        "evaluation": {
+          "loss": 0.009070729771036972,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.008752695572600354
+        }
+      },
+      {
+        "epoch": 53,
+        "episodes": 3180,
+        "work": 8903921,
+        "width": 4,
+        "loss": 0.009162351077065962,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.18907334517357655,
+        "saturation": 0.5208333333333334,
+        "evaluation": {
+          "loss": 0.008278808434957728,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.007975096126791967
+        }
+      },
+      {
+        "epoch": 54,
+        "episodes": 3240,
+        "work": 9113088,
+        "width": 4,
+        "loss": 0.008433906454329386,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.17712807006114847,
+        "saturation": 0.5416666666666666,
+        "evaluation": {
+          "loss": 0.007882536637967952,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.007623293777133945
+        }
+      },
+      {
+        "epoch": 55,
+        "episodes": 3300,
+        "work": 9322255,
+        "width": 4,
+        "loss": 0.007804221367600125,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.1616349346626284,
+        "saturation": 0.5416666666666666,
+        "evaluation": {
+          "loss": 0.007231499586052396,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.006968151819299036
+        }
+      },
+      {
+        "epoch": 56,
+        "episodes": 3360,
+        "work": 9531422,
+        "width": 4,
+        "loss": 0.007296418264768845,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.15072683457368358,
+        "saturation": 0.5416666666666666,
+        "evaluation": {
+          "loss": 0.006729064024457469,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.006467012849857114
+        }
+      },
+      {
+        "epoch": 57,
+        "episodes": 3420,
+        "work": 9740589,
+        "width": 4,
+        "loss": 0.006821261869236168,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.14153082149719096,
+        "saturation": 0.5208333333333334,
+        "evaluation": {
+          "loss": 0.006299983728331984,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.00604082533066757
+        }
+      },
+      {
+        "epoch": 58,
+        "episodes": 3480,
+        "work": 9949756,
+        "width": 4,
+        "loss": 0.006403755037718622,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.13572409667872573,
+        "saturation": 0.5208333333333334,
+        "evaluation": {
+          "loss": 0.005980502928113357,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.005740053599455578
+        }
+      },
+      {
+        "epoch": 59,
+        "episodes": 3540,
+        "work": 10158923,
+        "width": 4,
+        "loss": 0.006051580975646342,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.12745168148114064,
+        "saturation": 0.5208333333333334,
+        "evaluation": {
+          "loss": 0.005644944992364305,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.005405071888215796
+        }
+      },
+      {
+        "epoch": 60,
+        "episodes": 3600,
+        "work": 10368108,
+        "width": 5,
+        "loss": 0.005717467962247189,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.12281393663627123,
+        "saturation": 0.5208333333333334,
+        "evaluation": {
+          "loss": 0.005384777929089326,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.005160158342375511
+        }
+      },
+      {
+        "epoch": 61,
+        "episodes": 3660,
+        "work": 10646755,
+        "width": 5,
+        "loss": 0.00545073542138354,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.11576422352663186,
+        "saturation": 0.4166666666666667,
+        "evaluation": {
+          "loss": 0.005112924207964945,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.004887986839241555
+        }
+      },
+      {
+        "epoch": 62,
+        "episodes": 3720,
+        "work": 10925402,
+        "width": 5,
+        "loss": 0.00518052601954766,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.11275065637997747,
+        "saturation": 0.4166666666666667,
+        "evaluation": {
+          "loss": 0.004908729204619674,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0046998622476790135
+        }
+      },
+      {
+        "epoch": 63,
+        "episodes": 3780,
+        "work": 11204049,
+        "width": 5,
+        "loss": 0.004967719695882748,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.10636163330486073,
+        "saturation": 0.4166666666666667,
+        "evaluation": {
+          "loss": 0.004683772923310325,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.004473759699343091
+        }
+      },
+      {
+        "epoch": 64,
+        "episodes": 3840,
+        "work": 11482696,
+        "width": 5,
+        "loss": 0.004746332491359325,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.10068668387402248,
+        "saturation": 0.43333333333333335,
+        "evaluation": {
+          "loss": 0.004472135935074534,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.004262013608992048
+        }
+      },
+      {
+        "epoch": 65,
+        "episodes": 3900,
+        "work": 11761343,
+        "width": 5,
+        "loss": 0.004559528146031863,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.09586818418166863,
+        "saturation": 0.4166666666666667,
+        "evaluation": {
+          "loss": 0.004283244837202572,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.00407735177617426
+        }
+      },
+      {
+        "epoch": 66,
+        "episodes": 3960,
+        "work": 12039990,
+        "width": 5,
+        "loss": 0.0043919305221238655,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0912333770690699,
+        "saturation": 0.45,
+        "evaluation": {
+          "loss": 0.004124848240465246,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0039256817200354005
+        }
+      },
+      {
+        "epoch": 67,
+        "episodes": 4020,
+        "work": 12318637,
+        "width": 5,
+        "loss": 0.004213692458179209,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08797552979349847,
+        "saturation": 0.45,
+        "evaluation": {
+          "loss": 0.003969531541074099,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.003779607364522793
+        }
+      },
+      {
+        "epoch": 68,
+        "episodes": 4080,
+        "work": 12597284,
+        "width": 5,
+        "loss": 0.004059492820947818,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08445982069569169,
+        "saturation": 0.43333333333333335,
+        "evaluation": {
+          "loss": 0.003834310896834656,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.003651811779551652
+        }
+      },
+      {
+        "epoch": 69,
+        "episodes": 4140,
+        "work": 12875931,
+        "width": 5,
+        "loss": 0.003921849363191792,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08024174367464626,
+        "saturation": 0.43333333333333335,
+        "evaluation": {
+          "loss": 0.003715209744581161,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0035364073243707053
+        }
+      },
+      {
+        "epoch": 70,
+        "episodes": 4200,
+        "work": 13154578,
+        "width": 5,
+        "loss": 0.003799391243954703,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.07747056703842058,
+        "saturation": 0.43333333333333335,
+        "evaluation": {
+          "loss": 0.0035811362570006174,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0034088668478090456
+        }
+      },
+      {
+        "epoch": 71,
+        "episodes": 4260,
+        "work": 13433225,
+        "width": 5,
+        "loss": 0.0036396601879897005,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.07746615154820999,
+        "saturation": 0.43333333333333335,
+        "evaluation": {
+          "loss": 0.0035033170180987765,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0033469907888948915
+        }
+      },
+      {
+        "epoch": 72,
+        "episodes": 4320,
+        "work": 13711892,
+        "width": 6,
+        "loss": 0.0035339619446661578,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.07314955075732209,
+        "saturation": 0.43333333333333335,
+        "evaluation": {
+          "loss": 0.003380457148713058,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.00321978620896599
+        }
+      },
+      {
+        "epoch": 73,
+        "episodes": 4380,
+        "work": 14068659,
+        "width": 6,
+        "loss": 0.003433250707069791,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.07039232774458873,
+        "saturation": 0.3611111111111111,
+        "evaluation": {
+          "loss": 0.0032720547523887775,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0031128442146186406
+        }
+      },
+      {
+        "epoch": 74,
+        "episodes": 4440,
+        "work": 14425426,
+        "width": 6,
+        "loss": 0.0033310558463081077,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.06741700546304243,
+        "saturation": 0.3611111111111111,
+        "evaluation": {
+          "loss": 0.0031688982490880196,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.003009884277797677
+        }
+      },
+      {
+        "epoch": 75,
+        "episodes": 4500,
+        "work": 14782193,
+        "width": 6,
+        "loss": 0.003223367033657011,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.06575779985873981,
+        "saturation": 0.3611111111111111,
+        "evaluation": {
+          "loss": 0.0030914160634216404,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0029403592552935064
+        }
+      },
+      {
+        "epoch": 76,
+        "episodes": 4560,
+        "work": 15138960,
+        "width": 6,
+        "loss": 0.0031343621498351524,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.06264565153355454,
+        "saturation": 0.3611111111111111,
+        "evaluation": {
+          "loss": 0.002993835127417573,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0028397350083090196
+        }
+      },
+      {
+        "epoch": 77,
+        "episodes": 4620,
+        "work": 15495727,
+        "width": 6,
+        "loss": 0.0030366901464026494,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.06144119770536961,
+        "saturation": 0.3611111111111111,
+        "evaluation": {
+          "loss": 0.0029049770801338154,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0027512543804786194
+        }
+      },
+      {
+        "epoch": 78,
+        "episodes": 4680,
+        "work": 15852494,
+        "width": 6,
+        "loss": 0.002930545494209536,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.07584006450261394,
+        "saturation": 0.3472222222222222,
+        "evaluation": {
+          "loss": 0.0027567252072355003,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0025928695186447155
+        }
+      },
+      {
+        "epoch": 79,
+        "episodes": 4740,
+        "work": 16209261,
+        "width": 6,
+        "loss": 0.002832984177847729,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.09663015503194455,
+        "saturation": 0.3472222222222222,
+        "evaluation": {
+          "loss": 0.002670502686347987,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.002501583357387049
+        }
+      },
+      {
+        "epoch": 80,
+        "episodes": 4800,
+        "work": 16566028,
+        "width": 6,
+        "loss": 0.0027597139050539394,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.11021834644862,
+        "saturation": 0.3472222222222222,
+        "evaluation": {
+          "loss": 0.002601974962748041,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.002436433454443441
+        }
+      },
+      {
+        "epoch": 81,
+        "episodes": 4860,
+        "work": 16922795,
+        "width": 6,
+        "loss": 0.0026738502242748883,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.10868199470527637,
+        "saturation": 0.3472222222222222,
+        "evaluation": {
+          "loss": 0.0025388652315605814,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0023837843150897493
+        }
+      },
+      {
+        "epoch": 82,
+        "episodes": 4920,
+        "work": 17279584,
+        "width": 7,
+        "loss": 0.002607686513668724,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.17296272531556375,
+        "saturation": 0.3472222222222222,
+        "evaluation": {
+          "loss": 0.0024713757422285573,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0023166615560698237
+        }
+      },
+      {
+        "epoch": 83,
+        "episodes": 4980,
+        "work": 17723111,
+        "width": 7,
+        "loss": 0.0025018329956591405,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.22120487787536416,
+        "saturation": 0.2857142857142857,
+        "evaluation": {
+          "loss": 0.0023745483355152824,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.002211244206577304
+        }
+      },
+      {
+        "epoch": 84,
+        "episodes": 5040,
+        "work": 18166638,
+        "width": 7,
+        "loss": 0.0024376504554463802,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08719463030631505,
+        "saturation": 0.2976190476190476,
+        "evaluation": {
+          "loss": 0.0023236476280733692,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0021461601313312747
+        }
+      },
+      {
+        "epoch": 85,
+        "episodes": 5100,
+        "work": 18610165,
+        "width": 7,
+        "loss": 0.002378738653977454,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.07418990010315692,
+        "saturation": 0.2976190476190476,
+        "evaluation": {
+          "loss": 0.002264281994853088,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.002091078310976952
+        }
+      },
+      {
+        "epoch": 86,
+        "episodes": 5160,
+        "work": 19053692,
+        "width": 7,
+        "loss": 0.002296191259944205,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08007357066186316,
+        "saturation": 0.2976190476190476,
+        "evaluation": {
+          "loss": 0.0021972818853622936,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.002035773262723824
+        }
+      },
+      {
+        "epoch": 87,
+        "episodes": 5220,
+        "work": 19497219,
+        "width": 7,
+        "loss": 0.002244329259155397,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08105939654409382,
+        "saturation": 0.2976190476190476,
+        "evaluation": {
+          "loss": 0.0021521779211647898,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0019948917712618495
+        }
+      },
+      {
+        "epoch": 88,
+        "episodes": 5280,
+        "work": 19940746,
+        "width": 7,
+        "loss": 0.0021863114726099427,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08511643684995396,
+        "saturation": 0.2976190476190476,
+        "evaluation": {
+          "loss": 0.0021047027287707356,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0019522269734304726
+        }
+      },
+      {
+        "epoch": 89,
+        "episodes": 5340,
+        "work": 20384273,
+        "width": 7,
+        "loss": 0.0021304889591880374,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08227582653356526,
+        "saturation": 0.2857142857142857,
+        "evaluation": {
+          "loss": 0.0020695636228363753,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0019278303757927768
+        }
+      },
+      {
+        "epoch": 90,
+        "episodes": 5400,
+        "work": 20827800,
+        "width": 7,
+        "loss": 0.002086492970551334,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08824041821015571,
+        "saturation": 0.2976190476190476,
+        "evaluation": {
+          "loss": 0.0020259203101220245,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0018808327054235638
+        }
+      },
+      {
+        "epoch": 91,
+        "episodes": 5460,
+        "work": 21271327,
+        "width": 7,
+        "loss": 0.0020558223852301587,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.04456259978371988,
+        "saturation": 0.2976190476190476,
+        "evaluation": {
+          "loss": 0.0019933354097943076,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0018393315577110874
+        }
+      },
+      {
+        "epoch": 92,
+        "episodes": 5520,
+        "work": 21714854,
+        "width": 7,
+        "loss": 0.0020337338366848818,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0406060229296929,
+        "saturation": 0.2976190476190476,
+        "evaluation": {
+          "loss": 0.0019528377266407279,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0018049803389346094
+        }
+      },
+      {
+        "epoch": 93,
+        "episodes": 5580,
+        "work": 22158381,
+        "width": 7,
+        "loss": 0.001992077629301241,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.03707103426659004,
+        "saturation": 0.2976190476190476,
+        "evaluation": {
+          "loss": 0.0019142586333843355,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0017720074819569129
+        }
+      },
+      {
+        "epoch": 94,
+        "episodes": 5640,
+        "work": 22601908,
+        "width": 7,
+        "loss": 0.0019540423929375033,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.03401251825012943,
+        "saturation": 0.2976190476190476,
+        "evaluation": {
+          "loss": 0.001877996195879513,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0017408557897656467
+        }
+      },
+      {
+        "epoch": 95,
+        "episodes": 5700,
+        "work": 23045459,
+        "width": 8,
+        "loss": 0.0019185348163606657,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.032411466052278896,
+        "saturation": 0.2976190476190476,
+        "evaluation": {
+          "loss": 0.001845283746686672,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001712900643717518
+        }
+      },
+      {
+        "epoch": 96,
+        "episodes": 5760,
+        "work": 23584386,
+        "width": 8,
+        "loss": 0.001884972883216376,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.033991238045114495,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0018193322390731947,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0016917931842165112
+        }
+      },
+      {
+        "epoch": 97,
+        "episodes": 5820,
+        "work": 24123313,
+        "width": 8,
+        "loss": 0.0018530672121293166,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0396020635485006,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0017907541475490813,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0016673633329015666
+        }
+      },
+      {
+        "epoch": 98,
+        "episodes": 5880,
+        "work": 24662240,
+        "width": 8,
+        "loss": 0.0018224541446751777,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.049373093560759494,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0017626644849694066,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0016432845390194786
+        }
+      },
+      {
+        "epoch": 99,
+        "episodes": 5940,
+        "work": 25201167,
+        "width": 8,
+        "loss": 0.0017917773489607896,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.07032901447089991,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0017349457305261284,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001620712313644643
+        }
+      },
+      {
+        "epoch": 100,
+        "episodes": 6000,
+        "work": 25740094,
+        "width": 8,
+        "loss": 0.0017543537077924637,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0761400494636055,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.001711935422147662,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0015998726649175798
+        }
+      },
+      {
+        "epoch": 101,
+        "episodes": 6060,
+        "work": 26279021,
+        "width": 8,
+        "loss": 0.0017267566992478234,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0766209999693621,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0016863592654150913,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001575972046291111
+        }
+      },
+      {
+        "epoch": 102,
+        "episodes": 6120,
+        "work": 26817948,
+        "width": 8,
+        "loss": 0.0017012209705683761,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.07646604139528529,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0016615065288600594,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001552879423769653
+        }
+      },
+      {
+        "epoch": 103,
+        "episodes": 6180,
+        "work": 27356875,
+        "width": 8,
+        "loss": 0.001680359504860051,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08916291945775691,
+        "saturation": 0.25,
+        "evaluation": {
+          "loss": 0.0016326705644067207,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0015320773108823827
+        }
+      },
+      {
+        "epoch": 104,
+        "episodes": 6240,
+        "work": 27895802,
+        "width": 8,
+        "loss": 0.001662412299208688,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.09645693900196375,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0016169315597510021,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001516629944168146
+        }
+      },
+      {
+        "epoch": 105,
+        "episodes": 6300,
+        "work": 28434729,
+        "width": 8,
+        "loss": 0.0016361784161003782,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0747736389334265,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.001594602960454301,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0014936518040848412
+        }
+      },
+      {
+        "epoch": 106,
+        "episodes": 6360,
+        "work": 28973656,
+        "width": 8,
+        "loss": 0.0016092315199134175,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08214938227037846,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.001572823795771756,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0014734425959743351
+        }
+      },
+      {
+        "epoch": 107,
+        "episodes": 6420,
+        "work": 29512583,
+        "width": 8,
+        "loss": 0.0015863031383222203,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08322451810675781,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0015520043384575292,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0014539780361843332
+        }
+      },
+      {
+        "epoch": 108,
+        "episodes": 6480,
+        "work": 30051510,
+        "width": 8,
+        "loss": 0.0015643761299051716,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08430909752745838,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0015316089792821663,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0014349475794676104
+        }
+      },
+      {
+        "epoch": 109,
+        "episodes": 6540,
+        "work": 30590437,
+        "width": 8,
+        "loss": 0.0015429992000000517,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08618481700348143,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0015118162823393357,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0014165774339727835
+        }
+      },
+      {
+        "epoch": 110,
+        "episodes": 6600,
+        "work": 31129364,
+        "width": 8,
+        "loss": 0.0015222462180761892,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08948870276773625,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0014932661207128085,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0013995763364689873
+        }
+      },
+      {
+        "epoch": 111,
+        "episodes": 6660,
+        "work": 31668291,
+        "width": 8,
+        "loss": 0.0015019461025453282,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.09902768660002291,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.001474836603996183,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.00138289495817955
+        }
+      },
+      {
+        "epoch": 112,
+        "episodes": 6720,
+        "work": 32207218,
+        "width": 8,
+        "loss": 0.0014829442171305264,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08940789141299518,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0014556431817285337,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.00136499572392625
+        }
+      },
+      {
+        "epoch": 113,
+        "episodes": 6780,
+        "work": 32746145,
+        "width": 8,
+        "loss": 0.0014636310761699885,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.09478717409668791,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0014382519695090318,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0013490673885840454
+        }
+      },
+      {
+        "epoch": 114,
+        "episodes": 6840,
+        "work": 33285072,
+        "width": 8,
+        "loss": 0.0014512416106890664,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.07533551172996886,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0014193177442401496,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0013306551373622917
+        }
+      },
+      {
+        "epoch": 115,
+        "episodes": 6900,
+        "work": 33823999,
+        "width": 8,
+        "loss": 0.0014290166955022278,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0944571614104438,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0014040430002871939,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0013173972852145983
+        }
+      },
+      {
+        "epoch": 116,
+        "episodes": 6960,
+        "work": 34362926,
+        "width": 8,
+        "loss": 0.0014257398223976214,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.020369088102169947,
+        "saturation": 0.25,
+        "evaluation": {
+          "loss": 0.001385322957566232,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0012980970002284132
+        }
+      },
+      {
+        "epoch": 117,
+        "episodes": 7020,
+        "work": 34901853,
+        "width": 8,
+        "loss": 0.001408167918943667,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0198009347674422,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0013692859965046828,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001283683477734822
+        }
+      },
+      {
+        "epoch": 118,
+        "episodes": 7080,
+        "work": 35440780,
+        "width": 8,
+        "loss": 0.00139111044364463,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.018575644945472147,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0013533301712821038,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0012693224339221972
+        }
+      },
+      {
+        "epoch": 119,
+        "episodes": 7140,
+        "work": 35979707,
+        "width": 8,
+        "loss": 0.0013741954084650044,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.016271128917398604,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0013376277315482442,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0012552270193016068
+        }
+      },
+      {
+        "epoch": 120,
+        "episodes": 7200,
+        "work": 36518634,
+        "width": 8,
+        "loss": 0.0013571051118599084,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.019079857871665464,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0013223771793262826,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0012416781693928302
+        }
+      },
+      {
+        "epoch": 121,
+        "episodes": 7260,
+        "work": 37057561,
+        "width": 8,
+        "loss": 0.0013388593549858987,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.05380258239922812,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0013073445246262012,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0012286270543350637
+        }
+      },
+      {
+        "epoch": 122,
+        "episodes": 7320,
+        "work": 37596488,
+        "width": 8,
+        "loss": 0.0013198745809055194,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.08576602901801356,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0012945104948788612,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001217655699206721
+        }
+      },
+      {
+        "epoch": 123,
+        "episodes": 7380,
+        "work": 38135415,
+        "width": 8,
+        "loss": 0.0013090325092762261,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.07668818243557722,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0012802146129311284,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0012039240697240832
+        }
+      },
+      {
+        "epoch": 124,
+        "episodes": 7440,
+        "work": 38674342,
+        "width": 8,
+        "loss": 0.0012967593167826261,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.018032722023030728,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0012634152627488396,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0011832700454179727
+        }
+      },
+      {
+        "epoch": 125,
+        "episodes": 7500,
+        "work": 39213269,
+        "width": 8,
+        "loss": 0.0012920539742457598,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.017870648785105026,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0012505952636995752,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0011721316565001343
+        }
+      },
+      {
+        "epoch": 126,
+        "episodes": 7560,
+        "work": 39752196,
+        "width": 8,
+        "loss": 0.0012770424126619146,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.01774900011798617,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0012369453637585928,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001159955934076439
+        }
+      },
+      {
+        "epoch": 127,
+        "episodes": 7620,
+        "work": 40291123,
+        "width": 8,
+        "loss": 0.0012628648912291049,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.01746915231752936,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0012246643590704952,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0011491294164242215
+        }
+      },
+      {
+        "epoch": 128,
+        "episodes": 7680,
+        "work": 40830050,
+        "width": 8,
+        "loss": 0.001249090329916361,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.017054345914222474,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0012130692841017146,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0011389337284268132
+        }
+      },
+      {
+        "epoch": 129,
+        "episodes": 7740,
+        "work": 41368977,
+        "width": 8,
+        "loss": 0.001235682882656614,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.016510074621559435,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0012011352138247549,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.00112826922815183
+        }
+      },
+      {
+        "epoch": 130,
+        "episodes": 7800,
+        "work": 41907904,
+        "width": 8,
+        "loss": 0.0012226050367290127,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.015836503657594057,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0011892002375885125,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0011175193922222642
+        }
+      },
+      {
+        "epoch": 131,
+        "episodes": 7860,
+        "work": 42446831,
+        "width": 8,
+        "loss": 0.001209833413497183,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.015037219494927607,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.001177476775903751,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001106927939173547
+        }
+      },
+      {
+        "epoch": 132,
+        "episodes": 7920,
+        "work": 42985758,
+        "width": 8,
+        "loss": 0.0011973539080510295,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.014139436780896306,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0011660318566398679,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0010965782258400623
+        }
+      },
+      {
+        "epoch": 133,
+        "episodes": 7980,
+        "work": 43524685,
+        "width": 8,
+        "loss": 0.0011851589638527426,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.013229429680977189,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0011550085071607053,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0010866353759984035
+        }
+      },
+      {
+        "epoch": 134,
+        "episodes": 8040,
+        "work": 44063612,
+        "width": 8,
+        "loss": 0.001173245610989853,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.01248997832135272,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0011442360883045666,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0010769215311299627
+        }
+      },
+      {
+        "epoch": 135,
+        "episodes": 8100,
+        "work": 44602539,
+        "width": 8,
+        "loss": 0.0011616165150583376,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.012167518708513975,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0011335139612450524,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001067225380191194
+        }
+      },
+      {
+        "epoch": 136,
+        "episodes": 8160,
+        "work": 45141466,
+        "width": 8,
+        "loss": 0.0011502896550734368,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.012377372505788107,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0011227485967989048,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0010574520605175384
+        }
+      },
+      {
+        "epoch": 137,
+        "episodes": 8220,
+        "work": 45680393,
+        "width": 8,
+        "loss": 0.0011392859444186822,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.012916502849643697,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0011120883298208642,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0010477717121563587
+        }
+      },
+      {
+        "epoch": 138,
+        "episodes": 8280,
+        "work": 46219320,
+        "width": 8,
+        "loss": 0.0011285373629799722,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.01323341039110983,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0011016573536636372,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001038330395058583
+        }
+      },
+      {
+        "epoch": 139,
+        "episodes": 8340,
+        "work": 46758247,
+        "width": 8,
+        "loss": 0.0011179276924042246,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.012499932444231369,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0010913983030584342,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0010290765624052533
+        }
+      },
+      {
+        "epoch": 140,
+        "episodes": 8400,
+        "work": 47297174,
+        "width": 8,
+        "loss": 0.0011073922871722617,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.010682884913137973,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0010811738346359922,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0010198693491852324
+        }
+      },
+      {
+        "epoch": 141,
+        "episodes": 8460,
+        "work": 47836101,
+        "width": 8,
+        "loss": 0.0010969909931185311,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.012493619831443713,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0010712542556402195,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001011009293377755
+        }
+      },
+      {
+        "epoch": 142,
+        "episodes": 8520,
+        "work": 48375028,
+        "width": 8,
+        "loss": 0.0010865069501384947,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.024375064387046497,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0010614862101211093,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.001002334565023818
+        }
+      },
+      {
+        "epoch": 143,
+        "episodes": 8580,
+        "work": 48913955,
+        "width": 8,
+        "loss": 0.0010759220102017448,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.04306206778144443,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0010518933591939612,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0009938541896992552
+        }
+      },
+      {
+        "epoch": 144,
+        "episodes": 8640,
+        "work": 49452882,
+        "width": 8,
+        "loss": 0.001064807021984458,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.05887398474356462,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0010428586837824803,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0009858564456171318
+        }
+      },
+      {
+        "epoch": 145,
+        "episodes": 8700,
+        "work": 49991809,
+        "width": 8,
+        "loss": 0.0010562157471429373,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.06350175747867576,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.001034886071373242,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.000978826312579483
+        }
+      },
+      {
+        "epoch": 146,
+        "episodes": 8760,
+        "work": 50530736,
+        "width": 8,
+        "loss": 0.0010475709340473718,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.06306585695392498,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0010258349751891373,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0009706025385986837
+        }
+      },
+      {
+        "epoch": 147,
+        "episodes": 8820,
+        "work": 51069663,
+        "width": 8,
+        "loss": 0.001040096158894245,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0177653088180399,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0010161280576266578,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0009604326668000868
+        }
+      },
+      {
+        "epoch": 148,
+        "episodes": 8880,
+        "work": 51608590,
+        "width": 8,
+        "loss": 0.0010319720269827983,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.04112903947373996,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0010089083160050585,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0009543982678948575
+        }
+      },
+      {
+        "epoch": 149,
+        "episodes": 8940,
+        "work": 52147517,
+        "width": 8,
+        "loss": 0.00102074396008888,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.05861898571911962,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0010005316855251677,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0009469799098981505
+        }
+      },
+      {
+        "epoch": 150,
+        "episodes": 9000,
+        "work": 52686444,
+        "width": 8,
+        "loss": 0.0010118667086633395,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0117480042173221,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.000989506955797725,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0009339365968676879
+        }
+      },
+      {
+        "epoch": 151,
+        "episodes": 9060,
+        "work": 53225371,
+        "width": 8,
+        "loss": 0.0010120012466667432,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.011171235718488895,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0009831269532193999,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0009285261082778406
+        }
+      },
+      {
+        "epoch": 152,
+        "episodes": 9120,
+        "work": 53764298,
+        "width": 8,
+        "loss": 0.0010019539818095188,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.010606336688392733,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0009751207422665364,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0009213204922255694
+        }
+      },
+      {
+        "epoch": 153,
+        "episodes": 9180,
+        "work": 54303225,
+        "width": 8,
+        "loss": 0.0009927951953090678,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.01032030886337217,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0009675764810364401,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.000914562301858105
+        }
+      },
+      {
+        "epoch": 154,
+        "episodes": 9240,
+        "work": 54842152,
+        "width": 8,
+        "loss": 0.0009839044739717443,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.010504734465317599,
+        "saturation": 0.2604166666666667,
+        "evaluation": {
+          "loss": 0.0009602660120013325,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0009080194541743455
+        }
+      },
+      {
+        "epoch": 155,
+        "episodes": 9300,
+        "work": 55381079,
+        "width": 8,
+        "loss": 0.0009752979526088578,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.011115436601542171,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0009529120518440997,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0009013998129951701
+        }
+      },
+      {
+        "epoch": 156,
+        "episodes": 9360,
+        "work": 55920006,
+        "width": 8,
+        "loss": 0.0009669862913428682,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.011706879726768458,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0009453357524904415,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008945165508198585
+        }
+      },
+      {
+        "epoch": 157,
+        "episodes": 9420,
+        "work": 56458933,
+        "width": 8,
+        "loss": 0.0009590124954003717,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.011677142528804554,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0009377927079729765,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008876561815260695
+        }
+      },
+      {
+        "epoch": 158,
+        "episodes": 9480,
+        "work": 56997860,
+        "width": 8,
+        "loss": 0.0009512180012462596,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.010518901064631225,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0009302889154475467,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008808345226603692
+        }
+      },
+      {
+        "epoch": 159,
+        "episodes": 9540,
+        "work": 57536787,
+        "width": 8,
+        "loss": 0.0009435468101170947,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.008740180873806045,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0009227956205404018,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008740268487577674
+        }
+      },
+      {
+        "epoch": 160,
+        "episodes": 9600,
+        "work": 58075714,
+        "width": 8,
+        "loss": 0.0009360458379928985,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.010612755211225807,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0009156840021520434,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.00086764199382272
+        }
+      },
+      {
+        "epoch": 161,
+        "episodes": 9660,
+        "work": 58614641,
+        "width": 8,
+        "loss": 0.0009284127063354984,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.019648873458872774,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0009084905413783475,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008611746091502627
+        }
+      },
+      {
+        "epoch": 162,
+        "episodes": 9720,
+        "work": 59153568,
+        "width": 8,
+        "loss": 0.0009209244756889868,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0327523958624838,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0009016328455004341,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008550523324747204
+        }
+      },
+      {
+        "epoch": 163,
+        "episodes": 9780,
+        "work": 59692495,
+        "width": 8,
+        "loss": 0.0009130134001629434,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.04315726267223596,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0008948353156480674,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008488986923595829
+        }
+      },
+      {
+        "epoch": 164,
+        "episodes": 9840,
+        "work": 60231422,
+        "width": 8,
+        "loss": 0.0009050936207318596,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0527956813631464,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0008878531584225445,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008425038502289381
+        }
+      },
+      {
+        "epoch": 165,
+        "episodes": 9900,
+        "work": 60770349,
+        "width": 8,
+        "loss": 0.0008998208731491493,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.05010357248559131,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0008821181408230873,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008373386766593961
+        }
+      },
+      {
+        "epoch": 166,
+        "episodes": 9960,
+        "work": 61309276,
+        "width": 8,
+        "loss": 0.0008902074380123224,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.009642388117273882,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0008725178913354712,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008260873512059515
+        }
+      },
+      {
+        "epoch": 167,
+        "episodes": 10020,
+        "work": 61848203,
+        "width": 8,
+        "loss": 0.0008931566564492368,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.009273053203408457,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0008681749478604407,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008225122070587896
+        }
+      },
+      {
+        "epoch": 168,
+        "episodes": 10080,
+        "work": 62387130,
+        "width": 8,
+        "loss": 0.0008848030335343644,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.00905254712861127,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0008621069942288665,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008170575158593887
+        }
+      },
+      {
+        "epoch": 169,
+        "episodes": 10140,
+        "work": 62926057,
+        "width": 8,
+        "loss": 0.0008774253048728813,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.009220573958481979,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0008563881887438676,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008119459601696695
+        }
+      },
+      {
+        "epoch": 170,
+        "episodes": 10200,
+        "work": 63464984,
+        "width": 8,
+        "loss": 0.0008702789220820454,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.009848798920367977,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0008508020031972169,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008069541667610722
+        }
+      },
+      {
+        "epoch": 171,
+        "episodes": 10260,
+        "work": 64003911,
+        "width": 8,
+        "loss": 0.0008633695502204792,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.010613153576945556,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.000845138143130984,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0008018602813445133
+        }
+      },
+      {
+        "epoch": 172,
+        "episodes": 10320,
+        "work": 64542838,
+        "width": 8,
+        "loss": 0.0008567026084612337,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.010852194871831292,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0008392139156776203,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0007964709345107174
+        }
+      },
+      {
+        "epoch": 173,
+        "episodes": 10380,
+        "work": 65081765,
+        "width": 8,
+        "loss": 0.000850335181388654,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.010006900940534524,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0008332636456869734,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.000791046666312367
+        }
+      },
+      {
+        "epoch": 174,
+        "episodes": 10440,
+        "work": 65620692,
+        "width": 8,
+        "loss": 0.0008441145961775779,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.008181965774569765,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0008272553610433397,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0007855582209905826
+        }
+      },
+      {
+        "epoch": 175,
+        "episodes": 10500,
+        "work": 66159619,
+        "width": 8,
+        "loss": 0.0008380505839209022,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.0076549465876929465,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.000821353765882567,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0007801870897967192
+        }
+      },
+      {
+        "epoch": 176,
+        "episodes": 10560,
+        "work": 66698546,
+        "width": 8,
+        "loss": 0.0008320691270037966,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.012806298037840901,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0008157151205479984,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0007751035402592871
+        }
+      },
+      {
+        "epoch": 177,
+        "episodes": 10620,
+        "work": 67237473,
+        "width": 8,
+        "loss": 0.000826016056739871,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.02170011629577609,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0008100446769741974,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0007699767464178276
+        }
+      },
+      {
+        "epoch": 178,
+        "episodes": 10680,
+        "work": 67776400,
+        "width": 8,
+        "loss": 0.0008199528951087977,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.03127276973326218,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0008044614981156374,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.0007649098540830336
+        }
+      },
+      {
+        "epoch": 179,
+        "episodes": 10740,
+        "work": 68315327,
+        "width": 8,
+        "loss": 0.0008136166406970015,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.03786772922403035,
+        "saturation": 0.28125,
+        "evaluation": {
+          "loss": 0.0007990546780847018,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.00075993707177785
+        }
+      },
+      {
+        "epoch": 180,
+        "episodes": 10800,
+        "work": 68854254,
+        "width": 8,
+        "loss": 0.0008077183604277357,
+        "delayedLoss": null,
+        "delayedAccuracy": null,
+        "gradientNorm": 0.04784319919366632,
+        "saturation": 0.2708333333333333,
+        "evaluation": {
+          "loss": 0.0007931392678992039,
+          "accuracy": 1,
+          "delayedAccuracy": 1,
+          "delayedLoss": 0.000754482214857679
+        }
+      }
+    ],
+    "matched": {
+      "work": 50153485,
+      "episodes": 8718,
+      "width": 8,
+      "evaluation": {
+        "loss": 0.001020447481550624,
+        "accuracy": 1,
+        "delayedAccuracy": 1,
+        "delayedLoss": 0.0009638835941138292
+      }
+    }
+  }
+}

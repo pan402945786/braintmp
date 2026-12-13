@@ -56,8 +56,7 @@ function randomMatrix(rows, columns, rng, scale) {
   );
 }
 
-function makeEpisode(rng) {
-  const context = rng.int(0, CONTEXTS - 1);
+function makeEpisode(rng, context = rng.int(0, CONTEXTS - 1), noise = 0.04) {
   const inputs = [];
   const targets = ROUTES[context].slice();
 
@@ -67,9 +66,9 @@ function makeEpisode(rng) {
       // A brief colored landmark identifies the route. The small noise models
       // imperfect sensing. All later observations are the same blank corridor.
       input[context] = 1;
-      for (let i = 0; i < INPUTS; i++) input[i] += rng.uniform(-0.04, 0.04);
+      for (let i = 0; i < INPUTS; i++) input[i] += rng.uniform(-noise, noise);
     } else {
-      for (let i = 0; i < INPUTS; i++) input[i] = rng.uniform(-0.04, 0.04);
+      for (let i = 0; i < INPUTS; i++) input[i] = rng.uniform(-noise, noise);
     }
     inputs.push(input);
   }
@@ -137,7 +136,7 @@ class RecurrentPredictor {
     return { hidden, probabilities };
   }
 
-  trainEpisode(episode, learningRate = 0.015) {
+  trainEpisode(episode, learningRate = 0.015, observations = null, diagnose = false) {
     const { hidden, probabilities } = this.forward(episode);
     const inputGradient = Array.from({ length: this.activeNeurons }, () => zeros(INPUTS));
     const recurrentGradient = Array.from({ length: this.activeNeurons }, () => zeros(this.activeNeurons));
@@ -150,7 +149,12 @@ class RecurrentPredictor {
     for (let t = SEQUENCE_LENGTH - 1; t >= 0; t--) {
       const target = episode.targets[t];
       const probability = Math.max(probabilities[t][target], 1e-12);
-      loss -= Math.log(probability);
+      const stepLoss = -Math.log(probability);
+      loss += stepLoss;
+      if (observations && t > 0) {
+        observations.delayedLoss += stepLoss;
+        observations.delayedCorrect += Number(argmax(probabilities[t]) === target);
+      }
 
       const logitsGradient = probabilities[t].slice();
       logitsGradient[target] -= 1;
@@ -178,6 +182,19 @@ class RecurrentPredictor {
       nextHiddenGradient = previousGradient;
     }
 
+    if (observations && diagnose) {
+      let gradientSquared = 0;
+      for (const row of [...inputGradient, ...recurrentGradient, ...outputGradient, hiddenBiasGradient, outputBiasGradient]) {
+        for (const value of row) gradientSquared += value ** 2;
+      }
+      let saturated = 0;
+      for (const state of hidden) {
+        for (const value of state) saturated += Number(Math.abs(value) >= 0.95);
+      }
+      observations.gradientNorm = Math.sqrt(gradientSquared);
+      observations.saturation = saturated / (SEQUENCE_LENGTH * this.activeNeurons);
+    }
+
     // Apply the update only after differentiating the whole sequence.
     for (let i = 0; i < this.activeNeurons; i++) {
       this.hiddenBias[i] -= learningRate * hiddenBiasGradient[i];
@@ -192,19 +209,22 @@ class RecurrentPredictor {
     return loss / SEQUENCE_LENGTH;
   }
 
-  evaluate(dataset, resetMemory = false) {
+  evaluate(dataset, resetMemory = false, includeDelayedLoss = false) {
     let totalLoss = 0;
     let correct = 0;
     let count = 0;
     let delayedCorrect = 0;
     let delayedCount = 0;
+    let delayedLoss = 0;
     for (const episode of dataset) {
       const result = this.forward(episode, resetMemory);
       for (let t = 0; t < SEQUENCE_LENGTH; t++) {
-        totalLoss -= Math.log(Math.max(result.probabilities[t][episode.targets[t]], 1e-12));
+        const stepLoss = -Math.log(Math.max(result.probabilities[t][episode.targets[t]], 1e-12));
+        totalLoss += stepLoss;
         correct += Number(argmax(result.probabilities[t]) === episode.targets[t]);
         count++;
         if (t > 0) {
+          delayedLoss += stepLoss;
           delayedCorrect += Number(argmax(result.probabilities[t]) === episode.targets[t]);
           delayedCount++;
         }
@@ -214,6 +234,7 @@ class RecurrentPredictor {
       loss: totalLoss / count,
       accuracy: correct / count,
       delayedAccuracy: delayedCorrect / delayedCount,
+      ...(includeDelayedLoss ? { delayedLoss: delayedLoss / delayedCount } : {}),
     };
   }
 }
@@ -289,4 +310,4 @@ if (require.main === module) {
   console.log(JSON.stringify(report, null, 2));
 }
 
-module.exports = { RecurrentPredictor, makeDataset, runExperiment };
+module.exports = { RecurrentPredictor, RNG, makeDataset, makeEpisode, runExperiment };

@@ -1,0 +1,44 @@
+{
+  "profile": "development",
+  "seedList": [
+    1974846099,
+    2826405999,
+    3619896251,
+    1208502591,
+    763250282,
+    1210631117,
+    3583610157,
+    700796591,
+    2874328652,
+    1995677583
+  ],
+  "settings": {
+    "epochs": 180,
+    "trainSize": 60,
+    "evaluationSize": 200,
+    "learningRate": 0.015
+  },
+  "controller": {
+    "maxWidth": 10,
+    "patience": 8,
+    "minimumImprovement": 0.003,
+    "targetAccuracy": 0.98,
+    "targetLoss": 0.05,
+    "pauseAfter": 3,
+    "restartAccuracy": 0.95,
+    "restartLoss": 0.1,
+    "restartAfter": 2,
+    "comparisonWindows": 4,
+    "relativeImprovement": 0.02
+  },
+  "workers": 4,
+  "budget": 50155200,
+  "budgetBasis": "180 epochs at fixed width 5",
+  "node": "v24.19.0",
+  "cpu": "Intel(R) Core(TM) i7-10700F CPU @ 2.90GHz",
+  "sourceHashes": {
+    "route_growth_study.js": "82c3d08f54b4de9b79a6ba1700a9a5c44610c28b2ee030dcc52d0ae449dab1f1",
+    "growth_controller.js": "11530deb10a683b885f8037fbcb2eba8add9b99586ef92e369cb60fdda3b7403",
+    "ten_neuron_context_experiment.js": "f65ef8f3097e500d8d70fa69378bad7101a9a400ebf8c9a019c4cc588a9949c0"
+  }
+}
