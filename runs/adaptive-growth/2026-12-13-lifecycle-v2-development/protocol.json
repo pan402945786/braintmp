@@ -1,0 +1,71 @@
+{
+  "profile": "development",
+  "seedList": [
+    335728693,
+    2301588412,
+    1447181213,
+    509382645,
+    2843000203,
+    400656770,
+    1860793161,
+    2177749639,
+    3083192070,
+    2643762132
+  ],
+  "sourceHashes": {
+    "route_lifecycle_experiment.js": "3c10b1ad1fe84d24f1e6bcd722bfe4e17df4076f7f5f85825b8edb9ea53475eb",
+    "route_trial_units.js": "5124ddcca60f984034878e0e12b46f24fd9c66e7771f13cbd44d11ebff4246d9",
+    "route_residual_experiment.js": "a760da27fc184ca5923db4510fbca64ba9a46ba4b6b17cfde843f7da27769a75",
+    "residual_growth.js": "4692a9912c18eeef75a3138ab306d55f410f80b607f2bab607bfaa5fdb7a8956",
+    "route_growth_trial.js": "8f656d0c57a20135732d02e777395a3edd9be2f622a5fd5d65a5a476d7c3fe0d",
+    "route_growth_study.js": "82c3d08f54b4de9b79a6ba1700a9a5c44610c28b2ee030dcc52d0ae449dab1f1",
+    "growth_controller.js": "11530deb10a683b885f8037fbcb2eba8add9b99586ef92e369cb60fdda3b7403",
+    "ten_neuron_context_experiment.js": "f65ef8f3097e500d8d70fa69378bad7101a9a400ebf8c9a019c4cc588a9949c0"
+  },
+  "config": {
+    "phaseWindows": 60,
+    "trialWindows": 64,
+    "birthOpportunities": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32
+    ],
+    "probeEvery": 4,
+    "fitSize": 30,
+    "validationSize": 60,
+    "evaluationSize": 200,
+    "gainThreshold": 0.02,
+    "survivalGain": 0.01,
+    "minAge": 8,
+    "maxAge": 32,
+    "positiveChecks": 2,
+    "idleChecks": 3,
+    "recoveryAccuracy": 0.95,
+    "recoveryChecks": 2
+  },
+  "methods": [
+    "fixed2",
+    "fixed10",
+    "plateau",
+    "residualLife",
+    "plateauLife"
+  ],
+  "phases": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "limits": [
+    1,
+    2,
+    3
+  ]
+}

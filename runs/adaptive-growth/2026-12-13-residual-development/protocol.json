@@ -1,0 +1,73 @@
+{
+  "profile": "development",
+  "seedList": [
+    3859070142,
+    2491962892,
+    3790794803,
+    1616865418,
+    2183629431,
+    4088576349,
+    1639844760,
+    1575092289,
+    3703537112,
+    1994576088
+  ],
+  "settings": {
+    "epochs": 180,
+    "trainSize": 60,
+    "evaluationSize": 200,
+    "learningRate": 0.015,
+    "probeEvery": 4,
+    "minBirthEpoch": 8,
+    "cooldown": 8,
+    "fitSize": 30,
+    "validationSize": 60,
+    "minimumProbeGain": 0.02,
+    "positiveProbes": 2,
+    "mixedNoiseRate": 0.5,
+    "solvedWidth": 5,
+    "solvedWarmup": 60,
+    "birthWidths": [
+      2,
+      5
+    ],
+    "oldTaskWindows": 24,
+    "newTaskWarmup": 4,
+    "maturationWindows": 32
+  },
+  "environments": [
+    "solved",
+    "structured",
+    "noise",
+    "mixed"
+  ],
+  "methods": [
+    "fixedStart",
+    "fixed10",
+    "plateau",
+    "residual"
+  ],
+  "styles": [
+    "keep",
+    "random",
+    "zero",
+    "copy",
+    "residual"
+  ],
+  "checkpoints": [
+    0,
+    1,
+    4,
+    8,
+    16,
+    32
+  ],
+  "sourceHashes": {
+    "route_residual_experiment.js": "a760da27fc184ca5923db4510fbca64ba9a46ba4b6b17cfde843f7da27769a75",
+    "residual_growth.js": "4692a9912c18eeef75a3138ab306d55f410f80b607f2bab607bfaa5fdb7a8956",
+    "route_growth_trial.js": "8f656d0c57a20135732d02e777395a3edd9be2f622a5fd5d65a5a476d7c3fe0d",
+    "route_growth_study.js": "82c3d08f54b4de9b79a6ba1700a9a5c44610c28b2ee030dcc52d0ae449dab1f1",
+    "growth_controller.js": "11530deb10a683b885f8037fbcb2eba8add9b99586ef92e369cb60fdda3b7403",
+    "ten_neuron_context_experiment.js": "f65ef8f3097e500d8d70fa69378bad7101a9a400ebf8c9a019c4cc588a9949c0"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "profile": "development",
+  "config": {
+    "snapshots": [
+      8,
+      16,
+      32,
+      64,
+      96,
+      128
+    ],
+    "epochs": 180,
+    "delay": 8,
+    "short": 32,
+    "size": 60,
+    "width": 2,
+    "rate": 0.015,
+    "fitSize": 30,
+    "validationSize": 60,
+    "testSize": 500,
+    "diagnosticSize": 100,
+    "environments": [
+      "mixed",
+      "structured"
+    ],
+    "arms": [
+      "K",
+      "K-LR",
+      "Z",
+      "R",
+      "T"
+    ],
+    "seeds": 30,
+    "cutoff": 0.02
+  },
+  "seedList": [
+    642961299,
+    1122730542,
+    2196633410,
+    763605203,
+    385001582,
+    2181790129,
+    3828043018,
+    3359608385,
+    3576700992,
+    49551176,
+    3651611205,
+    1301700482,
+    2648724542,
+    3825609945,
+    3191706044,
+    1121813841,
+    2448607595,
+    541552208,
+    1987948245,
+    473955440,
+    1207536369,
+    3815363047,
+    954452997,
+    888032358,
+    2035626907,
+    2087540602,
+    4184055088,
+    1913293374,
+    1822975246,
+    1340080797
+  ],
+  "sourceHashes": {
+    "route_snapshot_experiment.js": "378f90088768dbe435438ea820950992392af87e76495e95038afbbf9a7f950c",
+    "review_plateau_veto.js": "3839d302c3ccdeb55bc89c1712194ce96c13c1e98ccfa291a9c2dad2f2131e4c",
+    "route_residual_experiment.js": "a760da27fc184ca5923db4510fbca64ba9a46ba4b6b17cfde843f7da27769a75",
+    "residual_growth.js": "4692a9912c18eeef75a3138ab306d55f410f80b607f2bab607bfaa5fdb7a8956",
+    "route_growth_trial.js": "8f656d0c57a20135732d02e777395a3edd9be2f622a5fd5d65a5a476d7c3fe0d",
+    "route_growth_study.js": "82c3d08f54b4de9b79a6ba1700a9a5c44610c28b2ee030dcc52d0ae449dab1f1",
+    "growth_controller.js": "11530deb10a683b885f8037fbcb2eba8add9b99586ef92e369cb60fdda3b7403",
+    "ten_neuron_context_experiment.js": "f65ef8f3097e500d8d70fa69378bad7101a9a400ebf8c9a019c4cc588a9949c0"
+  },
+  "node": "v24.19.0",
+  "primary": "mixed K.loss180 - Z.loss180; mean across six snapshots within each seed, then paired seed bootstrap",
+  "secondary": "loss32 and stream32 relative to snapshot, plus all other contrasts. No selection on short horizon.",
+  "costs": "Training and required initialization only. Offline probes are shared, charged separately, and not needed by Z/T. R includes fit cost. Holdout and diagnostic evaluation excluded."
+}

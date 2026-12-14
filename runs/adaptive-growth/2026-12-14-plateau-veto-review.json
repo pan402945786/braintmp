@@ -1,0 +1,2752 @@
+{
+  "base": "2026-12-14-single-birth-gate-followup",
+  "cutoff": 0.02,
+  "threshold": 0.002,
+  "mixed": {
+    "summary": {
+      "n": 30,
+      "harmfulOrTied": 7,
+      "smallPositive": 2,
+      "useful": 21,
+      "meanGain": 0.029895127980175764,
+      "byWindow": {
+        "8": {
+          "n": 22,
+          "harmfulOrTied": 5,
+          "smallPositive": 2,
+          "useful": 15,
+          "meanGain": 0.030132734928458624
+        },
+        "9": {
+          "n": 3,
+          "harmfulOrTied": 0,
+          "smallPositive": 0,
+          "useful": 3,
+          "meanGain": 0.04504208422121214
+        },
+        "10": {
+          "n": 3,
+          "harmfulOrTied": 1,
+          "smallPositive": 0,
+          "useful": 2,
+          "meanGain": 0.01744123274654989
+        },
+        "11": {
+          "n": 1,
+          "harmfulOrTied": 1,
+          "smallPositive": 0,
+          "useful": 0,
+          "meanGain": -0.009072168202440944
+        },
+        "12": {
+          "n": 1,
+          "harmfulOrTied": 0,
+          "smallPositive": 0,
+          "useful": 1,
+          "meanGain": 0.05555588827833813
+        }
+      },
+      "byScore": [
+        {
+          "range": "[-Infinity,0)",
+          "n": 2,
+          "harmfulOrTied": 0,
+          "smallPositive": 0,
+          "useful": 2,
+          "meanGain": 0.03845923794191358
+        },
+        {
+          "range": "[0,0.002)",
+          "n": 21,
+          "harmfulOrTied": 6,
+          "smallPositive": 1,
+          "useful": 14,
+          "meanGain": 0.028785469976726576
+        },
+        {
+          "range": "[0.002,0.004)",
+          "n": 7,
+          "harmfulOrTied": 1,
+          "smallPositive": 1,
+          "useful": 5,
+          "meanGain": 0.030777213430026817
+        },
+        {
+          "range": "[0.004,Infinity)",
+          "n": 0,
+          "harmfulOrTied": 0,
+          "smallPositive": 0,
+          "useful": 0,
+          "meanGain": null
+        }
+      ],
+      "rules": {
+        "single": {
+          "minimumGain": {
+            "allowed": 7,
+            "usefulAllowed": 5,
+            "missedVeto": 2,
+            "correctVeto": 7,
+            "falseVeto": 16,
+            "gainVsKeep": 0.007181349800339591,
+            "gainVsPlateau": -0.022713778179836174
+          },
+          "positiveOnly": {
+            "allowed": 7,
+            "usefulAllowed": 6,
+            "missedVeto": 1,
+            "correctVeto": 6,
+            "falseVeto": 17,
+            "gainVsKeep": 0.007181349800339591,
+            "gainVsPlateau": -0.022713778179836174
+          }
+        },
+        "scheduled": {
+          "minimumGain": {
+            "allowed": 1,
+            "usefulAllowed": 1,
+            "missedVeto": 0,
+            "correctVeto": 9,
+            "falseVeto": 20,
+            "gainVsKeep": 0.0018308934220903738,
+            "gainVsPlateau": -0.02806423455808539
+          },
+          "positiveOnly": {
+            "allowed": 1,
+            "usefulAllowed": 1,
+            "missedVeto": 0,
+            "correctVeto": 7,
+            "falseVeto": 22,
+            "gainVsKeep": 0.0018308934220903738,
+            "gainVsPlateau": -0.02806423455808539
+          }
+        }
+      },
+      "costs": {
+        "keepWork": 17658000,
+        "plateauWork": 26608704.933333334,
+        "standaloneGateWork": 25972205.766666666,
+        "singleWork": 19895979.033333335
+      },
+      "standaloneGateGain": 0.020386727183278098
+    },
+    "rows": [
+      {
+        "seed": 3247353267,
+        "t": 8,
+        "benefit": 0.009989572344293984,
+        "cleanAccuracyGain": 0.2038181818181818,
+        "score": 0.0007053066406494434,
+        "check": {
+          "gain": 0.0007053066406494434,
+          "signal": 0.0007266757794400696,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 25679479,
+        "standaloneGateGain": -0.043578013392816084,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 2591311847,
+        "t": 8,
+        "benefit": -0.01531444346172206,
+        "cleanAccuracyGain": 0.010363636363636353,
+        "score": 0.00017409694539975647,
+        "check": {
+          "gain": 0.00017409694539975647,
+          "signal": 0.0002234136331871401,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26432959,
+        "standaloneGateGain": 0.023751516397668038,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 3236180556,
+        "t": 8,
+        "benefit": 0.061843643812868665,
+        "cleanAccuracyGain": 0.19345454545454543,
+        "score": 0.000378809478797546,
+        "check": {
+          "gain": 0.000378809478797546,
+          "signal": 0.0004288977807655424,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 24809439,
+        "standaloneGateGain": 0.05253736231449335,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 2153999116,
+        "t": 8,
+        "benefit": 0.059258324716697564,
+        "cleanAccuracyGain": 0.2003636363636363,
+        "score": 0.0015293048312065732,
+        "check": {
+          "gain": 0.0015293048312065732,
+          "signal": 0.0015997224859247022,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26740859,
+        "standaloneGateGain": 0.04708610975555272,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 1290468342,
+        "t": 8,
+        "benefit": -0.07434737566646854,
+        "cleanAccuracyGain": -0.1721818181818182,
+        "score": 0.0010332471270152873,
+        "check": {
+          "gain": 0.0010332471270152873,
+          "signal": 0.001180309013472476,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26118459,
+        "standaloneGateGain": 0.04890518551526157,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 54214969,
+        "t": 8,
+        "benefit": 0.03725229249259354,
+        "cleanAccuracyGain": 0.20727272727272728,
+        "score": -0.000006083430609980078,
+        "check": {
+          "gain": -0.000006083430609980078,
+          "signal": 0.00005186218253122637,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26174759,
+        "standaloneGateGain": 0.07265813485042216,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 2774527601,
+        "t": 9,
+        "benefit": 0.04415781199506097,
+        "cleanAccuracyGain": 0.20181818181818179,
+        "score": 0.002074622046170384,
+        "check": {
+          "gain": 0.002074622046170384,
+          "signal": 0.002455930996568127,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26584358,
+        "standaloneGateWork": 26805079,
+        "standaloneGateGain": 0.0004931967012201666,
+        "singleWork": 26730258
+      },
+      {
+        "seed": 3525632444,
+        "t": 8,
+        "benefit": 0.07450627815277644,
+        "cleanAccuracyGain": 0.0012727272727272032,
+        "score": 0.0010377217340497799,
+        "check": {
+          "gain": 0.0010377217340497799,
+          "signal": 0.0011903223635918465,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26493219,
+        "standaloneGateGain": 0.07261675326434036,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 1917086805,
+        "t": 8,
+        "benefit": 0.01129008809577603,
+        "cleanAccuracyGain": 0.012363636363636354,
+        "score": 0.0025564336638190274,
+        "check": {
+          "gain": 0.0025564336638190274,
+          "signal": 0.003041045413019814,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26867979,
+        "standaloneGateGain": 0.04052818207760345,
+        "singleWork": 26783750
+      },
+      {
+        "seed": 4082181578,
+        "t": 8,
+        "benefit": -0.010953121452688674,
+        "cleanAccuracyGain": 0.006000000000000005,
+        "score": 0.0027556216014279766,
+        "check": {
+          "gain": 0.0027556216014279766,
+          "signal": 0.003272943428360756,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26865339,
+        "standaloneGateGain": 0.04217761226071559,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 2096662850,
+        "t": 8,
+        "benefit": 0.04161512360419106,
+        "cleanAccuracyGain": 0.19181818181818178,
+        "score": 0.0027435085458286605,
+        "check": {
+          "gain": 0.0027435085458286605,
+          "signal": 0.002917944638459328,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26869299,
+        "standaloneGateGain": 0.0017066265152332338,
+        "singleWork": 26783750
+      },
+      {
+        "seed": 3412536289,
+        "t": 8,
+        "benefit": 0.09728184227448455,
+        "cleanAccuracyGain": 0.3258181818181818,
+        "score": 0.00043018152728758693,
+        "check": {
+          "gain": 0.00043018152728758693,
+          "signal": 0.000483354845175037,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26366099,
+        "standaloneGateGain": 0.09506560991886004,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 3520160415,
+        "t": 10,
+        "benefit": -0.011094484504271307,
+        "cleanAccuracyGain": 0.02381818181818174,
+        "score": 0.0010508570162864033,
+        "check": {
+          "gain": 0.0010508570162864033,
+          "signal": 0.0012222370692072078,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26532186,
+        "standaloneGateWork": 25118659,
+        "standaloneGateGain": -0.003213029578693849,
+        "singleWork": 17804047
+      },
+      {
+        "seed": 4022526185,
+        "t": 8,
+        "benefit": 0.03172411149405541,
+        "cleanAccuracyGain": 0.2138181818181818,
+        "score": 0.0005120509003731809,
+        "check": {
+          "gain": 0.0005120509003731809,
+          "signal": 0.0005259892575141946,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26244259,
+        "standaloneGateGain": 0.050239390129603434,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 1059174417,
+        "t": 8,
+        "benefit": 0.037632328351876576,
+        "cleanAccuracyGain": -0.08945454545454545,
+        "score": 0.0019857759705168673,
+        "check": {
+          "gain": 0.0019857759705168673,
+          "signal": 0.0021415806653299198,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26803759,
+        "standaloneGateGain": -0.07799696821297708,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 4154570643,
+        "t": 9,
+        "benefit": 0.060311262180345104,
+        "cleanAccuracyGain": 0.19690909090909092,
+        "score": 0.0008743868767685539,
+        "check": {
+          "gain": 0.0008743868767685539,
+          "signal": 0.0010107628695163148,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26584358,
+        "standaloneGateWork": 26744819,
+        "standaloneGateGain": -0.08650764737065308,
+        "singleWork": 17805339
+      },
+      {
+        "seed": 2523448401,
+        "t": 11,
+        "benefit": -0.009072168202440944,
+        "cleanAccuracyGain": 0.0001818181818181719,
+        "score": 0.0008682446072686608,
+        "check": {
+          "gain": 0.0008682446072686608,
+          "signal": 0.000915532406402622,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26480014,
+        "standaloneGateWork": 23072140,
+        "standaloneGateGain": 0,
+        "singleWork": 17805395
+      },
+      {
+        "seed": 788231391,
+        "t": 10,
+        "benefit": 0.023751999352687347,
+        "cleanAccuracyGain": -0.16363636363636358,
+        "score": 0.000003922808452969387,
+        "check": {
+          "gain": 0.000003922808452969387,
+          "signal": 0.00010205593991980288,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26532186,
+        "standaloneGateWork": 25498699,
+        "standaloneGateGain": 0.06843681867398443,
+        "singleWork": 17804047
+      },
+      {
+        "seed": 129094297,
+        "t": 8,
+        "benefit": 0.054926802662711216,
+        "cleanAccuracyGain": 0.1883636363636363,
+        "score": 0.0022734419709867495,
+        "check": {
+          "gain": 0.0022734419709867495,
+          "signal": 0.002372050382565593,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26928239,
+        "standaloneGateGain": 0.054926802662711216,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 2327509281,
+        "t": 8,
+        "benefit": 0.11524300151265154,
+        "cleanAccuracyGain": 0.3203636363636364,
+        "score": 0.001962894002513851,
+        "check": {
+          "gain": 0.001962894002513851,
+          "signal": 0.0021309570928648553,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 25869499,
+        "standaloneGateGain": 0.05735211152964281,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 2099905092,
+        "t": 8,
+        "benefit": 0.05574086937967293,
+        "cleanAccuracyGain": 0.0003636363636363438,
+        "score": 0.0015638984787305248,
+        "check": {
+          "gain": 0.0015638984787305248,
+          "signal": 0.0017048121434788876,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23076100,
+        "standaloneGateGain": 0,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 1631287479,
+        "t": 9,
+        "benefit": 0.030657178488230352,
+        "cleanAccuracyGain": 0.24181818181818182,
+        "score": 0.00218155416573524,
+        "check": {
+          "gain": 0.00218155416573524,
+          "signal": 0.0023797940827845767,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26584358,
+        "standaloneGateWork": 26677959,
+        "standaloneGateGain": 0.054403914744739046,
+        "singleWork": 26731578
+      },
+      {
+        "seed": 55493301,
+        "t": 8,
+        "benefit": -0.07003323544417417,
+        "cleanAccuracyGain": -0.09090909090909094,
+        "score": 0.0009274326017249346,
+        "check": {
+          "gain": 0.0009274326017249346,
+          "signal": 0.001189372328550135,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26805079,
+        "standaloneGateGain": -0.07464327221009182,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 3907982951,
+        "t": 8,
+        "benefit": 0.04374661061690677,
+        "cleanAccuracyGain": 0.19999999999999996,
+        "score": 0.002439200290808874,
+        "check": {
+          "gain": 0.002439200290808874,
+          "signal": 0.0026565290831978053,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26865339,
+        "standaloneGateGain": 0.005490025829550604,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 1964032944,
+        "t": 10,
+        "benefit": 0.03966618339123362,
+        "cleanAccuracyGain": 0.1983636363636363,
+        "score": -0.0005448064535782841,
+        "check": {
+          "gain": -0.0005448064535782841,
+          "signal": -0.0005130311216463911,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26532186,
+        "standaloneGateWork": 23077420,
+        "standaloneGateGain": 0,
+        "singleWork": 17804047
+      },
+      {
+        "seed": 476361725,
+        "t": 12,
+        "benefit": 0.05555588827833813,
+        "cleanAccuracyGain": 0.18181818181818177,
+        "score": 0.0014141374137359747,
+        "check": {
+          "gain": 0.0014141374137359747,
+          "signal": 0.0015534861721621036,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          8,
+          12
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26427842,
+        "standaloneGateWork": 25935039,
+        "standaloneGateGain": 0.09232008992425755,
+        "singleWork": 17804103
+      },
+      {
+        "seed": 760562025,
+        "t": 8,
+        "benefit": -0.019143513344918484,
+        "cleanAccuracyGain": -0.003454545454545488,
+        "score": 0.0011629204616467863,
+        "check": {
+          "gain": 0.0011629204616467863,
+          "signal": 0.001228165408459189,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26367419,
+        "standaloneGateGain": 0.02993060567129313,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 1973313931,
+        "t": 8,
+        "benefit": 0.02484616939894968,
+        "cleanAccuracyGain": 0.20181818181818179,
+        "score": 0.0006080438779500079,
+        "check": {
+          "gain": 0.0006080438779500079,
+          "signal": 0.0006328099869651027,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26182679,
+        "standaloneGateGain": 0.028862136753983414,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 2717368214,
+        "t": 8,
+        "benefit": 0.051942577524178746,
+        "cleanAccuracyGain": 0.12090909090909097,
+        "score": 0.000651695335404833,
+        "check": {
+          "gain": 0.000651695335404833,
+          "signal": 0.0006983009779987366,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26430319,
+        "standaloneGateGain": -0.044011687132516686,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 4069719163,
+        "t": 8,
+        "benefit": 0.04387222136137692,
+        "cleanAccuracyGain": 0.2083636363636363,
+        "score": 0.0006571840435863984,
+        "check": {
+          "gain": 0.0006571840435863984,
+          "signal": 0.0007292456591083946,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 25245779,
+        "standaloneGateGain": 0.0020642479049551854,
+        "singleWork": 17805311
+      }
+    ]
+  },
+  "noise": {
+    "summary": {
+      "n": 30,
+      "harmfulOrTied": 13,
+      "smallPositive": 17,
+      "useful": 0,
+      "meanGain": -5.278787214087662e-7,
+      "byWindow": {
+        "8": {
+          "n": 12,
+          "harmfulOrTied": 5,
+          "smallPositive": 7,
+          "useful": 0,
+          "meanGain": -9.741706985163152e-7
+        },
+        "9": {
+          "n": 8,
+          "harmfulOrTied": 4,
+          "smallPositive": 4,
+          "useful": 0,
+          "meanGain": -4.747818628247913e-7
+        },
+        "10": {
+          "n": 4,
+          "harmfulOrTied": 3,
+          "smallPositive": 1,
+          "useful": 0,
+          "meanGain": -2.575839205820607e-7
+        },
+        "11": {
+          "n": 3,
+          "harmfulOrTied": 1,
+          "smallPositive": 2,
+          "useful": 0,
+          "meanGain": -6.6308452062457945e-9
+        },
+        "13": {
+          "n": 3,
+          "harmfulOrTied": 0,
+          "smallPositive": 3,
+          "useful": 0,
+          "meanGain": 2.3405662015936932e-7
+        }
+      },
+      "byScore": [
+        {
+          "range": "[-Infinity,0)",
+          "n": 18,
+          "harmfulOrTied": 6,
+          "smallPositive": 12,
+          "useful": 0,
+          "meanGain": 2.1897446387006724e-8
+        },
+        {
+          "range": "[0,0.002)",
+          "n": 12,
+          "harmfulOrTied": 7,
+          "smallPositive": 5,
+          "useful": 0,
+          "meanGain": -0.0000013525429731024257
+        },
+        {
+          "range": "[0.002,0.004)",
+          "n": 0,
+          "harmfulOrTied": 0,
+          "smallPositive": 0,
+          "useful": 0,
+          "meanGain": null
+        },
+        {
+          "range": "[0.004,Infinity)",
+          "n": 0,
+          "harmfulOrTied": 0,
+          "smallPositive": 0,
+          "useful": 0,
+          "meanGain": null
+        }
+      ],
+      "rules": {
+        "single": {
+          "minimumGain": {
+            "allowed": 0,
+            "usefulAllowed": 0,
+            "missedVeto": 0,
+            "correctVeto": 30,
+            "falseVeto": 0,
+            "gainVsKeep": 0,
+            "gainVsPlateau": 5.278787214087662e-7
+          },
+          "positiveOnly": {
+            "allowed": 0,
+            "usefulAllowed": 0,
+            "missedVeto": 0,
+            "correctVeto": 13,
+            "falseVeto": 17,
+            "gainVsKeep": 0,
+            "gainVsPlateau": 5.278787214087662e-7
+          }
+        },
+        "scheduled": {
+          "minimumGain": {
+            "allowed": 0,
+            "usefulAllowed": 0,
+            "missedVeto": 0,
+            "correctVeto": 30,
+            "falseVeto": 0,
+            "gainVsKeep": 0,
+            "gainVsPlateau": 5.278787214087662e-7
+          },
+          "positiveOnly": {
+            "allowed": 0,
+            "usefulAllowed": 0,
+            "missedVeto": 0,
+            "correctVeto": 13,
+            "falseVeto": 17,
+            "gainVsKeep": 0,
+            "gainVsPlateau": 5.278787214087662e-7
+          }
+        }
+      },
+      "costs": {
+        "keepWork": 17658000,
+        "plateauWork": 26566967.333333332,
+        "standaloneGateWork": 23075616,
+        "singleWork": 17804644.333333332
+      },
+      "standaloneGateGain": 0
+    },
+    "rows": [
+      {
+        "seed": 3247353267,
+        "t": 8,
+        "benefit": 8.815900987002578e-8,
+        "cleanAccuracyGain": null,
+        "score": -0.0000761640664676166,
+        "check": {
+          "gain": -0.0000761640664676166,
+          "signal": -0.00006307000603578684,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23066860,
+        "standaloneGateGain": 0,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 2591311847,
+        "t": 13,
+        "benefit": 9.597967087771053e-9,
+        "cleanAccuracyGain": null,
+        "score": 0.00041033516265683083,
+        "check": {
+          "gain": 0.00041033516265683083,
+          "signal": 0.0004975670396730572,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          8,
+          12
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26375670,
+        "standaloneGateWork": 23073460,
+        "standaloneGateGain": 0,
+        "singleWork": 17805451
+      },
+      {
+        "seed": 3236180556,
+        "t": 8,
+        "benefit": 0.0000010900845406336401,
+        "cleanAccuracyGain": null,
+        "score": 0.00010513382748728546,
+        "check": {
+          "gain": 0.00010513382748728546,
+          "signal": 0.00012231432127686267,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23085340,
+        "standaloneGateGain": 0,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 2153999116,
+        "t": 13,
+        "benefit": 5.84678030213226e-7,
+        "cleanAccuracyGain": null,
+        "score": 0.00010465703041398838,
+        "check": {
+          "gain": 0.00010465703041398838,
+          "signal": 0.00011761748972520902,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          8,
+          12
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26375670,
+        "standaloneGateWork": 23080060,
+        "standaloneGateGain": 0,
+        "singleWork": 17804131
+      },
+      {
+        "seed": 1290468342,
+        "t": 11,
+        "benefit": -6.707997988186776e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.0005243984586227982,
+        "check": {
+          "gain": -0.0005243984586227982,
+          "signal": -0.0004777953039277465,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26480014,
+        "standaloneGateWork": 23081380,
+        "standaloneGateGain": 0,
+        "singleWork": 17804075
+      },
+      {
+        "seed": 54214969,
+        "t": 8,
+        "benefit": -0.0000021842704098773424,
+        "cleanAccuracyGain": null,
+        "score": -0.000036829369957130105,
+        "check": {
+          "gain": -0.000036829369957130105,
+          "signal": 0.000010816078298798056,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23070820,
+        "standaloneGateGain": 0,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 2774527601,
+        "t": 8,
+        "benefit": -0.00000745126145762498,
+        "cleanAccuracyGain": null,
+        "score": 0.0001003200538687228,
+        "check": {
+          "gain": 0.0001003200538687228,
+          "signal": 0.00010475636273434793,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23076100,
+        "standaloneGateGain": 0,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 3525632444,
+        "t": 8,
+        "benefit": -4.977667540373432e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.00015615065613443642,
+        "check": {
+          "gain": -0.00015615065613443642,
+          "signal": -0.00014068353381103298,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23073460,
+        "standaloneGateGain": 0,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 1917086805,
+        "t": 8,
+        "benefit": 3.730334392493262e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.0008725401194869814,
+        "check": {
+          "gain": -0.0008725401194869814,
+          "signal": -0.0008060063097827168,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23086660,
+        "standaloneGateGain": 0,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 4082181578,
+        "t": 8,
+        "benefit": -2.8738130586347665e-7,
+        "cleanAccuracyGain": null,
+        "score": 0.00025066900141904936,
+        "check": {
+          "gain": 0.00025066900141904936,
+          "signal": 0.00026211008799142407,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23081380,
+        "standaloneGateGain": 0,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 2096662850,
+        "t": 10,
+        "benefit": -2.190182304406818e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.00012853740431961264,
+        "check": {
+          "gain": -0.00012853740431961264,
+          "signal": -0.00011356561019164354,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26532186,
+        "standaloneGateWork": 23073460,
+        "standaloneGateGain": 0,
+        "singleWork": 17804047
+      },
+      {
+        "seed": 3412536289,
+        "t": 11,
+        "benefit": 6.451655705230763e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.00024998705329797217,
+        "check": {
+          "gain": -0.00024998705329797217,
+          "signal": -0.00023568805899468382,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26480014,
+        "standaloneGateWork": 23074780,
+        "standaloneGateGain": 0,
+        "singleWork": 17804075
+      },
+      {
+        "seed": 3520160415,
+        "t": 10,
+        "benefit": -4.733586491667552e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.0005707847444574281,
+        "check": {
+          "gain": -0.0005707847444574281,
+          "signal": -0.0004650914755259953,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26532186,
+        "standaloneGateWork": 23076100,
+        "standaloneGateGain": 0,
+        "singleWork": 17804047
+      },
+      {
+        "seed": 4022526185,
+        "t": 8,
+        "benefit": 1.5225401805984973e-7,
+        "cleanAccuracyGain": null,
+        "score": 0.0003893888938032538,
+        "check": {
+          "gain": 0.0003893888938032538,
+          "signal": 0.00040995967571058806,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23070820,
+        "standaloneGateGain": 0,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 1059174417,
+        "t": 9,
+        "benefit": 0.000001221057437827966,
+        "cleanAccuracyGain": null,
+        "score": -0.00009195004358513526,
+        "check": {
+          "gain": -0.00009195004358513526,
+          "signal": -0.000051492325386903336,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26584358,
+        "standaloneGateWork": 23072140,
+        "standaloneGateGain": 0,
+        "singleWork": 17805339
+      },
+      {
+        "seed": 4154570643,
+        "t": 9,
+        "benefit": 6.623113923964752e-8,
+        "cleanAccuracyGain": null,
+        "score": -0.00006168157373208493,
+        "check": {
+          "gain": -0.00006168157373208493,
+          "signal": -0.00006138378536969326,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26584358,
+        "standaloneGateWork": 23077420,
+        "standaloneGateGain": 0,
+        "singleWork": 17804019
+      },
+      {
+        "seed": 2523448401,
+        "t": 8,
+        "benefit": 3.770637737599003e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.0014187533268601072,
+        "check": {
+          "gain": -0.0014187533268601072,
+          "signal": -0.0013572884132232181,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23072140,
+        "standaloneGateGain": 0,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 788231391,
+        "t": 8,
+        "benefit": -0.000004274129965065043,
+        "cleanAccuracyGain": null,
+        "score": 0.00003976913357765496,
+        "check": {
+          "gain": 0.00003976913357765496,
+          "signal": 0.00009604932368800026,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23073460,
+        "standaloneGateGain": 0,
+        "singleWork": 17803991
+      },
+      {
+        "seed": 129094297,
+        "t": 8,
+        "benefit": 3.7924564333380317e-7,
+        "cleanAccuracyGain": null,
+        "score": 0.00033430574443964016,
+        "check": {
+          "gain": 0.00033430574443964016,
+          "signal": 0.00037654271291392917,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23076100,
+        "standaloneGateGain": 0,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 2327509281,
+        "t": 11,
+        "benefit": 5.741692676863863e-9,
+        "cleanAccuracyGain": null,
+        "score": -0.00039063670575171844,
+        "check": {
+          "gain": -0.00039063670575171844,
+          "signal": -0.00033820576250151533,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26480014,
+        "standaloneGateWork": 23068180,
+        "standaloneGateGain": 0,
+        "singleWork": 17804075
+      },
+      {
+        "seed": 2099905092,
+        "t": 10,
+        "benefit": -8.441444010465204e-7,
+        "cleanAccuracyGain": null,
+        "score": 0.00003976598277738925,
+        "check": {
+          "gain": 0.00003976598277738925,
+          "signal": 0.00008331824496554549,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26532186,
+        "standaloneGateWork": 23070820,
+        "standaloneGateGain": 0,
+        "singleWork": 17805367
+      },
+      {
+        "seed": 1631287479,
+        "t": 13,
+        "benefit": 1.0789386317711092e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.00007233032221087568,
+        "check": {
+          "gain": -0.00007233032221087568,
+          "signal": -0.00006717951877936668,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          8,
+          12
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26375670,
+        "standaloneGateWork": 23074780,
+        "standaloneGateGain": 0,
+        "singleWork": 17804131
+      },
+      {
+        "seed": 55493301,
+        "t": 8,
+        "benefit": 5.44921085365857e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.0003171013566341568,
+        "check": {
+          "gain": -0.0003171013566341568,
+          "signal": -0.00027151673234458343,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23078740,
+        "standaloneGateGain": 0,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 3907982951,
+        "t": 10,
+        "benefit": 5.061855983257146e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.0003172111007388661,
+        "check": {
+          "gain": -0.0003172111007388661,
+          "signal": -0.00021795787167828894,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26532186,
+        "standaloneGateWork": 23072140,
+        "standaloneGateGain": 0,
+        "singleWork": 17804047
+      },
+      {
+        "seed": 1964032944,
+        "t": 9,
+        "benefit": 5.554317050737723e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.00009721498622109773,
+        "check": {
+          "gain": -0.00009721498622109773,
+          "signal": -0.000043798361525726385,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26584358,
+        "standaloneGateWork": 23074780,
+        "standaloneGateGain": 0,
+        "singleWork": 17804019
+      },
+      {
+        "seed": 476361725,
+        "t": 9,
+        "benefit": -0.000004731614239972259,
+        "cleanAccuracyGain": null,
+        "score": 0.00009879722794204155,
+        "check": {
+          "gain": 0.00009879722794204155,
+          "signal": 0.0001167933937226024,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26584358,
+        "standaloneGateWork": 23076100,
+        "standaloneGateGain": 0,
+        "singleWork": 17805339
+      },
+      {
+        "seed": 760562025,
+        "t": 9,
+        "benefit": 4.756203648703661e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.00011504205287334465,
+        "check": {
+          "gain": -0.00011200355379770838,
+          "signal": -0.00011504205287334465,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26584358,
+        "standaloneGateWork": 23074780,
+        "standaloneGateGain": 0,
+        "singleWork": 17804019
+      },
+      {
+        "seed": 1973313931,
+        "t": 9,
+        "benefit": -3.998565951679467e-7,
+        "cleanAccuracyGain": null,
+        "score": 0.00011851986509282636,
+        "check": {
+          "gain": 0.00011851986509282636,
+          "signal": 0.0001550571350407187,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26584358,
+        "standaloneGateWork": 23076100,
+        "standaloneGateGain": 0,
+        "singleWork": 17804019
+      },
+      {
+        "seed": 2717368214,
+        "t": 9,
+        "benefit": -4.5798791181717036e-7,
+        "cleanAccuracyGain": null,
+        "score": 0.0011998418462300941,
+        "check": {
+          "gain": 0.0011998418462300941,
+          "signal": 0.0013302509944504888,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26584358,
+        "standaloneGateWork": 23076100,
+        "standaloneGateGain": 0,
+        "singleWork": 17805339
+      },
+      {
+        "seed": 4069719163,
+        "t": 9,
+        "benefit": -5.271368026527057e-7,
+        "cleanAccuracyGain": null,
+        "score": -0.0006300678794020048,
+        "check": {
+          "gain": -0.0006300678794020048,
+          "signal": -0.0006012611695735874,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26584358,
+        "standaloneGateWork": 23084020,
+        "standaloneGateGain": 0,
+        "singleWork": 17804019
+      }
+    ]
+  },
+  "structured": {
+    "summary": {
+      "n": 30,
+      "harmfulOrTied": 15,
+      "smallPositive": 1,
+      "useful": 14,
+      "meanGain": -0.031675788750852446,
+      "byWindow": {
+        "8": {
+          "n": 23,
+          "harmfulOrTied": 10,
+          "smallPositive": 1,
+          "useful": 12,
+          "meanGain": 0.002204742794852019
+        },
+        "14": {
+          "n": 1,
+          "harmfulOrTied": 1,
+          "smallPositive": 0,
+          "useful": 0,
+          "meanGain": -0.4161813172530418
+        },
+        "15": {
+          "n": 2,
+          "harmfulOrTied": 1,
+          "smallPositive": 0,
+          "useful": 1,
+          "meanGain": 0.019050434007762573
+        },
+        "16": {
+          "n": 1,
+          "harmfulOrTied": 1,
+          "smallPositive": 0,
+          "useful": 0,
+          "meanGain": -0.13107904614478771
+        },
+        "18": {
+          "n": 1,
+          "harmfulOrTied": 1,
+          "smallPositive": 0,
+          "useful": 0,
+          "meanGain": -0.5603050910461234
+        },
+        "19": {
+          "n": 1,
+          "harmfulOrTied": 0,
+          "smallPositive": 0,
+          "useful": 1,
+          "meanGain": 0.09196639823963182
+        },
+        "25": {
+          "n": 1,
+          "harmfulOrTied": 1,
+          "smallPositive": 0,
+          "useful": 0,
+          "meanGain": -0.023484558618373952
+        }
+      },
+      "byScore": [
+        {
+          "range": "[-Infinity,0)",
+          "n": 3,
+          "harmfulOrTied": 2,
+          "smallPositive": 0,
+          "useful": 1,
+          "meanGain": -0.07235443002758468
+        },
+        {
+          "range": "[0,0.002)",
+          "n": 4,
+          "harmfulOrTied": 2,
+          "smallPositive": 0,
+          "useful": 2,
+          "meanGain": 0.00041012694118366944
+        },
+        {
+          "range": "[0.002,0.004)",
+          "n": 3,
+          "harmfulOrTied": 1,
+          "smallPositive": 0,
+          "useful": 2,
+          "meanGain": 0.01898818494999625
+        },
+        {
+          "range": "[0.004,Infinity)",
+          "n": 20,
+          "harmfulOrTied": 10,
+          "smallPositive": 1,
+          "useful": 9,
+          "meanGain": -0.03959077175287714
+        }
+      ],
+      "rules": {
+        "single": {
+          "minimumGain": {
+            "allowed": 23,
+            "usefulAllowed": 11,
+            "missedVeto": 12,
+            "correctVeto": 4,
+            "falseVeto": 3,
+            "gainVsKeep": -0.024495029340251797,
+            "gainVsPlateau": 0.007180759410600646
+          },
+          "positiveOnly": {
+            "allowed": 23,
+            "usefulAllowed": 12,
+            "missedVeto": 11,
+            "correctVeto": 4,
+            "falseVeto": 3,
+            "gainVsKeep": -0.024495029340251797,
+            "gainVsPlateau": 0.007180759410600646
+          }
+        },
+        "scheduled": {
+          "minimumGain": {
+            "allowed": 18,
+            "usefulAllowed": 9,
+            "missedVeto": 9,
+            "correctVeto": 7,
+            "falseVeto": 5,
+            "gainVsKeep": -0.007154540760709207,
+            "gainVsPlateau": 0.024521247990143248
+          },
+          "positiveOnly": {
+            "allowed": 18,
+            "usefulAllowed": 10,
+            "missedVeto": 8,
+            "correctVeto": 7,
+            "falseVeto": 5,
+            "gainVsKeep": -0.007154540760709207,
+            "gainVsPlateau": 0.024521247990143248
+          }
+        }
+      },
+      "costs": {
+        "keepWork": 17658000,
+        "plateauWork": 26521751.6,
+        "standaloneGateWork": 26397109.766666666,
+        "singleWork": 24670782.5
+      },
+      "standaloneGateGain": 0.018162617508733124
+    },
+    "rows": [
+      {
+        "seed": 3247353267,
+        "t": 8,
+        "benefit": 0.20308056606348357,
+        "cleanAccuracyGain": null,
+        "score": 0.004501207437003627,
+        "check": {
+          "gain": 0.004501207437003627,
+          "signal": 0.0055312600023347605,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 24856499,
+        "standaloneGateGain": -0.08053471192520989,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 2591311847,
+        "t": 8,
+        "benefit": 0.023151278525215035,
+        "cleanAccuracyGain": null,
+        "score": 0.015860886758080363,
+        "check": {
+          "gain": 0.015860886758080363,
+          "signal": 0.020302776896560855,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26744819,
+        "standaloneGateGain": 0.45108389924142256,
+        "singleWork": 26783750
+      },
+      {
+        "seed": 3236180556,
+        "t": 8,
+        "benefit": 0.07090477060969258,
+        "cleanAccuracyGain": null,
+        "score": 0.002034781060628558,
+        "check": {
+          "gain": 0.002034781060628558,
+          "signal": 0.002107920445393144,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26928239,
+        "standaloneGateGain": 0.07090477060969258,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 2153999116,
+        "t": 8,
+        "benefit": -0.0007487960013075057,
+        "cleanAccuracyGain": null,
+        "score": 0.010669403834836631,
+        "check": {
+          "gain": 0.010669403834836631,
+          "signal": 0.011994541900704304,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26929559,
+        "standaloneGateGain": -0.0007487960013075057,
+        "singleWork": 26783750
+      },
+      {
+        "seed": 1290468342,
+        "t": 8,
+        "benefit": 0.21632695759539272,
+        "cleanAccuracyGain": null,
+        "score": 0.006356963408134344,
+        "check": {
+          "gain": 0.006356963408134344,
+          "signal": 0.008933006956137827,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26928239,
+        "standaloneGateGain": 0.21632695759539272,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 54214969,
+        "t": 8,
+        "benefit": 0.22525487344302714,
+        "cleanAccuracyGain": null,
+        "score": 0.0012671026593919336,
+        "check": {
+          "gain": 0.0012671026593919336,
+          "signal": 0.0013400212897336716,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26428999,
+        "standaloneGateGain": 0.6537705812421194,
+        "singleWork": 17805311
+      },
+      {
+        "seed": 2774527601,
+        "t": 15,
+        "benefit": -0.17795064217759815,
+        "cleanAccuracyGain": null,
+        "score": -0.009073760790414996,
+        "check": {
+          "gain": 0.0019921639149944634,
+          "signal": -0.009073760790414996,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          8,
+          12
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26271326,
+        "standaloneGateWork": 26744819,
+        "standaloneGateGain": 0.030765411112860408,
+        "singleWork": 17805507
+      },
+      {
+        "seed": 3525632444,
+        "t": 8,
+        "benefit": -0.37468556158599875,
+        "cleanAccuracyGain": null,
+        "score": 0.005703513812618462,
+        "check": {
+          "gain": 0.005703513812618462,
+          "signal": 0.006162326189257137,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26928239,
+        "standaloneGateGain": -0.37468556158599875,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 1917086805,
+        "t": 8,
+        "benefit": -0.20134612046586536,
+        "cleanAccuracyGain": null,
+        "score": 0.013302915445295473,
+        "check": {
+          "gain": 0.013302915445295473,
+          "signal": 0.014167883162980156,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26930879,
+        "standaloneGateGain": -0.20134612046586536,
+        "singleWork": 26783750
+      },
+      {
+        "seed": 4082181578,
+        "t": 15,
+        "benefit": 0.2160515101931233,
+        "cleanAccuracyGain": null,
+        "score": 0.0013361544408315258,
+        "check": {
+          "gain": 0.0013361544408315258,
+          "signal": 0.00686494458682547,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          8,
+          12
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26271326,
+        "standaloneGateWork": 25741059,
+        "standaloneGateGain": 0.3942663405151409,
+        "singleWork": 17804187
+      },
+      {
+        "seed": 2096662850,
+        "t": 18,
+        "benefit": -0.5603050910461234,
+        "cleanAccuracyGain": null,
+        "score": 0.007616437122221966,
+        "check": {
+          "gain": 0.007616437122221966,
+          "signal": 0.013011229427393457,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": false,
+        "scheduledWindows": [
+          12,
+          16
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26114810,
+        "standaloneGateWork": 26680599,
+        "standaloneGateGain": -0.5869552411070698,
+        "singleWork": 26262030
+      },
+      {
+        "seed": 3412536289,
+        "t": 8,
+        "benefit": -0.16136319969576696,
+        "cleanAccuracyGain": null,
+        "score": 0.002270383473906394,
+        "check": {
+          "gain": 0.002270383473906394,
+          "signal": 0.002371220512183093,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26867979,
+        "standaloneGateGain": -0.15513908694343836,
+        "singleWork": 26783750
+      },
+      {
+        "seed": 3520160415,
+        "t": 14,
+        "benefit": -0.4161813172530418,
+        "cleanAccuracyGain": null,
+        "score": 0.0010902866018603213,
+        "check": {
+          "gain": 0.0010902866018603213,
+          "signal": 0.004357100434873475,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          8,
+          12
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26323498,
+        "standaloneGateWork": 23097220,
+        "standaloneGateGain": 0,
+        "singleWork": 17805479
+      },
+      {
+        "seed": 4022526185,
+        "t": 8,
+        "benefit": 0.021811098578150778,
+        "cleanAccuracyGain": null,
+        "score": 0.02104994000253571,
+        "check": {
+          "gain": 0.02104994000253571,
+          "signal": 0.025112761661155503,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26929559,
+        "standaloneGateGain": 0.021811098578150778,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 1059174417,
+        "t": 8,
+        "benefit": 0.18415992904752126,
+        "cleanAccuracyGain": null,
+        "score": 0.019691076401655627,
+        "check": {
+          "gain": 0.019691076401655627,
+          "signal": 0.03227102524403056,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26929559,
+        "standaloneGateGain": 0.18415992904752126,
+        "singleWork": 26783750
+      },
+      {
+        "seed": 4154570643,
+        "t": 8,
+        "benefit": -0.4274768555645767,
+        "cleanAccuracyGain": null,
+        "score": 0.007931926342014521,
+        "check": {
+          "gain": 0.007931926342014521,
+          "signal": 0.008333872544314232,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26928239,
+        "standaloneGateGain": -0.4274768555645767,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 2523448401,
+        "t": 8,
+        "benefit": -0.02396773718094436,
+        "cleanAccuracyGain": null,
+        "score": 0.006591441030501108,
+        "check": {
+          "gain": 0.006591441030501108,
+          "signal": 0.007943795125459235,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26929559,
+        "standaloneGateGain": -0.02396773718094436,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 788231391,
+        "t": 8,
+        "benefit": 0.14742298393606312,
+        "cleanAccuracyGain": null,
+        "score": 0.0034877296316125615,
+        "check": {
+          "gain": 0.0034877296316125615,
+          "signal": 0.0040083347742513875,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26929559,
+        "standaloneGateGain": 0.14742298393606312,
+        "singleWork": 26783750
+      },
+      {
+        "seed": 129094297,
+        "t": 8,
+        "benefit": 0.0011158252294132254,
+        "cleanAccuracyGain": null,
+        "score": 0.02118641043975494,
+        "check": {
+          "gain": 0.02118641043975494,
+          "signal": 0.025094016906957804,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26928239,
+        "standaloneGateGain": 0.0011158252294132254,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 2327509281,
+        "t": 16,
+        "benefit": -0.13107904614478771,
+        "cleanAccuracyGain": null,
+        "score": -0.004478121167541705,
+        "check": {
+          "gain": 0.002844693645927912,
+          "signal": -0.004478121167541705,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          12,
+          16
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26219154,
+        "standaloneGateWork": 23099860,
+        "standaloneGateGain": 0,
+        "singleWork": 17805535
+      },
+      {
+        "seed": 2099905092,
+        "t": 8,
+        "benefit": -0.36826224063049706,
+        "cleanAccuracyGain": null,
+        "score": 0.01003283507701867,
+        "check": {
+          "gain": 0.01003283507701867,
+          "signal": 0.011357377177808707,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26929559,
+        "standaloneGateGain": -0.36826224063049706,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 1631287479,
+        "t": 19,
+        "benefit": 0.09196639823963182,
+        "cleanAccuracyGain": null,
+        "score": -0.01564750490808442,
+        "check": {
+          "gain": 0.0013393955120711667,
+          "signal": -0.01564750490808442,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          12,
+          16
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26062638,
+        "standaloneGateWork": 26929559,
+        "standaloneGateGain": 0.1141441491000954,
+        "singleWork": 17804299
+      },
+      {
+        "seed": 55493301,
+        "t": 8,
+        "benefit": 0.35501904118668126,
+        "cleanAccuracyGain": null,
+        "score": 0.030333253698911006,
+        "check": {
+          "gain": 0.030333253698911006,
+          "signal": 0.03577861762184368,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26928239,
+        "standaloneGateGain": 0.35501904118668126,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 3907982951,
+        "t": 8,
+        "benefit": -0.5649412565857013,
+        "cleanAccuracyGain": null,
+        "score": 0.055097046439441785,
+        "check": {
+          "gain": 0.055097046439441785,
+          "signal": 0.06550612684930839,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26929559,
+        "standaloneGateGain": -0.5649412565857013,
+        "singleWork": 26783750
+      },
+      {
+        "seed": 1964032944,
+        "t": 8,
+        "benefit": 0.1605785248141693,
+        "cleanAccuracyGain": null,
+        "score": 0.004702274743397564,
+        "check": {
+          "gain": 0.004702274743397564,
+          "signal": 0.005222983280040038,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26928239,
+        "standaloneGateGain": 0.1605785248141693,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 476361725,
+        "t": 8,
+        "benefit": -0.024778211233086322,
+        "cleanAccuracyGain": null,
+        "score": 0.006506527408295455,
+        "check": {
+          "gain": 0.006506527408295455,
+          "signal": 0.007095935823211539,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": false,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 23066860,
+        "standaloneGateGain": 0,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 760562025,
+        "t": 8,
+        "benefit": -0.16838898351927156,
+        "cleanAccuracyGain": null,
+        "score": 0.059995028277682515,
+        "check": {
+          "gain": 0.059995028277682515,
+          "signal": 0.12560219371210013,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 145900
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26929559,
+        "standaloneGateGain": -0.16838898351927156,
+        "singleWork": 26782430
+      },
+      {
+        "seed": 1973313931,
+        "t": 8,
+        "benefit": 0.5770029172592319,
+        "cleanAccuracyGain": null,
+        "score": 0.008043639699345522,
+        "check": {
+          "gain": 0.008043639699345522,
+          "signal": 0.009658807523936745,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26930879,
+        "standaloneGateGain": 0.5770029172592319,
+        "singleWork": 26783750
+      },
+      {
+        "seed": 2717368214,
+        "t": 25,
+        "benefit": -0.023484558618373952,
+        "cleanAccuracyGain": null,
+        "score": 0.00041717805507327443,
+        "check": {
+          "gain": 0.0013029863224086737,
+          "signal": 0.00041717805507327443,
+          "atTarget": false,
+          "allow": false,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": false,
+        "scheduled": false,
+        "scheduledWindows": [
+          20,
+          24
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 25749606,
+        "standaloneGateWork": 26928239,
+        "standaloneGateGain": -0.06188659315265099,
+        "singleWork": 17805787
+      },
+      {
+        "seed": 4069719163,
+        "t": 8,
+        "benefit": 0.18083928045657033,
+        "cleanAccuracyGain": null,
+        "score": 0.00479691185312558,
+        "check": {
+          "gain": 0.00479691185312558,
+          "signal": 0.005059931232760427,
+          "atTarget": false,
+          "allow": true,
+          "extraEpisodes": 90,
+          "work": 147220
+        },
+        "single": true,
+        "scheduled": true,
+        "scheduledWindows": [
+          4,
+          8
+        ],
+        "keepWork": 17658000,
+        "plateauWork": 26636530,
+        "standaloneGateWork": 26930879,
+        "standaloneGateGain": 0.18083928045657033,
+        "singleWork": 26783750
+      }
+    ]
+  }
+}

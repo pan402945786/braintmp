@@ -1,4 +1,4 @@
-﻿'use strict';
+'use strict';
 
 const assert = require('node:assert/strict');
 const crypto = require('node:crypto');
@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { RecurrentPredictor, RNG } = require('./ten_neuron_context_experiment');
 const { SETTINGS, createDataset, datasets, episodeWork } = require('./route_growth_study');
-const { makeGrowthController } = require('./growth_controller');
+const { PARAMETERS, makeGrowthController } = require('./growth_controller');
 
 const HORIZON = 16;
 const WARMUP = 4;
@@ -89,25 +89,42 @@ function getStream(seed, scenario) {
   return { windows, evaluation: data.evaluation };
 }
 
+function matchSolvedTrials(seed, windows, evaluation, trials) {
+  const matches = [];
+  for (const treatment of trials) {
+    if (treatment.width >= PARAMETERS.maxWidth) continue;
+    // A fixed-width branch can reach target at the width the treatment had before birth.
+    const model = new RecurrentPredictor(treatment.width, seedFor(seed, 'initialization'));
+    for (let epoch = 1; epoch <= windows.length - HORIZON; epoch++) {
+      const metrics = feedWindow(model, windows[epoch - 1]);
+      if (epoch < treatment.epoch || metrics.delayedAccuracy < PARAMETERS.targetAccuracy ||
+          metrics.delayedLoss > PARAMETERS.targetLoss) continue;
+      matches.push({ epoch, width: treatment.width, treatmentEpoch: treatment.epoch,
+        source: 'parallel-fixed', metrics, ...runTrial(model, windows.slice(epoch, epoch + HORIZON),
+          seedFor(seed, `solved-birth:${treatment.width}:${epoch}`), evaluation) });
+      break;
+    }
+  }
+  return matches;
+}
+
 function replay(seed, scenario, trace) {
   const { windows, evaluation } = getStream(seed, scenario);
   const model = new RecurrentPredictor(2, seedFor(seed, 'initialization'));
   const scheduledGrowth = new Set(trace.structure.filter((event) => event.grow).map((event) => event.epoch));
   const trials = [];
-  const solved = [];
   for (let epoch = 1; epoch <= SETTINGS.epochs; epoch++) {
-    const metrics = feedWindow(model, windows[epoch - 1]);
+    feedWindow(model, windows[epoch - 1]);
     const birthSeed = seedFor(seed, `birth:${epoch}`);
     if (epoch <= SETTINGS.epochs - HORIZON) {
       const trial = () => ({ epoch, width: model.activeNeurons,
         ...runTrial(model, windows.slice(epoch, epoch + HORIZON), birthSeed, evaluation) });
       if (scheduledGrowth.has(epoch) && trials.length < MAX_TRIALS) trials.push(trial());
-      if (scenario === 'standard' && solved.length === 0 && metrics.delayedAccuracy >= 0.98 && metrics.delayedLoss <= 0.05 &&
-          model.activeNeurons < 10 && trials.some((entry) => entry.width === model.activeNeurons)) solved.push(trial());
     }
     if (scheduledGrowth.has(epoch)) model.grow(birthSeed);
   }
   assert.deepEqual(model.evaluate(evaluation, false, true), trace.evaluation, 'Replay diverged from the recorded development run');
+  const solved = scenario === 'standard' ? matchSolvedTrials(seed, windows, evaluation, trials) : [];
   return { seed, scenario, trials, solved };
 }
 
@@ -205,10 +222,12 @@ function main() {
   });
   const summary = Object.fromEntries(['standard', 'noise'].map((scenario) => [scenario,
     (onlineMode || longTrial ? summarizeOnline : summarize)(runs.filter((row) => row.scenario === scenario))]));
-  const file = longTrial ? 'online-long-diagnostic.json' : onlineMode ? 'online-diagnostic.json' : 'trial-diagnostic-full.json';
-  const protocol = onlineMode || longTrial ? { horizon, scoredWindows: 4 } : { horizon: HORIZON, warmup: WARMUP, maxTrials: MAX_TRIALS };
+  const file = longTrial ? 'online-long-diagnostic.json' : onlineMode ? 'online-diagnostic.json' : 'trial-diagnostic-fixed-matches.json';
+  const protocol = onlineMode || longTrial ? { horizon, scoredWindows: 4 } : { horizon: HORIZON, warmup: WARMUP, maxTrials: MAX_TRIALS, solvedSource: 'parallel-fixed' };
   fs.writeFileSync(path.join(directory, file), `${JSON.stringify({ ...protocol, summary, runs }, null, 2)}\n`, { flag: 'wx' });
   console.log(JSON.stringify(summary, null, 2));
 }
 
 if (require.main === module) main();
+
+module.exports = { feedWindow, fork, matchSolvedTrials, mean, seedFor, shouldAccept };

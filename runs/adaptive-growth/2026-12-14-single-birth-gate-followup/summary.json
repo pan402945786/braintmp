@@ -1,0 +1,2690 @@
+{
+  "n": 30,
+  "environments": {
+    "structured": {
+      "arms": {
+        "keep": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.6618181818181817,
+            "loss": 0.7179134209669832,
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2
+          },
+          "budget": {
+            "accuracy": 0.6618181818181817,
+            "loss": 0.7179134209669832,
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2
+          }
+        },
+        "fixedZero": {
+          "births": 30,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.6751636363636364,
+            "loss": 0.7131119349623971,
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3
+          },
+          "budget": {
+            "accuracy": 0.6751636363636364,
+            "loss": 0.7131119349623971,
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3
+          }
+        },
+        "fixedResidual": {
+          "births": 30,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.6354060606060604,
+            "loss": 0.7762890382232018,
+            "work": 26718208,
+            "exposure": 10800,
+            "extraEpisodes": 30,
+            "width": 3
+          },
+          "budget": {
+            "accuracy": 0.6358424242424242,
+            "loss": 0.7741976596061784,
+            "work": 26635543,
+            "exposure": 10767,
+            "extraEpisodes": 30,
+            "width": 3
+          }
+        },
+        "gate020Zero": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.6618181818181817,
+            "loss": 0.7179134209669832,
+            "work": 23081644,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          },
+          "budget": {
+            "accuracy": 0.6618181818181817,
+            "loss": 0.7179134209669832,
+            "work": 23081644,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          }
+        },
+        "gate020Residual": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.6618181818181817,
+            "loss": 0.7179134209669832,
+            "work": 23081644,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          },
+          "budget": {
+            "accuracy": 0.6618181818181817,
+            "loss": 0.7179134209669832,
+            "work": 23081644,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          }
+        },
+        "gate002Zero": {
+          "births": 27,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            12,
+            20,
+            20,
+            24,
+            40,
+            84,
+            140
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.6743454545454546,
+            "loss": 0.6997508034582499,
+            "work": 26397109.766666666,
+            "exposure": 10800,
+            "extraEpisodes": 708,
+            "width": 2.9
+          },
+          "budget": {
+            "accuracy": 0.6694363636363636,
+            "loss": 0.7016379745367575,
+            "work": 26184101.266666666,
+            "exposure": 10714.966666666667,
+            "extraEpisodes": 708,
+            "width": 2.9
+          }
+        },
+        "gate002Residual": {
+          "births": 27,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            12,
+            20,
+            20,
+            24,
+            40,
+            84,
+            140
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.6479393939393938,
+            "loss": 0.7401008689896682,
+            "work": 26397117.7,
+            "exposure": 10800,
+            "extraEpisodes": 708,
+            "width": 2.9
+          },
+          "budget": {
+            "accuracy": 0.6510303030303031,
+            "loss": 0.7376991446891323,
+            "work": 26184109.2,
+            "exposure": 10714.966666666667,
+            "extraEpisodes": 708,
+            "width": 2.9
+          }
+        },
+        "plateauZero": {
+          "births": 30,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            14,
+            15,
+            15,
+            16,
+            18,
+            19,
+            25
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.6548606060606059,
+            "loss": 0.7495892097178356,
+            "work": 26521751.6,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3
+          },
+          "budget": {
+            "accuracy": 0.6529999999999999,
+            "loss": 0.7527641969957143,
+            "work": 26519831.1,
+            "exposure": 10799.233333333334,
+            "extraEpisodes": 0,
+            "width": 3
+          }
+        }
+      },
+      "comparisons": {
+        "gate002ZeroVsFixedZero": {
+          "end": {
+            "lossGain": {
+              "mean": 0.01336113150414716,
+              "interval95": [
+                -0.05155059310947155,
+                0.07257229102894189
+              ],
+              "positive": 7,
+              "tied": 20
+            },
+            "accuracyGain": {
+              "mean": -0.0008181818181818179,
+              "interval95": [
+                -0.038454545454545457,
+                0.0318
+              ],
+              "positive": 5,
+              "tied": 20
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.011473960425639628,
+              "interval95": [
+                -0.0572432753265155,
+                0.0750097231843999
+              ],
+              "positive": 13,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": -0.0057272727272727215,
+              "interval95": [
+                -0.04637575757575756,
+                0.029721212121212114
+              ],
+              "positive": 7,
+              "tied": 10
+            }
+          }
+        },
+        "gate002ResidualVsFixedResidual": {
+          "end": {
+            "lossGain": {
+              "mean": 0.03618816923353341,
+              "interval95": [
+                -0.026561584659737864,
+                0.10384919334554157
+              ],
+              "positive": 7,
+              "tied": 20
+            },
+            "accuracyGain": {
+              "mean": 0.012533333333333332,
+              "interval95": [
+                -0.024448484848484837,
+                0.05498787878787878
+              ],
+              "positive": 6,
+              "tied": 20
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.036498514917045956,
+              "interval95": [
+                -0.025159930937052155,
+                0.10323186010477188
+              ],
+              "positive": 13,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0.015187878787878794,
+              "interval95": [
+                -0.022642424242424238,
+                0.05796969696969698
+              ],
+              "positive": 10,
+              "tied": 13
+            }
+          }
+        },
+        "gate002ZeroVsGate020Zero": {
+          "end": {
+            "lossGain": {
+              "mean": 0.018162617508733124,
+              "interval95": [
+                -0.0846222206139554,
+                0.12326465315776307
+              ],
+              "positive": 15,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.01252727272727272,
+              "interval95": [
+                -0.04836969696969698,
+                0.07449696969696969
+              ],
+              "positive": 13,
+              "tied": 6
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.016275446430225604,
+              "interval95": [
+                -0.09361036796514823,
+                0.12556308960382467
+              ],
+              "positive": 16,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.00761818181818182,
+              "interval95": [
+                -0.056515151515151525,
+                0.0719151515151515
+              ],
+              "positive": 12,
+              "tied": 5
+            }
+          }
+        },
+        "gate002ResidualVsGate020Residual": {
+          "end": {
+            "lossGain": {
+              "mean": -0.022187448022685182,
+              "interval95": [
+                -0.1192197003025522,
+                0.07646092819482328
+              ],
+              "positive": 11,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": -0.013878787878787874,
+              "interval95": [
+                -0.08095757575757576,
+                0.05198181818181818
+              ],
+              "positive": 10,
+              "tied": 6
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -0.019785723722149276,
+              "interval95": [
+                -0.11763725483293787,
+                0.08100000621829252
+              ],
+              "positive": 11,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": -0.010787878787878789,
+              "interval95": [
+                -0.07929696969696969,
+                0.05641818181818182
+              ],
+              "positive": 10,
+              "tied": 6
+            }
+          }
+        },
+        "gate002ResidualVsGate002Zero": {
+          "end": {
+            "lossGain": {
+              "mean": -0.040350065531418296,
+              "interval95": [
+                -0.15624992862603412,
+                0.0745380775970082
+              ],
+              "positive": 13,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": -0.026406060606060603,
+              "interval95": [
+                -0.10122424242424244,
+                0.04852121212121212
+              ],
+              "positive": 12,
+              "tied": 5
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -0.03606117015237486,
+              "interval95": [
+                -0.15162559907467715,
+                0.07821282539995418
+              ],
+              "positive": 14,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": -0.018406060606060596,
+              "interval95": [
+                -0.09425454545454545,
+                0.056739393939393916
+              ],
+              "positive": 15,
+              "tied": 4
+            }
+          }
+        },
+        "fixedResidualVsFixedZero": {
+          "end": {
+            "lossGain": {
+              "mean": -0.06317710326080456,
+              "interval95": [
+                -0.18455349460810308,
+                0.0615175663991691
+              ],
+              "positive": 11,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": -0.03975757575757576,
+              "interval95": [
+                -0.11856363636363634,
+                0.040375757575757586
+              ],
+              "positive": 12,
+              "tied": 2
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -0.061085724643781196,
+              "interval95": [
+                -0.18370431294563574,
+                0.06488705784246034
+              ],
+              "positive": 10,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": -0.039321212121212104,
+              "interval95": [
+                -0.11925454545454546,
+                0.041387878787878765
+              ],
+              "positive": 11,
+              "tied": 2
+            }
+          }
+        },
+        "gate002ZeroVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": 0.018162617508733124,
+              "interval95": [
+                -0.0846222206139554,
+                0.12326465315776307
+              ],
+              "positive": 15,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.01252727272727272,
+              "interval95": [
+                -0.04836969696969698,
+                0.07449696969696969
+              ],
+              "positive": 13,
+              "tied": 6
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.016275446430225604,
+              "interval95": [
+                -0.09361036796514823,
+                0.12556308960382467
+              ],
+              "positive": 16,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.00761818181818182,
+              "interval95": [
+                -0.056515151515151525,
+                0.0719151515151515
+              ],
+              "positive": 12,
+              "tied": 5
+            }
+          }
+        },
+        "gate002ResidualVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": -0.022187448022685182,
+              "interval95": [
+                -0.1192197003025522,
+                0.07646092819482328
+              ],
+              "positive": 11,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": -0.013878787878787874,
+              "interval95": [
+                -0.08095757575757576,
+                0.05198181818181818
+              ],
+              "positive": 10,
+              "tied": 6
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -0.019785723722149276,
+              "interval95": [
+                -0.11763725483293787,
+                0.08100000621829252
+              ],
+              "positive": 11,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": -0.010787878787878789,
+              "interval95": [
+                -0.07929696969696969,
+                0.05641818181818182
+              ],
+              "positive": 10,
+              "tied": 6
+            }
+          }
+        },
+        "fixedZeroVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": 0.004801486004585966,
+              "interval95": [
+                -0.08045985932082032,
+                0.09386201410029008
+              ],
+              "positive": 16,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0.01334545454545454,
+              "interval95": [
+                -0.04314545454545455,
+                0.06887272727272728
+              ],
+              "positive": 17,
+              "tied": 3
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.004801486004585966,
+              "interval95": [
+                -0.08045985932082032,
+                0.09386201410029008
+              ],
+              "positive": 16,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0.01334545454545454,
+              "interval95": [
+                -0.04314545454545455,
+                0.06887272727272728
+              ],
+              "positive": 17,
+              "tied": 3
+            }
+          }
+        }
+      },
+      "budget": 26636439,
+      "verifiedSolved": null
+    },
+    "mixed": {
+      "arms": {
+        "keep": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.5171939393939394,
+            "loss": 0.995888101274118,
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2,
+            "cleanAccuracy": 0.6988121212121211
+          },
+          "budget": {
+            "accuracy": 0.5171939393939394,
+            "loss": 0.995888101274118,
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2,
+            "cleanAccuracy": 0.6988121212121211
+          }
+        },
+        "fixedZero": {
+          "births": 30,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.5580242424242423,
+            "loss": 0.9732218445969842,
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "cleanAccuracy": 0.7816848484848483
+          },
+          "budget": {
+            "accuracy": 0.5580242424242423,
+            "loss": 0.9732218445969842,
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "cleanAccuracy": 0.7816848484848483
+          }
+        },
+        "fixedResidual": {
+          "births": 30,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.5565757575757575,
+            "loss": 0.9905652046912929,
+            "work": 26718207.6,
+            "exposure": 10800,
+            "extraEpisodes": 30,
+            "width": 3,
+            "cleanAccuracy": 0.7783818181818182
+          },
+          "budget": {
+            "accuracy": 0.5686787878787879,
+            "loss": 0.9744729313330094,
+            "work": 26635542.6,
+            "exposure": 10767,
+            "extraEpisodes": 30,
+            "width": 3,
+            "cleanAccuracy": 0.8020303030303028
+          }
+        },
+        "gate020Zero": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.5171939393939394,
+            "loss": 0.995888101274118,
+            "work": 23074296,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "cleanAccuracy": 0.6988121212121211
+          },
+          "budget": {
+            "accuracy": 0.5171939393939394,
+            "loss": 0.995888101274118,
+            "work": 23074296,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "cleanAccuracy": 0.6988121212121211
+          }
+        },
+        "gate020Residual": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.5171939393939394,
+            "loss": 0.995888101274118,
+            "work": 23074296,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "cleanAccuracy": 0.6988121212121211
+          },
+          "budget": {
+            "accuracy": 0.5171939393939394,
+            "loss": 0.995888101274118,
+            "work": 23074296,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "cleanAccuracy": 0.6988121212121211
+          }
+        },
+        "gate002Zero": {
+          "births": 27,
+          "birthWindows": [
+            8,
+            12,
+            12,
+            12,
+            12,
+            16,
+            16,
+            16,
+            20,
+            20,
+            24,
+            36,
+            40,
+            40,
+            44,
+            44,
+            52,
+            56,
+            56,
+            60,
+            72,
+            76,
+            88,
+            100,
+            116,
+            124,
+            144
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.5577333333333334,
+            "loss": 0.9755013740908395,
+            "work": 25972205.766666666,
+            "exposure": 10800,
+            "extraEpisodes": 1320,
+            "width": 2.9,
+            "cleanAccuracy": 0.7815939393939394
+          },
+          "budget": {
+            "accuracy": 0.5572727272727273,
+            "loss": 0.9755362780540285,
+            "work": 25905990.266666666,
+            "exposure": 10773.566666666668,
+            "extraEpisodes": 1320,
+            "width": 2.9,
+            "cleanAccuracy": 0.7816242424242424
+          }
+        },
+        "gate002Residual": {
+          "births": 27,
+          "birthWindows": [
+            8,
+            12,
+            12,
+            12,
+            12,
+            16,
+            16,
+            16,
+            20,
+            20,
+            24,
+            36,
+            40,
+            40,
+            44,
+            44,
+            52,
+            56,
+            56,
+            60,
+            72,
+            76,
+            88,
+            100,
+            116,
+            124,
+            144
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.5691272727272726,
+            "loss": 0.9740710429171696,
+            "work": 25972213.433333334,
+            "exposure": 10800,
+            "extraEpisodes": 1320,
+            "width": 2.9,
+            "cleanAccuracy": 0.8043999999999999
+          },
+          "budget": {
+            "accuracy": 0.5726424242424242,
+            "loss": 0.972078047225088,
+            "work": 25905997.933333334,
+            "exposure": 10773.566666666668,
+            "extraEpisodes": 1320,
+            "width": 2.9,
+            "cleanAccuracy": 0.811460606060606
+          }
+        },
+        "plateauZero": {
+          "births": 30,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            9,
+            9,
+            9,
+            10,
+            10,
+            10,
+            11,
+            12
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.5722545454545457,
+            "loss": 0.965992973293942,
+            "work": 26608704.933333334,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "cleanAccuracy": 0.8098666666666664
+          },
+          "budget": {
+            "accuracy": 0.5697818181818183,
+            "loss": 0.9673464992736973,
+            "work": 26606867.933333334,
+            "exposure": 10799.266666666666,
+            "extraEpisodes": 0,
+            "width": 3,
+            "cleanAccuracy": 0.805351515151515
+          }
+        }
+      },
+      "comparisons": {
+        "gate002ZeroVsFixedZero": {
+          "end": {
+            "lossGain": {
+              "mean": -0.002279529493855333,
+              "interval95": [
+                -0.026113787619992737,
+                0.02202329198880085
+              ],
+              "positive": 13,
+              "tied": 1
+            },
+            "accuracyGain": {
+              "mean": -0.00029090909090908983,
+              "interval95": [
+                -0.034987878787878776,
+                0.036115151515151524
+              ],
+              "positive": 13,
+              "tied": 4
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -0.002314433457044196,
+              "interval95": [
+                -0.02571764888210943,
+                0.021644617047142167
+              ],
+              "positive": 15,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": -0.0007515151515151493,
+              "interval95": [
+                -0.0353939393939394,
+                0.035448484848484854
+              ],
+              "positive": 13,
+              "tied": 4
+            }
+          }
+        },
+        "gate002ResidualVsFixedResidual": {
+          "end": {
+            "lossGain": {
+              "mean": 0.01649416177412326,
+              "interval95": [
+                -0.016307938757830834,
+                0.0539048891403472
+              ],
+              "positive": 16,
+              "tied": 1
+            },
+            "accuracyGain": {
+              "mean": 0.012551515151515157,
+              "interval95": [
+                -0.02434545454545455,
+                0.050430303030303054
+              ],
+              "positive": 13,
+              "tied": 4
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.0023948841079216503,
+              "interval95": [
+                -0.024096130268552802,
+                0.029125248109151732
+              ],
+              "positive": 15,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0.003963636363636375,
+              "interval95": [
+                -0.031242424242424207,
+                0.040539393939393945
+              ],
+              "positive": 12,
+              "tied": 4
+            }
+          }
+        },
+        "gate002ZeroVsGate020Zero": {
+          "end": {
+            "lossGain": {
+              "mean": 0.020386727183278098,
+              "interval95": [
+                0.002910706269370004,
+                0.036644106507623966
+              ],
+              "positive": 21,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.04053939393939395,
+              "interval95": [
+                0.012060606060606065,
+                0.06632121212121213
+              ],
+              "positive": 21,
+              "tied": 4
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.020351823220089233,
+              "interval95": [
+                0.0034523333697087785,
+                0.03628534246351919
+              ],
+              "positive": 20,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.04007878787878789,
+              "interval95": [
+                0.01134545454545456,
+                0.06600606060606061
+              ],
+              "positive": 21,
+              "tied": 4
+            }
+          }
+        },
+        "gate002ResidualVsGate020Residual": {
+          "end": {
+            "lossGain": {
+              "mean": 0.021817058356947867,
+              "interval95": [
+                0.0036986224810109675,
+                0.038533387086453916
+              ],
+              "positive": 20,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.05193333333333334,
+              "interval95": [
+                0.024115151515151534,
+                0.07710303030303033
+              ],
+              "positive": 23,
+              "tied": 3
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.023810054049029753,
+              "interval95": [
+                0.007173206895553041,
+                0.03894779986154393
+              ],
+              "positive": 20,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.055448484848484865,
+              "interval95": [
+                0.028454545454545465,
+                0.07938181818181819
+              ],
+              "positive": 23,
+              "tied": 3
+            }
+          }
+        },
+        "gate002ResidualVsGate002Zero": {
+          "end": {
+            "lossGain": {
+              "mean": 0.0014303311736697706,
+              "interval95": [
+                -0.024185505099174002,
+                0.02730659071363275
+              ],
+              "positive": 12,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.0113939393939394,
+              "interval95": [
+                -0.022818181818181803,
+                0.046472727272727284
+              ],
+              "positive": 13,
+              "tied": 4
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.003458230828940519,
+              "interval95": [
+                -0.02136850763769461,
+                0.027821637388491423
+              ],
+              "positive": 13,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.015369696969696978,
+              "interval95": [
+                -0.019781818181818175,
+                0.04973939393939393
+              ],
+              "positive": 14,
+              "tied": 4
+            }
+          }
+        },
+        "fixedResidualVsFixedZero": {
+          "end": {
+            "lossGain": {
+              "mean": -0.01734336009430882,
+              "interval95": [
+                -0.053852400315969585,
+                0.014287879232676205
+              ],
+              "positive": 13,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": -0.0014484848484848452,
+              "interval95": [
+                -0.04033333333333333,
+                0.03696969696969698
+              ],
+              "positive": 16,
+              "tied": 3
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -0.001251086736025327,
+              "interval95": [
+                -0.02877670640397749,
+                0.02451378397462076
+              ],
+              "positive": 13,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0.010654545454545453,
+              "interval95": [
+                -0.02677575757575757,
+                0.048412121212121205
+              ],
+              "positive": 15,
+              "tied": 3
+            }
+          }
+        },
+        "gate002ZeroVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": 0.020386727183278098,
+              "interval95": [
+                0.002910706269370004,
+                0.036644106507623966
+              ],
+              "positive": 21,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.04053939393939395,
+              "interval95": [
+                0.012060606060606065,
+                0.06632121212121213
+              ],
+              "positive": 21,
+              "tied": 4
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.020351823220089233,
+              "interval95": [
+                0.0034523333697087785,
+                0.03628534246351919
+              ],
+              "positive": 20,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.04007878787878789,
+              "interval95": [
+                0.01134545454545456,
+                0.06600606060606061
+              ],
+              "positive": 21,
+              "tied": 4
+            }
+          }
+        },
+        "gate002ResidualVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": 0.021817058356947867,
+              "interval95": [
+                0.0036986224810109675,
+                0.038533387086453916
+              ],
+              "positive": 20,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.05193333333333334,
+              "interval95": [
+                0.024115151515151534,
+                0.07710303030303033
+              ],
+              "positive": 23,
+              "tied": 3
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.023810054049029753,
+              "interval95": [
+                0.007173206895553041,
+                0.03894779986154393
+              ],
+              "positive": 20,
+              "tied": 3
+            },
+            "accuracyGain": {
+              "mean": 0.055448484848484865,
+              "interval95": [
+                0.028454545454545465,
+                0.07938181818181819
+              ],
+              "positive": 23,
+              "tied": 3
+            }
+          }
+        },
+        "fixedZeroVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": 0.022666256677133432,
+              "interval95": [
+                0.002979598342974247,
+                0.04126122851644772
+              ],
+              "positive": 22,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0.04083030303030303,
+              "interval95": [
+                0.011030303030303036,
+                0.06912121212121212
+              ],
+              "positive": 21,
+              "tied": 1
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.022666256677133432,
+              "interval95": [
+                0.002979598342974247,
+                0.04126122851644772
+              ],
+              "positive": 22,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0.04083030303030303,
+              "interval95": [
+                0.011030303030303036,
+                0.06912121212121212
+              ],
+              "positive": 21,
+              "tied": 1
+            }
+          }
+        }
+      },
+      "budget": 26636439,
+      "verifiedSolved": null
+    },
+    "noise": {
+      "arms": {
+        "keep": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.3342060606060606,
+            "loss": 1.101190442578637,
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2
+          },
+          "budget": {
+            "accuracy": 0.3342060606060606,
+            "loss": 1.101190442578637,
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2
+          }
+        },
+        "fixedZero": {
+          "births": 30,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.33421212121212124,
+            "loss": 1.1011910767744808,
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3
+          },
+          "budget": {
+            "accuracy": 0.33421212121212124,
+            "loss": 1.1011910767744808,
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3
+          }
+        },
+        "fixedResidual": {
+          "births": 30,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.3341272727272728,
+            "loss": 1.101198882602803,
+            "work": 26718208.266666666,
+            "exposure": 10800,
+            "extraEpisodes": 30,
+            "width": 3
+          },
+          "budget": {
+            "accuracy": 0.330878787878788,
+            "loss": 1.1012932013773096,
+            "work": 26635543.266666666,
+            "exposure": 10767,
+            "extraEpisodes": 30,
+            "width": 3
+          }
+        },
+        "gate020Zero": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.3342060606060606,
+            "loss": 1.101190442578637,
+            "work": 23075616,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          },
+          "budget": {
+            "accuracy": 0.3342060606060606,
+            "loss": 1.101190442578637,
+            "work": 23075616,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          }
+        },
+        "gate020Residual": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.3342060606060606,
+            "loss": 1.101190442578637,
+            "work": 23075616,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          },
+          "budget": {
+            "accuracy": 0.3342060606060606,
+            "loss": 1.101190442578637,
+            "work": 23075616,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          }
+        },
+        "gate002Zero": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.3342060606060606,
+            "loss": 1.101190442578637,
+            "work": 23075616,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          },
+          "budget": {
+            "accuracy": 0.3342060606060606,
+            "loss": 1.101190442578637,
+            "work": 23075616,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          }
+        },
+        "gate002Residual": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.3342060606060606,
+            "loss": 1.101190442578637,
+            "work": 23075616,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          },
+          "budget": {
+            "accuracy": 0.3342060606060606,
+            "loss": 1.101190442578637,
+            "work": 23075616,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2
+          }
+        },
+        "plateauZero": {
+          "births": 30,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            10,
+            10,
+            10,
+            10,
+            11,
+            11,
+            11,
+            13,
+            13,
+            13
+          ],
+          "birthsOnVerifiedSolved": null,
+          "end": {
+            "accuracy": 0.33421212121212124,
+            "loss": 1.1011909704573586,
+            "work": 26566967.333333332,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3
+          },
+          "budget": {
+            "accuracy": 0.33378181818181824,
+            "loss": 1.101116766587569,
+            "work": 26565965.333333332,
+            "exposure": 10799.6,
+            "extraEpisodes": 0,
+            "width": 3
+          }
+        }
+      },
+      "comparisons": {
+        "gate002ZeroVsFixedZero": {
+          "end": {
+            "lossGain": {
+              "mean": 6.341958440329402e-7,
+              "interval95": [
+                3.0618862956188766e-8,
+                0.0000013605786028862235
+              ],
+              "positive": 14,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": -0.00000606060606060573,
+              "interval95": [
+                -0.00001818181818181719,
+                0
+              ],
+              "positive": 0,
+              "tied": 29
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 6.341958440329402e-7,
+              "interval95": [
+                3.0618862956188766e-8,
+                0.0000013605786028862235
+              ],
+              "positive": 14,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": -0.00000606060606060573,
+              "interval95": [
+                -0.00001818181818181719,
+                0
+              ],
+              "positive": 0,
+              "tied": 29
+            }
+          }
+        },
+        "gate002ResidualVsFixedResidual": {
+          "end": {
+            "lossGain": {
+              "mean": 0.000008440024166082398,
+              "interval95": [
+                -0.000006562862877856901,
+                0.000025335822719529944
+              ],
+              "positive": 19,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0.00007878787878787819,
+              "interval95": [
+                -0.0001939393939393926,
+                0.0005030303030302997
+              ],
+              "positive": 2,
+              "tied": 23
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.00010275879867274925,
+              "interval95": [
+                -0.001241913482783626,
+                0.0015463450137766918
+              ],
+              "positive": 14,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0.003327272727272725,
+              "interval95": [
+                -0.0006121212121212156,
+                0.007624242424242424
+              ],
+              "positive": 11,
+              "tied": 9
+            }
+          }
+        },
+        "gate002ZeroVsGate020Zero": {
+          "end": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "gate002ResidualVsGate020Residual": {
+          "end": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "gate002ResidualVsGate002Zero": {
+          "end": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "fixedResidualVsFixedZero": {
+          "end": {
+            "lossGain": {
+              "mean": -0.000007805828322049457,
+              "interval95": [
+                -0.000024707514560177537,
+                0.000007364112622224953
+              ],
+              "positive": 11,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": -0.00008484848484848391,
+              "interval95": [
+                -0.0005212121212121186,
+                0.0001939393939393926
+              ],
+              "positive": 5,
+              "tied": 23
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -0.00010212460282871631,
+              "interval95": [
+                -0.0015475167067831252,
+                0.0012426346674582719
+              ],
+              "positive": 16,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": -0.003333333333333331,
+              "interval95": [
+                -0.007642424242424236,
+                0.00060606060606061
+              ],
+              "positive": 10,
+              "tied": 9
+            }
+          }
+        },
+        "gate002ZeroVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "gate002ResidualVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "fixedZeroVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": -6.341958440329402e-7,
+              "interval95": [
+                -0.0000013609518145181928,
+                -3.076723493755651e-8
+              ],
+              "positive": 16,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0.00000606060606060573,
+              "interval95": [
+                0,
+                0.00001818181818181719
+              ],
+              "positive": 1,
+              "tied": 29
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -6.341958440329402e-7,
+              "interval95": [
+                -0.0000013609518145181928,
+                -3.076723493755651e-8
+              ],
+              "positive": 16,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0.00000606060606060573,
+              "interval95": [
+                0,
+                0.00001818181818181719
+              ],
+              "positive": 1,
+              "tied": 29
+            }
+          }
+        }
+      },
+      "budget": 26636439,
+      "verifiedSolved": null
+    },
+    "solved": {
+      "arms": {
+        "keep": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": 0,
+          "end": {
+            "accuracy": 1,
+            "loss": 0.00016357891597542596,
+            "work": 50511600,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 5
+          },
+          "budget": {
+            "accuracy": 1,
+            "loss": 0.00016357891597542596,
+            "work": 50511600,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 5
+          }
+        },
+        "fixedZero": {
+          "births": 30,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "birthsOnVerifiedSolved": 28,
+          "end": {
+            "accuracy": 1,
+            "loss": 0.00016357607618566319,
+            "work": 63948333,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 6
+          },
+          "budget": {
+            "accuracy": 1,
+            "loss": 0.00016357607618566319,
+            "work": 63948333,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 6
+          }
+        },
+        "fixedResidual": {
+          "births": 30,
+          "birthWindows": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "birthsOnVerifiedSolved": 28,
+          "end": {
+            "accuracy": 1,
+            "loss": 0.00014123327386362472,
+            "work": 64183462.86666667,
+            "exposure": 10800,
+            "extraEpisodes": 30,
+            "width": 6
+          },
+          "budget": {
+            "accuracy": 1,
+            "loss": 0.0001416866173379477,
+            "work": 63944302.86666667,
+            "exposure": 10760,
+            "extraEpisodes": 30,
+            "width": 6
+          }
+        },
+        "gate020Zero": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": 0,
+          "end": {
+            "accuracy": 1,
+            "loss": 0.00016357891597542596,
+            "work": 64109612,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 5
+          },
+          "budget": {
+            "accuracy": 1,
+            "loss": 0.00016402073138638678,
+            "work": 63946696.5,
+            "exposure": 10765.166666666666,
+            "extraEpisodes": 3330,
+            "width": 5
+          }
+        },
+        "gate020Residual": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": 0,
+          "end": {
+            "accuracy": 1,
+            "loss": 0.00016357891597542596,
+            "work": 64109612,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 5
+          },
+          "budget": {
+            "accuracy": 1,
+            "loss": 0.00016402073138638678,
+            "work": 63946696.5,
+            "exposure": 10765.166666666666,
+            "extraEpisodes": 3330,
+            "width": 5
+          }
+        },
+        "gate002Zero": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": 0,
+          "end": {
+            "accuracy": 1,
+            "loss": 0.00016357891597542596,
+            "work": 64109612,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 5
+          },
+          "budget": {
+            "accuracy": 1,
+            "loss": 0.00016402073138638678,
+            "work": 63946696.5,
+            "exposure": 10765.166666666666,
+            "extraEpisodes": 3330,
+            "width": 5
+          }
+        },
+        "gate002Residual": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": 0,
+          "end": {
+            "accuracy": 1,
+            "loss": 0.00016357891597542596,
+            "work": 64109612,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 5
+          },
+          "budget": {
+            "accuracy": 1,
+            "loss": 0.00016402073138638678,
+            "work": 63946696.5,
+            "exposure": 10765.166666666666,
+            "extraEpisodes": 3330,
+            "width": 5
+          }
+        },
+        "plateauZero": {
+          "births": 0,
+          "birthWindows": [],
+          "birthsOnVerifiedSolved": 0,
+          "end": {
+            "accuracy": 1,
+            "loss": 0.00016357891597542596,
+            "work": 50512497.3,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 5
+          },
+          "budget": {
+            "accuracy": 1,
+            "loss": 0.00016357891597542596,
+            "work": 50512497.3,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 5
+          }
+        }
+      },
+      "comparisons": {
+        "gate002ZeroVsFixedZero": {
+          "end": {
+            "lossGain": {
+              "mean": -2.839789762712616e-9,
+              "interval95": [
+                -4.438049500423491e-9,
+                -1.518118249440128e-9
+              ],
+              "positive": 3,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -4.4465520072359914e-7,
+              "interval95": [
+                -4.671634899030079e-7,
+                -4.2350827471929254e-7
+              ],
+              "positive": 0,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "gate002ResidualVsFixedResidual": {
+          "end": {
+            "lossGain": {
+              "mean": -0.000022345642111801224,
+              "interval95": [
+                -0.000025298680118063146,
+                -0.000019533066851282415
+              ],
+              "positive": 0,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -0.000022334114048439133,
+              "interval95": [
+                -0.00002528794896370129,
+                -0.000019517290081138834
+              ],
+              "positive": 0,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "gate002ZeroVsGate020Zero": {
+          "end": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "gate002ResidualVsGate020Residual": {
+          "end": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "gate002ResidualVsGate002Zero": {
+          "end": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "fixedResidualVsFixedZero": {
+          "end": {
+            "lossGain": {
+              "mean": 0.000022342802322038512,
+              "interval95": [
+                0.0000195295701348994,
+                0.000025287156864413386
+              ],
+              "positive": 30,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 0.000021889458847715523,
+              "interval95": [
+                0.000019082804111543103,
+                0.000024827582917297275
+              ],
+              "positive": 30,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "gate002ZeroVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -4.418154109608865e-7,
+              "interval95": [
+                -4.637902028515691e-7,
+                -4.2069525164484537e-7
+              ],
+              "positive": 0,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "gate002ResidualVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": -4.418154109608865e-7,
+              "interval95": [
+                -4.637902028515691e-7,
+                -4.2069525164484537e-7
+              ],
+              "positive": 0,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        },
+        "fixedZeroVsKeep": {
+          "end": {
+            "lossGain": {
+              "mean": 2.839789762712616e-9,
+              "interval95": [
+                1.5174963984427831e-9,
+                4.436765087369964e-9
+              ],
+              "positive": 27,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          },
+          "budget": {
+            "lossGain": {
+              "mean": 2.839789762712616e-9,
+              "interval95": [
+                1.5174963984427831e-9,
+                4.436765087369964e-9
+              ],
+              "positive": 27,
+              "tied": 0
+            },
+            "accuracyGain": {
+              "mean": 0,
+              "interval95": [
+                0,
+                0
+              ],
+              "positive": 0,
+              "tied": 30
+            }
+          }
+        }
+      },
+      "budget": 63948333,
+      "verifiedSolved": 28
+    }
+  }
+}

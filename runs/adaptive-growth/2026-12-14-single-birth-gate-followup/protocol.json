@@ -1,0 +1,122 @@
+{
+  "profile": "followup",
+  "seedList": [
+    3247353267,
+    2591311847,
+    3236180556,
+    2153999116,
+    1290468342,
+    54214969,
+    2774527601,
+    3525632444,
+    1917086805,
+    4082181578,
+    2096662850,
+    3412536289,
+    3520160415,
+    4022526185,
+    1059174417,
+    4154570643,
+    2523448401,
+    788231391,
+    129094297,
+    2327509281,
+    2099905092,
+    1631287479,
+    55493301,
+    3907982951,
+    1964032944,
+    476361725,
+    760562025,
+    1973313931,
+    2717368214,
+    4069719163
+  ],
+  "config": {
+    "epochs": 180,
+    "trainSize": 60,
+    "evaluationSize": 500,
+    "learningRate": 0.015,
+    "probeEvery": 4,
+    "fixedBirth": 8,
+    "minFollowup": 32,
+    "positiveChecks": 2,
+    "fitSize": 30,
+    "validationSize": 60,
+    "warmup": 60,
+    "solvedWidth": 5,
+    "otherWidth": 2,
+    "seeds": 30,
+    "resamples": 10000,
+    "minimumGain": 0.02
+  },
+  "arms": {
+    "keep": {},
+    "fixedZero": {
+      "style": "zero"
+    },
+    "fixedResidual": {
+      "style": "residual"
+    },
+    "gate020Zero": {
+      "threshold": 0.02,
+      "style": "zero"
+    },
+    "gate020Residual": {
+      "threshold": 0.02,
+      "style": "residual"
+    },
+    "gate002Zero": {
+      "threshold": 0.002,
+      "style": "zero"
+    },
+    "gate002Residual": {
+      "threshold": 0.002,
+      "style": "residual"
+    },
+    "plateauZero": {
+      "plateau": true,
+      "style": "zero"
+    }
+  },
+  "environments": [
+    "structured",
+    "mixed",
+    "noise",
+    "solved"
+  ],
+  "sourceHashes": {
+    "route_gate_experiment.js": "a3d9fe70951077b1c84a530b5eb862a44fb27b9a8ffc92c01632e8900aa7ce21",
+    "route_residual_experiment.js": "a760da27fc184ca5923db4510fbca64ba9a46ba4b6b17cfde843f7da27769a75",
+    "route_growth_study.js": "82c3d08f54b4de9b79a6ba1700a9a5c44610c28b2ee030dcc52d0ae449dab1f1",
+    "route_growth_trial.js": "8f656d0c57a20135732d02e777395a3edd9be2f622a5fd5d65a5a476d7c3fe0d",
+    "ten_neuron_context_experiment.js": "f65ef8f3097e500d8d70fa69378bad7101a9a400ebf8c9a019c4cc588a9949c0",
+    "residual_growth.js": "4692a9912c18eeef75a3138ab306d55f410f80b607f2bab607bfaa5fdb7a8956",
+    "growth_controller.js": "11530deb10a683b885f8037fbcb2eba8add9b99586ef92e369cb60fdda3b7403"
+  },
+  "primary": {
+    "environment": "structured",
+    "comparison": "gate002ZeroVsFixedZero",
+    "endpoint": "end.lossGain",
+    "minimumGain": 0.02,
+    "intervalLowerBoundGreaterThan": 0
+  },
+  "budget": "Estimated policy work after common warmup, capped at full fixedZero work. Budget snapshots end at a completed training episode or controller operation. Held-out observation scores are excluded.",
+  "controller": {
+    "maxWidth": 10,
+    "patience": 8,
+    "minimumImprovement": 0.003,
+    "targetAccuracy": 0.98,
+    "targetLoss": 0.05,
+    "pauseAfter": 3,
+    "restartAccuracy": 0.95,
+    "restartLoss": 0.1,
+    "restartAfter": 2,
+    "comparisonWindows": 4,
+    "relativeImprovement": 0.02
+  },
+  "runtime": {
+    "node": "v24.19.0",
+    "workers": 8
+  }
+}

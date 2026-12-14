@@ -1,0 +1,4296 @@
+{
+  "seed": 54214969,
+  "environments": {
+    "structured": {
+      "startWidth": 2,
+      "warmupWork": 0,
+      "entry": null,
+      "budget": 26636439,
+      "arms": {
+        "keep": {
+          "end": {
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2,
+            "accuracy": 0.7,
+            "loss": 0.6571671861393298,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2,
+            "birthWindow": null,
+            "accuracy": 0.7,
+            "loss": 0.6571671861393298,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": []
+        },
+        "fixedZero": {
+          "end": {
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "accuracy": 0.8727272727272727,
+            "loss": 0.43191231269630265,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "birthWindow": 8,
+            "accuracy": 0.8727272727272727,
+            "loss": 0.43191231269630265,
+            "cleanAccuracy": null
+          },
+          "birth": {
+            "window": 8,
+            "width": 3,
+            "style": "zero"
+          },
+          "probes": []
+        },
+        "fixedResidual": {
+          "end": {
+            "work": 26718209,
+            "exposure": 10800,
+            "extraEpisodes": 30,
+            "width": 3,
+            "accuracy": 0.8727272727272727,
+            "loss": 0.4688180479624502,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 26635544,
+            "exposure": 10767,
+            "extraEpisodes": 30,
+            "width": 3,
+            "birthWindow": 8,
+            "accuracy": 0.8727272727272727,
+            "loss": 0.4561065769252729,
+            "cleanAccuracy": null
+          },
+          "birth": {
+            "window": 8,
+            "width": 3,
+            "style": "residual"
+          },
+          "probes": []
+        },
+        "gate020Zero": {
+          "end": {
+            "work": 23074780,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "accuracy": 0.7,
+            "loss": 0.6571671861393298,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 23074780,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "birthWindow": null,
+            "accuracy": 0.7,
+            "loss": 0.6571671861393298,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.001067268046604925,
+              "signal": 0.0011672355826502705,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": 0.0012671026593919336,
+              "signal": 0.0013400212897336716,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": 0.0035713683499830774,
+              "signal": 0.003932339760043847,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": 0.0008215956335817731,
+              "signal": 0.012007058828265457,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": 0.000046597277913859583,
+              "signal": 0.000040141123497164115,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.0017457923387454275,
+              "signal": -0.006396387381955049,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.0002994993447877713,
+              "signal": 0.005878840655502856,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": 0.004715108108717241,
+              "signal": -0.01382254553455886,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": 0.005100078496638343,
+              "signal": 0.016599868230120565,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": 0.00606274610727563,
+              "signal": 0.0194350671719855,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 44,
+              "gain": 0.008238897657064568,
+              "signal": 0.015945351402033906,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 48,
+              "gain": 0.004399607569438053,
+              "signal": 0.011257287634900472,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 52,
+              "gain": 0.005952638405048528,
+              "signal": 0.013519001122730391,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 56,
+              "gain": 0.0025704876980993637,
+              "signal": 0.012563658724521833,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 60,
+              "gain": 0.0036261719596794016,
+              "signal": 0.02345425469203832,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 64,
+              "gain": 0.0035622976014450945,
+              "signal": -0.006879559589306852,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 68,
+              "gain": 0.024093874813816054,
+              "signal": 0.07905153699634712,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 72,
+              "gain": 0.003478453339846216,
+              "signal": -0.01519603481921088,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 76,
+              "gain": 0.0020418027714698525,
+              "signal": 0.0006822947936983501,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 80,
+              "gain": 0.002234816172561605,
+              "signal": -0.0009513920054182845,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 84,
+              "gain": 0.0005178248336942557,
+              "signal": -0.00011525301868263377,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 88,
+              "gain": 0.0032698085353038996,
+              "signal": -0.006566956857312631,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 92,
+              "gain": 0.0022531295215958785,
+              "signal": -0.008137511411427661,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 96,
+              "gain": 0.004293200567178305,
+              "signal": -0.006866139186452969,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 100,
+              "gain": 0.009491569967936908,
+              "signal": 0.011969529321630739,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 104,
+              "gain": 0.009060089089106133,
+              "signal": -0.03303675255989856,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 108,
+              "gain": 0.002351345202239832,
+              "signal": -0.005133748925185887,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 112,
+              "gain": 0.005131878479375434,
+              "signal": -0.017698776048359604,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 116,
+              "gain": 0.00035028232420718,
+              "signal": 0.0014529034320093985,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 120,
+              "gain": 0.00036776460667057193,
+              "signal": -0.004963844068785558,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 124,
+              "gain": 0.0017055898007908238,
+              "signal": -0.016968144860024056,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 128,
+              "gain": 0.0018709002264773542,
+              "signal": -0.018159160019688675,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 132,
+              "gain": 0.00033606608369498003,
+              "signal": -0.008459158508943259,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 136,
+              "gain": 0.0006329215599029877,
+              "signal": -0.011854785522889284,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 140,
+              "gain": 0.0009391816360828355,
+              "signal": -0.013389773005379654,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 144,
+              "gain": 0.0008455277030838495,
+              "signal": -0.011837745094157866,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 148,
+              "gain": 0.001428767511496363,
+              "signal": -0.008316239744244714,
+              "positive": false,
+              "atTarget": false
+            }
+          ]
+        },
+        "gate020Residual": {
+          "end": {
+            "work": 23074780,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "accuracy": 0.7,
+            "loss": 0.6571671861393298,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 23074780,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "birthWindow": null,
+            "accuracy": 0.7,
+            "loss": 0.6571671861393298,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.001067268046604925,
+              "signal": 0.0011672355826502705,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": 0.0012671026593919336,
+              "signal": 0.0013400212897336716,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": 0.0035713683499830774,
+              "signal": 0.003932339760043847,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": 0.0008215956335817731,
+              "signal": 0.012007058828265457,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": 0.000046597277913859583,
+              "signal": 0.000040141123497164115,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.0017457923387454275,
+              "signal": -0.006396387381955049,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.0002994993447877713,
+              "signal": 0.005878840655502856,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": 0.004715108108717241,
+              "signal": -0.01382254553455886,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": 0.005100078496638343,
+              "signal": 0.016599868230120565,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": 0.00606274610727563,
+              "signal": 0.0194350671719855,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 44,
+              "gain": 0.008238897657064568,
+              "signal": 0.015945351402033906,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 48,
+              "gain": 0.004399607569438053,
+              "signal": 0.011257287634900472,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 52,
+              "gain": 0.005952638405048528,
+              "signal": 0.013519001122730391,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 56,
+              "gain": 0.0025704876980993637,
+              "signal": 0.012563658724521833,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 60,
+              "gain": 0.0036261719596794016,
+              "signal": 0.02345425469203832,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 64,
+              "gain": 0.0035622976014450945,
+              "signal": -0.006879559589306852,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 68,
+              "gain": 0.024093874813816054,
+              "signal": 0.07905153699634712,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 72,
+              "gain": 0.003478453339846216,
+              "signal": -0.01519603481921088,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 76,
+              "gain": 0.0020418027714698525,
+              "signal": 0.0006822947936983501,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 80,
+              "gain": 0.002234816172561605,
+              "signal": -0.0009513920054182845,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 84,
+              "gain": 0.0005178248336942557,
+              "signal": -0.00011525301868263377,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 88,
+              "gain": 0.0032698085353038996,
+              "signal": -0.006566956857312631,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 92,
+              "gain": 0.0022531295215958785,
+              "signal": -0.008137511411427661,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 96,
+              "gain": 0.004293200567178305,
+              "signal": -0.006866139186452969,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 100,
+              "gain": 0.009491569967936908,
+              "signal": 0.011969529321630739,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 104,
+              "gain": 0.009060089089106133,
+              "signal": -0.03303675255989856,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 108,
+              "gain": 0.002351345202239832,
+              "signal": -0.005133748925185887,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 112,
+              "gain": 0.005131878479375434,
+              "signal": -0.017698776048359604,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 116,
+              "gain": 0.00035028232420718,
+              "signal": 0.0014529034320093985,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 120,
+              "gain": 0.00036776460667057193,
+              "signal": -0.004963844068785558,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 124,
+              "gain": 0.0017055898007908238,
+              "signal": -0.016968144860024056,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 128,
+              "gain": 0.0018709002264773542,
+              "signal": -0.018159160019688675,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 132,
+              "gain": 0.00033606608369498003,
+              "signal": -0.008459158508943259,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 136,
+              "gain": 0.0006329215599029877,
+              "signal": -0.011854785522889284,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 140,
+              "gain": 0.0009391816360828355,
+              "signal": -0.013389773005379654,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 144,
+              "gain": 0.0008455277030838495,
+              "signal": -0.011837745094157866,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 148,
+              "gain": 0.001428767511496363,
+              "signal": -0.008316239744244714,
+              "positive": false,
+              "atTarget": false
+            }
+          ]
+        },
+        "gate002Zero": {
+          "end": {
+            "work": 26428999,
+            "exposure": 10800,
+            "extraEpisodes": 900,
+            "width": 3,
+            "accuracy": 1,
+            "loss": 0.003396604897210405,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 26428999,
+            "exposure": 10800,
+            "extraEpisodes": 900,
+            "width": 3,
+            "birthWindow": 40,
+            "accuracy": 1,
+            "loss": 0.003396604897210405,
+            "cleanAccuracy": null
+          },
+          "birth": {
+            "window": 40,
+            "width": 3,
+            "style": "zero"
+          },
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.001067268046604925,
+              "signal": 0.0011672355826502705,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": 0.0012671026593919336,
+              "signal": 0.0013400212897336716,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": 0.0035713683499830774,
+              "signal": 0.003932339760043847,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": 0.0008215956335817731,
+              "signal": 0.012007058828265457,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": 0.000046597277913859583,
+              "signal": 0.000040141123497164115,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.0017457923387454275,
+              "signal": -0.006396387381955049,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.0002994993447877713,
+              "signal": 0.005878840655502856,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": 0.004715108108717241,
+              "signal": -0.01382254553455886,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": 0.005100078496638343,
+              "signal": 0.016599868230120565,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": 0.00606274610727563,
+              "signal": 0.0194350671719855,
+              "positive": true,
+              "atTarget": false
+            }
+          ]
+        },
+        "gate002Residual": {
+          "end": {
+            "work": 26429007,
+            "exposure": 10800,
+            "extraEpisodes": 900,
+            "width": 3,
+            "accuracy": 0.6547272727272727,
+            "loss": 0.6640093357824567,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 26429007,
+            "exposure": 10800,
+            "extraEpisodes": 900,
+            "width": 3,
+            "birthWindow": 40,
+            "accuracy": 0.6547272727272727,
+            "loss": 0.6640093357824567,
+            "cleanAccuracy": null
+          },
+          "birth": {
+            "window": 40,
+            "width": 3,
+            "style": "residual"
+          },
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.001067268046604925,
+              "signal": 0.0011672355826502705,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": 0.0012671026593919336,
+              "signal": 0.0013400212897336716,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": 0.0035713683499830774,
+              "signal": 0.003932339760043847,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": 0.0008215956335817731,
+              "signal": 0.012007058828265457,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": 0.000046597277913859583,
+              "signal": 0.000040141123497164115,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.0017457923387454275,
+              "signal": -0.006396387381955049,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.0002994993447877713,
+              "signal": 0.005878840655502856,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": 0.004715108108717241,
+              "signal": -0.01382254553455886,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": 0.005100078496638343,
+              "signal": 0.016599868230120565,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": 0.00606274610727563,
+              "signal": 0.0194350671719855,
+              "positive": true,
+              "atTarget": false
+            }
+          ]
+        },
+        "plateauZero": {
+          "end": {
+            "work": 26636530,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "accuracy": 0.8727272727272727,
+            "loss": 0.43191231269630265,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 26634025,
+            "exposure": 10799,
+            "extraEpisodes": 0,
+            "width": 3,
+            "birthWindow": 8,
+            "accuracy": 0.8727272727272727,
+            "loss": 0.43151963993777726,
+            "cleanAccuracy": null
+          },
+          "birth": {
+            "window": 8,
+            "width": 3,
+            "style": "zero"
+          },
+          "probes": []
+        }
+      }
+    },
+    "mixed": {
+      "startWidth": 2,
+      "warmupWork": 0,
+      "entry": null,
+      "budget": 26636439,
+      "arms": {
+        "keep": {
+          "end": {
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2,
+            "accuracy": 0.5023636363636363,
+            "loss": 0.9997140675836903,
+            "cleanAccuracy": 0.6654545454545454
+          },
+          "budget": {
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2,
+            "birthWindow": null,
+            "accuracy": 0.5023636363636363,
+            "loss": 0.9997140675836903,
+            "cleanAccuracy": 0.6654545454545454
+          },
+          "birth": null,
+          "probes": []
+        },
+        "fixedZero": {
+          "end": {
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "accuracy": 0.6005454545454545,
+            "loss": 0.9624617750910968,
+            "cleanAccuracy": 0.8727272727272727
+          },
+          "budget": {
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "birthWindow": 8,
+            "accuracy": 0.6005454545454545,
+            "loss": 0.9624617750910968,
+            "cleanAccuracy": 0.8727272727272727
+          },
+          "birth": {
+            "window": 8,
+            "width": 3,
+            "style": "zero"
+          },
+          "probes": []
+        },
+        "fixedResidual": {
+          "end": {
+            "work": 26718207,
+            "exposure": 10800,
+            "extraEpisodes": 30,
+            "width": 3,
+            "accuracy": 0.6005454545454545,
+            "loss": 0.9658333817061886,
+            "cleanAccuracy": 0.8727272727272727
+          },
+          "budget": {
+            "work": 26635542,
+            "exposure": 10767,
+            "extraEpisodes": 30,
+            "width": 3,
+            "birthWindow": 8,
+            "accuracy": 0.6005454545454545,
+            "loss": 0.9660356480369152,
+            "cleanAccuracy": 0.8727272727272727
+          },
+          "birth": {
+            "window": 8,
+            "width": 3,
+            "style": "residual"
+          },
+          "probes": []
+        },
+        "gate020Zero": {
+          "end": {
+            "work": 23068180,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "accuracy": 0.5023636363636363,
+            "loss": 0.9997140675836903,
+            "cleanAccuracy": 0.6654545454545454
+          },
+          "budget": {
+            "work": 23068180,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "birthWindow": null,
+            "accuracy": 0.5023636363636363,
+            "loss": 0.9997140675836903,
+            "cleanAccuracy": 0.6654545454545454
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.0008498132476269717,
+              "signal": 0.0008971468691900899,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": -0.000006083430609980078,
+              "signal": 0.00005186218253122637,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": -0.0004103781501823496,
+              "signal": -0.0003628857062325659,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": 0.00041660192645395414,
+              "signal": 0.0004652506904418884,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": -0.00007495766546851171,
+              "signal": -0.00006114194933240227,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.0023342416557814746,
+              "signal": 0.002876624757651151,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.0008598628406605626,
+              "signal": 0.0008061956990942804,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": -0.0018182640546401604,
+              "signal": -0.007407851807357704,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": 0.0038297513536927753,
+              "signal": 0.02626262245642216,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": 0.007314157202860479,
+              "signal": -0.003929257694230049,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 44,
+              "gain": -0.00016911090525058802,
+              "signal": -0.02248387770830938,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 48,
+              "gain": 0.004647005779780822,
+              "signal": -0.02687188998216116,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 52,
+              "gain": 0.0027563590158392265,
+              "signal": 0.011844924129833278,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 56,
+              "gain": 0.0020110788788271494,
+              "signal": 0.0024515193101153202,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 60,
+              "gain": 0.0005604211487002896,
+              "signal": -0.020157538146577288,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 64,
+              "gain": 0.00022573502609086826,
+              "signal": -0.0034556826361364728,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 68,
+              "gain": 0.0017017757320912882,
+              "signal": -0.011157693434713222,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 72,
+              "gain": 0.0020974392999908425,
+              "signal": -0.008531339642859504,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 76,
+              "gain": -0.0004037307355692061,
+              "signal": -0.006076225891314627,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 80,
+              "gain": 0.004564518376889183,
+              "signal": -0.005583156148307623,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 84,
+              "gain": 0.0042605688799297195,
+              "signal": 0.01756287267572443,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 88,
+              "gain": 0.00186088330129876,
+              "signal": 0.007837553522346568,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 92,
+              "gain": 0.0016474826068192585,
+              "signal": 0.0014054594455176895,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 96,
+              "gain": 0.00434448846799601,
+              "signal": 0.013078873568916299,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 100,
+              "gain": -0.0010844054377440605,
+              "signal": -0.01519633335547015,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 104,
+              "gain": 0.0019034147032661237,
+              "signal": 0.0060302856416509475,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 108,
+              "gain": 0.003794131749762764,
+              "signal": -0.003695919786480182,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 112,
+              "gain": 0.005799910456295916,
+              "signal": -0.020106047041094532,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 116,
+              "gain": 0.002251338687797109,
+              "signal": 0.015390103918409264,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 120,
+              "gain": 0.004938494495097506,
+              "signal": -0.013671773393255735,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 124,
+              "gain": 0.002465014243753291,
+              "signal": 0.007806353255064308,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 128,
+              "gain": 0.001267275235408198,
+              "signal": 0.004056612000062345,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 132,
+              "gain": 0.002579672787976073,
+              "signal": 0.013606727461792168,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 136,
+              "gain": 0.005059939151025909,
+              "signal": -0.012387208427887923,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 140,
+              "gain": 0.0012820564854529235,
+              "signal": -0.01654000146282556,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 144,
+              "gain": 0.0003298684845413276,
+              "signal": -0.018289128389563522,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 148,
+              "gain": 0.0015228390943254875,
+              "signal": 0.0048337305083829725,
+              "positive": false,
+              "atTarget": false
+            }
+          ]
+        },
+        "gate020Residual": {
+          "end": {
+            "work": 23068180,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "accuracy": 0.5023636363636363,
+            "loss": 0.9997140675836903,
+            "cleanAccuracy": 0.6654545454545454
+          },
+          "budget": {
+            "work": 23068180,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "birthWindow": null,
+            "accuracy": 0.5023636363636363,
+            "loss": 0.9997140675836903,
+            "cleanAccuracy": 0.6654545454545454
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.0008498132476269717,
+              "signal": 0.0008971468691900899,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": -0.000006083430609980078,
+              "signal": 0.00005186218253122637,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": -0.0004103781501823496,
+              "signal": -0.0003628857062325659,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": 0.00041660192645395414,
+              "signal": 0.0004652506904418884,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": -0.00007495766546851171,
+              "signal": -0.00006114194933240227,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.0023342416557814746,
+              "signal": 0.002876624757651151,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.0008598628406605626,
+              "signal": 0.0008061956990942804,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": -0.0018182640546401604,
+              "signal": -0.007407851807357704,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": 0.0038297513536927753,
+              "signal": 0.02626262245642216,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": 0.007314157202860479,
+              "signal": -0.003929257694230049,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 44,
+              "gain": -0.00016911090525058802,
+              "signal": -0.02248387770830938,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 48,
+              "gain": 0.004647005779780822,
+              "signal": -0.02687188998216116,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 52,
+              "gain": 0.0027563590158392265,
+              "signal": 0.011844924129833278,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 56,
+              "gain": 0.0020110788788271494,
+              "signal": 0.0024515193101153202,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 60,
+              "gain": 0.0005604211487002896,
+              "signal": -0.020157538146577288,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 64,
+              "gain": 0.00022573502609086826,
+              "signal": -0.0034556826361364728,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 68,
+              "gain": 0.0017017757320912882,
+              "signal": -0.011157693434713222,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 72,
+              "gain": 0.0020974392999908425,
+              "signal": -0.008531339642859504,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 76,
+              "gain": -0.0004037307355692061,
+              "signal": -0.006076225891314627,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 80,
+              "gain": 0.004564518376889183,
+              "signal": -0.005583156148307623,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 84,
+              "gain": 0.0042605688799297195,
+              "signal": 0.01756287267572443,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 88,
+              "gain": 0.00186088330129876,
+              "signal": 0.007837553522346568,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 92,
+              "gain": 0.0016474826068192585,
+              "signal": 0.0014054594455176895,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 96,
+              "gain": 0.00434448846799601,
+              "signal": 0.013078873568916299,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 100,
+              "gain": -0.0010844054377440605,
+              "signal": -0.01519633335547015,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 104,
+              "gain": 0.0019034147032661237,
+              "signal": 0.0060302856416509475,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 108,
+              "gain": 0.003794131749762764,
+              "signal": -0.003695919786480182,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 112,
+              "gain": 0.005799910456295916,
+              "signal": -0.020106047041094532,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 116,
+              "gain": 0.002251338687797109,
+              "signal": 0.015390103918409264,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 120,
+              "gain": 0.004938494495097506,
+              "signal": -0.013671773393255735,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 124,
+              "gain": 0.002465014243753291,
+              "signal": 0.007806353255064308,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 128,
+              "gain": 0.001267275235408198,
+              "signal": 0.004056612000062345,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 132,
+              "gain": 0.002579672787976073,
+              "signal": 0.013606727461792168,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 136,
+              "gain": 0.005059939151025909,
+              "signal": -0.012387208427887923,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 140,
+              "gain": 0.0012820564854529235,
+              "signal": -0.01654000146282556,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 144,
+              "gain": 0.0003298684845413276,
+              "signal": -0.018289128389563522,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 148,
+              "gain": 0.0015228390943254875,
+              "signal": 0.0048337305083829725,
+              "positive": false,
+              "atTarget": false
+            }
+          ]
+        },
+        "gate002Zero": {
+          "end": {
+            "work": 26174759,
+            "exposure": 10800,
+            "extraEpisodes": 1260,
+            "width": 3,
+            "accuracy": 0.6098181818181818,
+            "loss": 0.9270559327332681,
+            "cleanAccuracy": 0.8929090909090909
+          },
+          "budget": {
+            "work": 26174759,
+            "exposure": 10800,
+            "extraEpisodes": 1260,
+            "width": 3,
+            "birthWindow": 56,
+            "accuracy": 0.6098181818181818,
+            "loss": 0.9270559327332681,
+            "cleanAccuracy": 0.8929090909090909
+          },
+          "birth": {
+            "window": 56,
+            "width": 3,
+            "style": "zero"
+          },
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.0008498132476269717,
+              "signal": 0.0008971468691900899,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": -0.000006083430609980078,
+              "signal": 0.00005186218253122637,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": -0.0004103781501823496,
+              "signal": -0.0003628857062325659,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": 0.00041660192645395414,
+              "signal": 0.0004652506904418884,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": -0.00007495766546851171,
+              "signal": -0.00006114194933240227,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.0023342416557814746,
+              "signal": 0.002876624757651151,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.0008598628406605626,
+              "signal": 0.0008061956990942804,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": -0.0018182640546401604,
+              "signal": -0.007407851807357704,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": 0.0038297513536927753,
+              "signal": 0.02626262245642216,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": 0.007314157202860479,
+              "signal": -0.003929257694230049,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 44,
+              "gain": -0.00016911090525058802,
+              "signal": -0.02248387770830938,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 48,
+              "gain": 0.004647005779780822,
+              "signal": -0.02687188998216116,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 52,
+              "gain": 0.0027563590158392265,
+              "signal": 0.011844924129833278,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 56,
+              "gain": 0.0020110788788271494,
+              "signal": 0.0024515193101153202,
+              "positive": true,
+              "atTarget": false
+            }
+          ]
+        },
+        "gate002Residual": {
+          "end": {
+            "work": 26174767,
+            "exposure": 10800,
+            "extraEpisodes": 1260,
+            "width": 3,
+            "accuracy": 0.5876363636363636,
+            "loss": 0.953747857814943,
+            "cleanAccuracy": 0.8534545454545455
+          },
+          "budget": {
+            "work": 26174767,
+            "exposure": 10800,
+            "extraEpisodes": 1260,
+            "width": 3,
+            "birthWindow": 56,
+            "accuracy": 0.5876363636363636,
+            "loss": 0.953747857814943,
+            "cleanAccuracy": 0.8534545454545455
+          },
+          "birth": {
+            "window": 56,
+            "width": 3,
+            "style": "residual"
+          },
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.0008498132476269717,
+              "signal": 0.0008971468691900899,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": -0.000006083430609980078,
+              "signal": 0.00005186218253122637,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": -0.0004103781501823496,
+              "signal": -0.0003628857062325659,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": 0.00041660192645395414,
+              "signal": 0.0004652506904418884,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": -0.00007495766546851171,
+              "signal": -0.00006114194933240227,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.0023342416557814746,
+              "signal": 0.002876624757651151,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.0008598628406605626,
+              "signal": 0.0008061956990942804,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": -0.0018182640546401604,
+              "signal": -0.007407851807357704,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": 0.0038297513536927753,
+              "signal": 0.02626262245642216,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": 0.007314157202860479,
+              "signal": -0.003929257694230049,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 44,
+              "gain": -0.00016911090525058802,
+              "signal": -0.02248387770830938,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 48,
+              "gain": 0.004647005779780822,
+              "signal": -0.02687188998216116,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 52,
+              "gain": 0.0027563590158392265,
+              "signal": 0.011844924129833278,
+              "positive": true,
+              "atTarget": false
+            },
+            {
+              "window": 56,
+              "gain": 0.0020110788788271494,
+              "signal": 0.0024515193101153202,
+              "positive": true,
+              "atTarget": false
+            }
+          ]
+        },
+        "plateauZero": {
+          "end": {
+            "work": 26636530,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "accuracy": 0.6005454545454545,
+            "loss": 0.9624617750910968,
+            "cleanAccuracy": 0.8727272727272727
+          },
+          "budget": {
+            "work": 26634025,
+            "exposure": 10799,
+            "extraEpisodes": 0,
+            "width": 3,
+            "birthWindow": 8,
+            "accuracy": 0.6005454545454545,
+            "loss": 0.9653274948319432,
+            "cleanAccuracy": 0.8727272727272727
+          },
+          "birth": {
+            "window": 8,
+            "width": 3,
+            "style": "zero"
+          },
+          "probes": []
+        }
+      }
+    },
+    "noise": {
+      "startWidth": 2,
+      "warmupWork": 0,
+      "entry": null,
+      "budget": 26636439,
+      "arms": {
+        "keep": {
+          "end": {
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2,
+            "accuracy": 0.356,
+            "loss": 1.099359416626462,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 17658000,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 2,
+            "birthWindow": null,
+            "accuracy": 0.356,
+            "loss": 1.099359416626462,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": []
+        },
+        "fixedZero": {
+          "end": {
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "accuracy": 0.356,
+            "loss": 1.0993616008968718,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 26636439,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "birthWindow": 8,
+            "accuracy": 0.356,
+            "loss": 1.0993616008968718,
+            "cleanAccuracy": null
+          },
+          "birth": {
+            "window": 8,
+            "width": 3,
+            "style": "zero"
+          },
+          "probes": []
+        },
+        "fixedResidual": {
+          "end": {
+            "work": 26718209,
+            "exposure": 10800,
+            "extraEpisodes": 30,
+            "width": 3,
+            "accuracy": 0.3563636363636364,
+            "loss": 1.0993950339555894,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 26635544,
+            "exposure": 10767,
+            "extraEpisodes": 30,
+            "width": 3,
+            "birthWindow": 8,
+            "accuracy": 0.3201818181818182,
+            "loss": 1.1008107490190429,
+            "cleanAccuracy": null
+          },
+          "birth": {
+            "window": 8,
+            "width": 3,
+            "style": "residual"
+          },
+          "probes": []
+        },
+        "gate020Zero": {
+          "end": {
+            "work": 23070820,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "accuracy": 0.356,
+            "loss": 1.099359416626462,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 23070820,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "birthWindow": null,
+            "accuracy": 0.356,
+            "loss": 1.099359416626462,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.00032985183549052386,
+              "signal": 0.0005220483300952944,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": -0.000036829369957130105,
+              "signal": 0.000010816078298798056,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": -0.00005192736874735026,
+              "signal": -0.00005820212911685404,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": -0.00004496597915011827,
+              "signal": 0.0000590401719247586,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": -0.0001745466327402013,
+              "signal": -0.00012654077571624137,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.00003577428164751398,
+              "signal": 0.00016692627326518361,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.00023995807158125936,
+              "signal": 0.0002831421772233123,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": 0.0003511521219907029,
+              "signal": 0.00038912915566204857,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": -0.00009774650466478234,
+              "signal": -0.0000704443669581335,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": -0.0006559159136713736,
+              "signal": -0.0004537870606884346,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 44,
+              "gain": -0.00022384082205726053,
+              "signal": -0.00011267981709755003,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 48,
+              "gain": -0.000018315150876168645,
+              "signal": 0.000012820930866071522,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 52,
+              "gain": -0.000034494437500165855,
+              "signal": -0.000052158779696544454,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 56,
+              "gain": 0.0006454946827667466,
+              "signal": 0.0007241929365280779,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 60,
+              "gain": -0.000023732408567057925,
+              "signal": 0.000019945912287891826,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 64,
+              "gain": 0.00030920519947867523,
+              "signal": 0.0003258256559892896,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 68,
+              "gain": -0.0002124613679088635,
+              "signal": -0.00018354387200050329,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 72,
+              "gain": -0.0006695978072121251,
+              "signal": -0.0006184319017215511,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 76,
+              "gain": -0.00017631769487791774,
+              "signal": -0.00009885553832301753,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 80,
+              "gain": 0.0006156809731108538,
+              "signal": 0.0006620802041225173,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 84,
+              "gain": 0.0005641343240559552,
+              "signal": 0.0006081847225755168,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 88,
+              "gain": 0.00033693509275605827,
+              "signal": 0.000385618736588893,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 92,
+              "gain": 0.000039673516645917235,
+              "signal": 0.000028678941741526255,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 96,
+              "gain": 0.0003458658826571444,
+              "signal": 0.00036489113903808676,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 100,
+              "gain": -0.00018995133650634462,
+              "signal": -0.000140873337267891,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 104,
+              "gain": 0.000030291432203568665,
+              "signal": 0.000033429406847308116,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 108,
+              "gain": 0.0004719651205740502,
+              "signal": 0.0004910804031720667,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 112,
+              "gain": -0.00021659747380689572,
+              "signal": -0.00020966429089260441,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 116,
+              "gain": -0.00016729171263345688,
+              "signal": -0.00016526252975693694,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 120,
+              "gain": 0.001578511774523486,
+              "signal": 0.0016637630276315502,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 124,
+              "gain": 0.00017476779802630892,
+              "signal": 0.00021470801441749585,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 128,
+              "gain": -0.0003741764245762657,
+              "signal": -0.00033402049409331864,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 132,
+              "gain": -0.00015789421605990594,
+              "signal": -0.000149764578870318,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 136,
+              "gain": -0.00003689610001050097,
+              "signal": 0.00004300512791990294,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 140,
+              "gain": 0.0001056747875031018,
+              "signal": 0.00021234789109660435,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 144,
+              "gain": -0.0006862578759227939,
+              "signal": -0.0005695712116146573,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 148,
+              "gain": -0.0002572315701035389,
+              "signal": -0.00023835250205248853,
+              "positive": false,
+              "atTarget": false
+            }
+          ]
+        },
+        "gate020Residual": {
+          "end": {
+            "work": 23070820,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "accuracy": 0.356,
+            "loss": 1.099359416626462,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 23070820,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "birthWindow": null,
+            "accuracy": 0.356,
+            "loss": 1.099359416626462,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.00032985183549052386,
+              "signal": 0.0005220483300952944,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": -0.000036829369957130105,
+              "signal": 0.000010816078298798056,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": -0.00005192736874735026,
+              "signal": -0.00005820212911685404,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": -0.00004496597915011827,
+              "signal": 0.0000590401719247586,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": -0.0001745466327402013,
+              "signal": -0.00012654077571624137,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.00003577428164751398,
+              "signal": 0.00016692627326518361,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.00023995807158125936,
+              "signal": 0.0002831421772233123,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": 0.0003511521219907029,
+              "signal": 0.00038912915566204857,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": -0.00009774650466478234,
+              "signal": -0.0000704443669581335,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": -0.0006559159136713736,
+              "signal": -0.0004537870606884346,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 44,
+              "gain": -0.00022384082205726053,
+              "signal": -0.00011267981709755003,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 48,
+              "gain": -0.000018315150876168645,
+              "signal": 0.000012820930866071522,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 52,
+              "gain": -0.000034494437500165855,
+              "signal": -0.000052158779696544454,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 56,
+              "gain": 0.0006454946827667466,
+              "signal": 0.0007241929365280779,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 60,
+              "gain": -0.000023732408567057925,
+              "signal": 0.000019945912287891826,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 64,
+              "gain": 0.00030920519947867523,
+              "signal": 0.0003258256559892896,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 68,
+              "gain": -0.0002124613679088635,
+              "signal": -0.00018354387200050329,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 72,
+              "gain": -0.0006695978072121251,
+              "signal": -0.0006184319017215511,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 76,
+              "gain": -0.00017631769487791774,
+              "signal": -0.00009885553832301753,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 80,
+              "gain": 0.0006156809731108538,
+              "signal": 0.0006620802041225173,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 84,
+              "gain": 0.0005641343240559552,
+              "signal": 0.0006081847225755168,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 88,
+              "gain": 0.00033693509275605827,
+              "signal": 0.000385618736588893,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 92,
+              "gain": 0.000039673516645917235,
+              "signal": 0.000028678941741526255,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 96,
+              "gain": 0.0003458658826571444,
+              "signal": 0.00036489113903808676,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 100,
+              "gain": -0.00018995133650634462,
+              "signal": -0.000140873337267891,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 104,
+              "gain": 0.000030291432203568665,
+              "signal": 0.000033429406847308116,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 108,
+              "gain": 0.0004719651205740502,
+              "signal": 0.0004910804031720667,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 112,
+              "gain": -0.00021659747380689572,
+              "signal": -0.00020966429089260441,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 116,
+              "gain": -0.00016729171263345688,
+              "signal": -0.00016526252975693694,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 120,
+              "gain": 0.001578511774523486,
+              "signal": 0.0016637630276315502,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 124,
+              "gain": 0.00017476779802630892,
+              "signal": 0.00021470801441749585,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 128,
+              "gain": -0.0003741764245762657,
+              "signal": -0.00033402049409331864,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 132,
+              "gain": -0.00015789421605990594,
+              "signal": -0.000149764578870318,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 136,
+              "gain": -0.00003689610001050097,
+              "signal": 0.00004300512791990294,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 140,
+              "gain": 0.0001056747875031018,
+              "signal": 0.00021234789109660435,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 144,
+              "gain": -0.0006862578759227939,
+              "signal": -0.0005695712116146573,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 148,
+              "gain": -0.0002572315701035389,
+              "signal": -0.00023835250205248853,
+              "positive": false,
+              "atTarget": false
+            }
+          ]
+        },
+        "gate002Zero": {
+          "end": {
+            "work": 23070820,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "accuracy": 0.356,
+            "loss": 1.099359416626462,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 23070820,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "birthWindow": null,
+            "accuracy": 0.356,
+            "loss": 1.099359416626462,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.00032985183549052386,
+              "signal": 0.0005220483300952944,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": -0.000036829369957130105,
+              "signal": 0.000010816078298798056,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": -0.00005192736874735026,
+              "signal": -0.00005820212911685404,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": -0.00004496597915011827,
+              "signal": 0.0000590401719247586,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": -0.0001745466327402013,
+              "signal": -0.00012654077571624137,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.00003577428164751398,
+              "signal": 0.00016692627326518361,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.00023995807158125936,
+              "signal": 0.0002831421772233123,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": 0.0003511521219907029,
+              "signal": 0.00038912915566204857,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": -0.00009774650466478234,
+              "signal": -0.0000704443669581335,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": -0.0006559159136713736,
+              "signal": -0.0004537870606884346,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 44,
+              "gain": -0.00022384082205726053,
+              "signal": -0.00011267981709755003,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 48,
+              "gain": -0.000018315150876168645,
+              "signal": 0.000012820930866071522,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 52,
+              "gain": -0.000034494437500165855,
+              "signal": -0.000052158779696544454,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 56,
+              "gain": 0.0006454946827667466,
+              "signal": 0.0007241929365280779,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 60,
+              "gain": -0.000023732408567057925,
+              "signal": 0.000019945912287891826,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 64,
+              "gain": 0.00030920519947867523,
+              "signal": 0.0003258256559892896,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 68,
+              "gain": -0.0002124613679088635,
+              "signal": -0.00018354387200050329,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 72,
+              "gain": -0.0006695978072121251,
+              "signal": -0.0006184319017215511,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 76,
+              "gain": -0.00017631769487791774,
+              "signal": -0.00009885553832301753,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 80,
+              "gain": 0.0006156809731108538,
+              "signal": 0.0006620802041225173,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 84,
+              "gain": 0.0005641343240559552,
+              "signal": 0.0006081847225755168,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 88,
+              "gain": 0.00033693509275605827,
+              "signal": 0.000385618736588893,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 92,
+              "gain": 0.000039673516645917235,
+              "signal": 0.000028678941741526255,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 96,
+              "gain": 0.0003458658826571444,
+              "signal": 0.00036489113903808676,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 100,
+              "gain": -0.00018995133650634462,
+              "signal": -0.000140873337267891,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 104,
+              "gain": 0.000030291432203568665,
+              "signal": 0.000033429406847308116,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 108,
+              "gain": 0.0004719651205740502,
+              "signal": 0.0004910804031720667,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 112,
+              "gain": -0.00021659747380689572,
+              "signal": -0.00020966429089260441,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 116,
+              "gain": -0.00016729171263345688,
+              "signal": -0.00016526252975693694,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 120,
+              "gain": 0.001578511774523486,
+              "signal": 0.0016637630276315502,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 124,
+              "gain": 0.00017476779802630892,
+              "signal": 0.00021470801441749585,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 128,
+              "gain": -0.0003741764245762657,
+              "signal": -0.00033402049409331864,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 132,
+              "gain": -0.00015789421605990594,
+              "signal": -0.000149764578870318,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 136,
+              "gain": -0.00003689610001050097,
+              "signal": 0.00004300512791990294,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 140,
+              "gain": 0.0001056747875031018,
+              "signal": 0.00021234789109660435,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 144,
+              "gain": -0.0006862578759227939,
+              "signal": -0.0005695712116146573,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 148,
+              "gain": -0.0002572315701035389,
+              "signal": -0.00023835250205248853,
+              "positive": false,
+              "atTarget": false
+            }
+          ]
+        },
+        "gate002Residual": {
+          "end": {
+            "work": 23070820,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "accuracy": 0.356,
+            "loss": 1.099359416626462,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 23070820,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 2,
+            "birthWindow": null,
+            "accuracy": 0.356,
+            "loss": 1.099359416626462,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 0.00032985183549052386,
+              "signal": 0.0005220483300952944,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 8,
+              "gain": -0.000036829369957130105,
+              "signal": 0.000010816078298798056,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 12,
+              "gain": -0.00005192736874735026,
+              "signal": -0.00005820212911685404,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 16,
+              "gain": -0.00004496597915011827,
+              "signal": 0.0000590401719247586,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 20,
+              "gain": -0.0001745466327402013,
+              "signal": -0.00012654077571624137,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 24,
+              "gain": 0.00003577428164751398,
+              "signal": 0.00016692627326518361,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 28,
+              "gain": 0.00023995807158125936,
+              "signal": 0.0002831421772233123,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 32,
+              "gain": 0.0003511521219907029,
+              "signal": 0.00038912915566204857,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 36,
+              "gain": -0.00009774650466478234,
+              "signal": -0.0000704443669581335,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 40,
+              "gain": -0.0006559159136713736,
+              "signal": -0.0004537870606884346,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 44,
+              "gain": -0.00022384082205726053,
+              "signal": -0.00011267981709755003,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 48,
+              "gain": -0.000018315150876168645,
+              "signal": 0.000012820930866071522,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 52,
+              "gain": -0.000034494437500165855,
+              "signal": -0.000052158779696544454,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 56,
+              "gain": 0.0006454946827667466,
+              "signal": 0.0007241929365280779,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 60,
+              "gain": -0.000023732408567057925,
+              "signal": 0.000019945912287891826,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 64,
+              "gain": 0.00030920519947867523,
+              "signal": 0.0003258256559892896,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 68,
+              "gain": -0.0002124613679088635,
+              "signal": -0.00018354387200050329,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 72,
+              "gain": -0.0006695978072121251,
+              "signal": -0.0006184319017215511,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 76,
+              "gain": -0.00017631769487791774,
+              "signal": -0.00009885553832301753,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 80,
+              "gain": 0.0006156809731108538,
+              "signal": 0.0006620802041225173,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 84,
+              "gain": 0.0005641343240559552,
+              "signal": 0.0006081847225755168,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 88,
+              "gain": 0.00033693509275605827,
+              "signal": 0.000385618736588893,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 92,
+              "gain": 0.000039673516645917235,
+              "signal": 0.000028678941741526255,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 96,
+              "gain": 0.0003458658826571444,
+              "signal": 0.00036489113903808676,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 100,
+              "gain": -0.00018995133650634462,
+              "signal": -0.000140873337267891,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 104,
+              "gain": 0.000030291432203568665,
+              "signal": 0.000033429406847308116,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 108,
+              "gain": 0.0004719651205740502,
+              "signal": 0.0004910804031720667,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 112,
+              "gain": -0.00021659747380689572,
+              "signal": -0.00020966429089260441,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 116,
+              "gain": -0.00016729171263345688,
+              "signal": -0.00016526252975693694,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 120,
+              "gain": 0.001578511774523486,
+              "signal": 0.0016637630276315502,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 124,
+              "gain": 0.00017476779802630892,
+              "signal": 0.00021470801441749585,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 128,
+              "gain": -0.0003741764245762657,
+              "signal": -0.00033402049409331864,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 132,
+              "gain": -0.00015789421605990594,
+              "signal": -0.000149764578870318,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 136,
+              "gain": -0.00003689610001050097,
+              "signal": 0.00004300512791990294,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 140,
+              "gain": 0.0001056747875031018,
+              "signal": 0.00021234789109660435,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 144,
+              "gain": -0.0006862578759227939,
+              "signal": -0.0005695712116146573,
+              "positive": false,
+              "atTarget": false
+            },
+            {
+              "window": 148,
+              "gain": -0.0002572315701035389,
+              "signal": -0.00023835250205248853,
+              "positive": false,
+              "atTarget": false
+            }
+          ]
+        },
+        "plateauZero": {
+          "end": {
+            "work": 26636530,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 3,
+            "accuracy": 0.356,
+            "loss": 1.0993616008968718,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 26634025,
+            "exposure": 10799,
+            "extraEpisodes": 0,
+            "width": 3,
+            "birthWindow": 8,
+            "accuracy": 0.32381818181818184,
+            "loss": 1.0999840167790176,
+            "cleanAccuracy": null
+          },
+          "birth": {
+            "window": 8,
+            "width": 3,
+            "style": "zero"
+          },
+          "probes": []
+        }
+      }
+    },
+    "solved": {
+      "startWidth": 5,
+      "warmupWork": 16837200,
+      "entry": {
+        "accuracy": 1,
+        "loss": 0.0008460157653015976
+      },
+      "budget": 63948333,
+      "arms": {
+        "keep": {
+          "end": {
+            "work": 50511600,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 5,
+            "accuracy": 1,
+            "loss": 0.00017430186484806924,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 50511600,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 5,
+            "birthWindow": null,
+            "accuracy": 1,
+            "loss": 0.00017430186484806924,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": []
+        },
+        "fixedZero": {
+          "end": {
+            "work": 63948333,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 6,
+            "accuracy": 1,
+            "loss": 0.00017429819873445893,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 63948333,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 6,
+            "birthWindow": 8,
+            "accuracy": 1,
+            "loss": 0.00017429819873445893,
+            "cleanAccuracy": null
+          },
+          "birth": {
+            "window": 8,
+            "width": 6,
+            "style": "zero"
+          },
+          "probes": []
+        },
+        "fixedResidual": {
+          "end": {
+            "work": 64183463,
+            "exposure": 10800,
+            "extraEpisodes": 30,
+            "width": 6,
+            "accuracy": 1,
+            "loss": 0.0001477519308931758,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 63944303,
+            "exposure": 10760,
+            "extraEpisodes": 30,
+            "width": 6,
+            "birthWindow": 8,
+            "accuracy": 1,
+            "loss": 0.00014820790661701773,
+            "cleanAccuracy": null
+          },
+          "birth": {
+            "window": 8,
+            "width": 6,
+            "style": "residual"
+          },
+          "probes": []
+        },
+        "gate020Zero": {
+          "end": {
+            "work": 64110580,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 5,
+            "accuracy": 1,
+            "loss": 0.00017430186484806924,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 63946885,
+            "exposure": 10765,
+            "extraEpisodes": 3330,
+            "width": 5,
+            "birthWindow": null,
+            "accuracy": 1,
+            "loss": 0.00017475433791486,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 8.302522693114354e-7,
+              "signal": 0.0004487825180911889,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 8,
+              "gain": 7.12180662866956e-7,
+              "signal": 0.00041553921591619566,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 12,
+              "gain": 6.173762120209378e-7,
+              "signal": 0.0003867948178215825,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 16,
+              "gain": 5.401154084907497e-7,
+              "signal": 0.0003616930304686424,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 20,
+              "gain": 4.7636166088538204e-7,
+              "signal": 0.0003395932771120609,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 24,
+              "gain": 4.23152784329184e-7,
+              "signal": 0.00031998941497231564,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 28,
+              "gain": 3.7829529638177885e-7,
+              "signal": 0.0003024831436548604,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 32,
+              "gain": 3.401382505642538e-7,
+              "signal": 0.0002867572773521903,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 36,
+              "gain": 3.074211328972264e-7,
+              "signal": 0.00027255672130516303,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 40,
+              "gain": 2.791566842286098e-7,
+              "signal": 0.0002596686027814859,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 44,
+              "gain": 2.5458344539340863e-7,
+              "signal": 0.00024792373589324737,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 48,
+              "gain": 2.3308561738375687e-7,
+              "signal": 0.0002371757956510966,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 52,
+              "gain": 2.1417120697845913e-7,
+              "signal": 0.00022730271686889243,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 56,
+              "gain": 1.9744715722297229e-7,
+              "signal": 0.00021820408800086826,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 60,
+              "gain": 1.8259082689767835e-7,
+              "signal": 0.00020979355080849094,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 64,
+              "gain": 1.6933337612259842e-7,
+              "signal": 0.00020199510666313376,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 68,
+              "gain": 1.574545671074337e-7,
+              "signal": 0.00019474474145556814,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 72,
+              "gain": 1.4677112065559315e-7,
+              "signal": 0.0001879873195564348,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 76,
+              "gain": 1.3712995080379754e-7,
+              "signal": 0.00018167541335718462,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 80,
+              "gain": 1.283984541917229e-7,
+              "signal": 0.00017576527299317373,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 84,
+              "gain": 1.2046832798797315e-7,
+              "signal": 0.00017022145432810462,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 88,
+              "gain": 1.132435534568279e-7,
+              "signal": 0.0001650101425126253,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 92,
+              "gain": 1.0664358939965805e-7,
+              "signal": 0.00016010269547838063,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 96,
+              "gain": 1.0059806997745341e-7,
+              "signal": 0.00015547290209716601,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 100,
+              "gain": 9.504818291638845e-8,
+              "signal": 0.00015109903704516102,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 104,
+              "gain": 8.994090635759722e-8,
+              "signal": 0.00014696013028029845,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 108,
+              "gain": 8.523050569150741e-8,
+              "signal": 0.00014303775954080814,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 112,
+              "gain": 8.087725123862318e-8,
+              "signal": 0.0001393156021111201,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 116,
+              "gain": 7.684659741451551e-8,
+              "signal": 0.0001357792550038045,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 120,
+              "gain": 7.31068852739446e-8,
+              "signal": 0.00013241458095729803,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 124,
+              "gain": 6.963109045635412e-8,
+              "signal": 0.00012920962298292108,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 128,
+              "gain": 6.639524864647417e-8,
+              "signal": 0.00012615351651188103,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 132,
+              "gain": 6.337785702694265e-8,
+              "signal": 0.0001232361743789865,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 136,
+              "gain": 6.055970408569911e-8,
+              "signal": 0.00012044833862488946,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 140,
+              "gain": 5.7923818370208824e-8,
+              "signal": 0.00011778173946058482,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 144,
+              "gain": 5.545486771047464e-8,
+              "signal": 0.00011522866514342995,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 148,
+              "gain": 5.313893414982947e-8,
+              "signal": 0.00011278186704274342,
+              "positive": false,
+              "atTarget": true
+            }
+          ]
+        },
+        "gate020Residual": {
+          "end": {
+            "work": 64110580,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 5,
+            "accuracy": 1,
+            "loss": 0.00017430186484806924,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 63946885,
+            "exposure": 10765,
+            "extraEpisodes": 3330,
+            "width": 5,
+            "birthWindow": null,
+            "accuracy": 1,
+            "loss": 0.00017475433791486,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 8.302522693114354e-7,
+              "signal": 0.0004487825180911889,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 8,
+              "gain": 7.12180662866956e-7,
+              "signal": 0.00041553921591619566,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 12,
+              "gain": 6.173762120209378e-7,
+              "signal": 0.0003867948178215825,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 16,
+              "gain": 5.401154084907497e-7,
+              "signal": 0.0003616930304686424,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 20,
+              "gain": 4.7636166088538204e-7,
+              "signal": 0.0003395932771120609,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 24,
+              "gain": 4.23152784329184e-7,
+              "signal": 0.00031998941497231564,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 28,
+              "gain": 3.7829529638177885e-7,
+              "signal": 0.0003024831436548604,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 32,
+              "gain": 3.401382505642538e-7,
+              "signal": 0.0002867572773521903,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 36,
+              "gain": 3.074211328972264e-7,
+              "signal": 0.00027255672130516303,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 40,
+              "gain": 2.791566842286098e-7,
+              "signal": 0.0002596686027814859,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 44,
+              "gain": 2.5458344539340863e-7,
+              "signal": 0.00024792373589324737,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 48,
+              "gain": 2.3308561738375687e-7,
+              "signal": 0.0002371757956510966,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 52,
+              "gain": 2.1417120697845913e-7,
+              "signal": 0.00022730271686889243,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 56,
+              "gain": 1.9744715722297229e-7,
+              "signal": 0.00021820408800086826,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 60,
+              "gain": 1.8259082689767835e-7,
+              "signal": 0.00020979355080849094,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 64,
+              "gain": 1.6933337612259842e-7,
+              "signal": 0.00020199510666313376,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 68,
+              "gain": 1.574545671074337e-7,
+              "signal": 0.00019474474145556814,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 72,
+              "gain": 1.4677112065559315e-7,
+              "signal": 0.0001879873195564348,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 76,
+              "gain": 1.3712995080379754e-7,
+              "signal": 0.00018167541335718462,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 80,
+              "gain": 1.283984541917229e-7,
+              "signal": 0.00017576527299317373,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 84,
+              "gain": 1.2046832798797315e-7,
+              "signal": 0.00017022145432810462,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 88,
+              "gain": 1.132435534568279e-7,
+              "signal": 0.0001650101425126253,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 92,
+              "gain": 1.0664358939965805e-7,
+              "signal": 0.00016010269547838063,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 96,
+              "gain": 1.0059806997745341e-7,
+              "signal": 0.00015547290209716601,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 100,
+              "gain": 9.504818291638845e-8,
+              "signal": 0.00015109903704516102,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 104,
+              "gain": 8.994090635759722e-8,
+              "signal": 0.00014696013028029845,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 108,
+              "gain": 8.523050569150741e-8,
+              "signal": 0.00014303775954080814,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 112,
+              "gain": 8.087725123862318e-8,
+              "signal": 0.0001393156021111201,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 116,
+              "gain": 7.684659741451551e-8,
+              "signal": 0.0001357792550038045,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 120,
+              "gain": 7.31068852739446e-8,
+              "signal": 0.00013241458095729803,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 124,
+              "gain": 6.963109045635412e-8,
+              "signal": 0.00012920962298292108,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 128,
+              "gain": 6.639524864647417e-8,
+              "signal": 0.00012615351651188103,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 132,
+              "gain": 6.337785702694265e-8,
+              "signal": 0.0001232361743789865,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 136,
+              "gain": 6.055970408569911e-8,
+              "signal": 0.00012044833862488946,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 140,
+              "gain": 5.7923818370208824e-8,
+              "signal": 0.00011778173946058482,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 144,
+              "gain": 5.545486771047464e-8,
+              "signal": 0.00011522866514342995,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 148,
+              "gain": 5.313893414982947e-8,
+              "signal": 0.00011278186704274342,
+              "positive": false,
+              "atTarget": true
+            }
+          ]
+        },
+        "gate002Zero": {
+          "end": {
+            "work": 64110580,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 5,
+            "accuracy": 1,
+            "loss": 0.00017430186484806924,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 63946885,
+            "exposure": 10765,
+            "extraEpisodes": 3330,
+            "width": 5,
+            "birthWindow": null,
+            "accuracy": 1,
+            "loss": 0.00017475433791486,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 8.302522693114354e-7,
+              "signal": 0.0004487825180911889,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 8,
+              "gain": 7.12180662866956e-7,
+              "signal": 0.00041553921591619566,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 12,
+              "gain": 6.173762120209378e-7,
+              "signal": 0.0003867948178215825,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 16,
+              "gain": 5.401154084907497e-7,
+              "signal": 0.0003616930304686424,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 20,
+              "gain": 4.7636166088538204e-7,
+              "signal": 0.0003395932771120609,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 24,
+              "gain": 4.23152784329184e-7,
+              "signal": 0.00031998941497231564,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 28,
+              "gain": 3.7829529638177885e-7,
+              "signal": 0.0003024831436548604,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 32,
+              "gain": 3.401382505642538e-7,
+              "signal": 0.0002867572773521903,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 36,
+              "gain": 3.074211328972264e-7,
+              "signal": 0.00027255672130516303,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 40,
+              "gain": 2.791566842286098e-7,
+              "signal": 0.0002596686027814859,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 44,
+              "gain": 2.5458344539340863e-7,
+              "signal": 0.00024792373589324737,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 48,
+              "gain": 2.3308561738375687e-7,
+              "signal": 0.0002371757956510966,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 52,
+              "gain": 2.1417120697845913e-7,
+              "signal": 0.00022730271686889243,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 56,
+              "gain": 1.9744715722297229e-7,
+              "signal": 0.00021820408800086826,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 60,
+              "gain": 1.8259082689767835e-7,
+              "signal": 0.00020979355080849094,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 64,
+              "gain": 1.6933337612259842e-7,
+              "signal": 0.00020199510666313376,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 68,
+              "gain": 1.574545671074337e-7,
+              "signal": 0.00019474474145556814,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 72,
+              "gain": 1.4677112065559315e-7,
+              "signal": 0.0001879873195564348,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 76,
+              "gain": 1.3712995080379754e-7,
+              "signal": 0.00018167541335718462,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 80,
+              "gain": 1.283984541917229e-7,
+              "signal": 0.00017576527299317373,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 84,
+              "gain": 1.2046832798797315e-7,
+              "signal": 0.00017022145432810462,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 88,
+              "gain": 1.132435534568279e-7,
+              "signal": 0.0001650101425126253,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 92,
+              "gain": 1.0664358939965805e-7,
+              "signal": 0.00016010269547838063,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 96,
+              "gain": 1.0059806997745341e-7,
+              "signal": 0.00015547290209716601,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 100,
+              "gain": 9.504818291638845e-8,
+              "signal": 0.00015109903704516102,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 104,
+              "gain": 8.994090635759722e-8,
+              "signal": 0.00014696013028029845,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 108,
+              "gain": 8.523050569150741e-8,
+              "signal": 0.00014303775954080814,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 112,
+              "gain": 8.087725123862318e-8,
+              "signal": 0.0001393156021111201,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 116,
+              "gain": 7.684659741451551e-8,
+              "signal": 0.0001357792550038045,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 120,
+              "gain": 7.31068852739446e-8,
+              "signal": 0.00013241458095729803,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 124,
+              "gain": 6.963109045635412e-8,
+              "signal": 0.00012920962298292108,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 128,
+              "gain": 6.639524864647417e-8,
+              "signal": 0.00012615351651188103,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 132,
+              "gain": 6.337785702694265e-8,
+              "signal": 0.0001232361743789865,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 136,
+              "gain": 6.055970408569911e-8,
+              "signal": 0.00012044833862488946,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 140,
+              "gain": 5.7923818370208824e-8,
+              "signal": 0.00011778173946058482,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 144,
+              "gain": 5.545486771047464e-8,
+              "signal": 0.00011522866514342995,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 148,
+              "gain": 5.313893414982947e-8,
+              "signal": 0.00011278186704274342,
+              "positive": false,
+              "atTarget": true
+            }
+          ]
+        },
+        "gate002Residual": {
+          "end": {
+            "work": 64110580,
+            "exposure": 10800,
+            "extraEpisodes": 3330,
+            "width": 5,
+            "accuracy": 1,
+            "loss": 0.00017430186484806924,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 63946885,
+            "exposure": 10765,
+            "extraEpisodes": 3330,
+            "width": 5,
+            "birthWindow": null,
+            "accuracy": 1,
+            "loss": 0.00017475433791486,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": [
+            {
+              "window": 4,
+              "gain": 8.302522693114354e-7,
+              "signal": 0.0004487825180911889,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 8,
+              "gain": 7.12180662866956e-7,
+              "signal": 0.00041553921591619566,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 12,
+              "gain": 6.173762120209378e-7,
+              "signal": 0.0003867948178215825,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 16,
+              "gain": 5.401154084907497e-7,
+              "signal": 0.0003616930304686424,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 20,
+              "gain": 4.7636166088538204e-7,
+              "signal": 0.0003395932771120609,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 24,
+              "gain": 4.23152784329184e-7,
+              "signal": 0.00031998941497231564,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 28,
+              "gain": 3.7829529638177885e-7,
+              "signal": 0.0003024831436548604,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 32,
+              "gain": 3.401382505642538e-7,
+              "signal": 0.0002867572773521903,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 36,
+              "gain": 3.074211328972264e-7,
+              "signal": 0.00027255672130516303,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 40,
+              "gain": 2.791566842286098e-7,
+              "signal": 0.0002596686027814859,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 44,
+              "gain": 2.5458344539340863e-7,
+              "signal": 0.00024792373589324737,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 48,
+              "gain": 2.3308561738375687e-7,
+              "signal": 0.0002371757956510966,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 52,
+              "gain": 2.1417120697845913e-7,
+              "signal": 0.00022730271686889243,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 56,
+              "gain": 1.9744715722297229e-7,
+              "signal": 0.00021820408800086826,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 60,
+              "gain": 1.8259082689767835e-7,
+              "signal": 0.00020979355080849094,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 64,
+              "gain": 1.6933337612259842e-7,
+              "signal": 0.00020199510666313376,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 68,
+              "gain": 1.574545671074337e-7,
+              "signal": 0.00019474474145556814,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 72,
+              "gain": 1.4677112065559315e-7,
+              "signal": 0.0001879873195564348,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 76,
+              "gain": 1.3712995080379754e-7,
+              "signal": 0.00018167541335718462,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 80,
+              "gain": 1.283984541917229e-7,
+              "signal": 0.00017576527299317373,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 84,
+              "gain": 1.2046832798797315e-7,
+              "signal": 0.00017022145432810462,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 88,
+              "gain": 1.132435534568279e-7,
+              "signal": 0.0001650101425126253,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 92,
+              "gain": 1.0664358939965805e-7,
+              "signal": 0.00016010269547838063,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 96,
+              "gain": 1.0059806997745341e-7,
+              "signal": 0.00015547290209716601,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 100,
+              "gain": 9.504818291638845e-8,
+              "signal": 0.00015109903704516102,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 104,
+              "gain": 8.994090635759722e-8,
+              "signal": 0.00014696013028029845,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 108,
+              "gain": 8.523050569150741e-8,
+              "signal": 0.00014303775954080814,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 112,
+              "gain": 8.087725123862318e-8,
+              "signal": 0.0001393156021111201,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 116,
+              "gain": 7.684659741451551e-8,
+              "signal": 0.0001357792550038045,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 120,
+              "gain": 7.31068852739446e-8,
+              "signal": 0.00013241458095729803,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 124,
+              "gain": 6.963109045635412e-8,
+              "signal": 0.00012920962298292108,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 128,
+              "gain": 6.639524864647417e-8,
+              "signal": 0.00012615351651188103,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 132,
+              "gain": 6.337785702694265e-8,
+              "signal": 0.0001232361743789865,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 136,
+              "gain": 6.055970408569911e-8,
+              "signal": 0.00012044833862488946,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 140,
+              "gain": 5.7923818370208824e-8,
+              "signal": 0.00011778173946058482,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 144,
+              "gain": 5.545486771047464e-8,
+              "signal": 0.00011522866514342995,
+              "positive": false,
+              "atTarget": true
+            },
+            {
+              "window": 148,
+              "gain": 5.313893414982947e-8,
+              "signal": 0.00011278186704274342,
+              "positive": false,
+              "atTarget": true
+            }
+          ]
+        },
+        "plateauZero": {
+          "end": {
+            "work": 50512497,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 5,
+            "accuracy": 1,
+            "loss": 0.00017430186484806924,
+            "cleanAccuracy": null
+          },
+          "budget": {
+            "work": 50512497,
+            "exposure": 10800,
+            "extraEpisodes": 0,
+            "width": 5,
+            "birthWindow": null,
+            "accuracy": 1,
+            "loss": 0.00017430186484806924,
+            "cleanAccuracy": null
+          },
+          "birth": null,
+          "probes": []
+        }
+      }
+    }
+  }
+}
