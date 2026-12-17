@@ -1,0 +1,109 @@
+﻿<div id="god-view-roadmap" class="roadmap-root">
+  <style>
+    #god-view-roadmap{font-family:Inter,"Segoe UI","Microsoft YaHei",system-ui,sans-serif;color:#ecf4ff;background:#08111f;border-radius:24px;overflow:hidden;max-width:1180px;margin:0 auto;box-shadow:0 20px 60px rgba(0,0,0,.28)}
+    #god-view-roadmap *{box-sizing:border-box}
+    #god-view-roadmap .canvas{padding:30px 30px 26px;background:radial-gradient(circle at 12% 0%,#193659 0,#0b1728 38%,#07101d 100%)}
+    #god-view-roadmap .kicker{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#75d9e8;font-weight:800}
+    #god-view-roadmap h1{font-size:clamp(28px,4.5vw,52px);line-height:1.08;letter-spacing:-.045em;margin:8px 0 8px}
+    #god-view-roadmap .subtitle{max-width:820px;color:#bdcde0;font-size:clamp(15px,2vw,19px);margin:0 0 22px;line-height:1.55}
+    #god-view-roadmap .legend{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;color:#c9d8e8;font-size:13px}
+    #god-view-roadmap .legend span{display:inline-flex;align-items:center;gap:7px;padding:6px 10px;border-radius:999px;background:rgba(8,19,34,.55);border:1px solid rgba(133,172,215,.22)}
+    #god-view-roadmap .dot{display:inline-block;width:9px;height:9px;border-radius:50%}
+    #god-view-roadmap .verified{background:#65d49b}.pending{background:#f3bf69}.future{background:#a98af7}.boundary{background:#78a9ff}
+    #god-view-roadmap svg{display:block;width:100%;height:auto}
+    #god-view-roadmap .bottom{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;margin-top:18px}
+    #god-view-roadmap .callout{border:1px solid rgba(126,166,210,.24);background:rgba(7,17,31,.68);border-radius:16px;padding:16px 18px}
+    #god-view-roadmap .callout strong{display:block;font-size:16px;margin-bottom:7px}
+    #god-view-roadmap .callout p{margin:0;color:#c5d5e7;line-height:1.55;font-size:14px}
+    #god-view-roadmap .callout.next{border-color:rgba(243,191,105,.45);background:linear-gradient(145deg,rgba(62,45,20,.65),rgba(12,21,34,.72))}
+    @media(max-width:720px){#god-view-roadmap .canvas{padding:22px 16px 20px}.bottom{grid-template-columns:1fr!important}#god-view-roadmap .subtitle{font-size:15px}}
+  </style>
+  <div class="canvas">
+    <div class="kicker">上帝视角 · 小白版</div>
+    <h1>我们已经走到哪里？下一步要证明什么？</h1>
+    <p class="subtitle">把系统想成一个“会学习工具的工坊”。现在已经证明它会使用和保存工具，接下来要证明它能自己找出该用什么工具、工具放在哪里，以及工具内部改变后还能继续工作。</p>
+    <div class="legend" aria-label="图例">
+      <span><i class="dot verified"></i>已经有实验支持</span>
+      <span><i class="dot pending"></i>下一步要验证</span>
+      <span><i class="dot future"></i>更远的研究问题</span>
+    </div>
+    <svg viewBox="0 0 1120 610" role="img" aria-label="从已验证能力到待验证路线的实验路线图">
+      <defs>
+        <linearGradient id="verifiedFill" x1="0" x2="1"><stop offset="0" stop-color="#123d36"/><stop offset="1" stop-color="#102a30"/></linearGradient>
+        <linearGradient id="pendingFill" x1="0" x2="1"><stop offset="0" stop-color="#49361d"/><stop offset="1" stop-color="#273044"/></linearGradient>
+        <linearGradient id="futureFill" x1="0" x2="1"><stop offset="0" stop-color="#2c234e"/><stop offset="1" stop-color="#20283f"/></linearGradient>
+        <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#78a9ff"/></marker>
+        <marker id="arrowAmber" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f3bf69"/></marker>
+      </defs>
+      <rect x="18" y="16" width="1084" height="578" rx="22" fill="rgba(5,13,24,.42)" stroke="rgba(130,170,214,.22)"/>
+      <text x="48" y="53" fill="#a9bed7" font-size="14" font-weight="700">第一层：已经证明“系统能用工具”</text>
+      <text x="48" y="290" fill="#a9bed7" font-size="14" font-weight="700">第二层：正在验证“系统能自己找工具和接口”</text>
+      <text x="48" y="487" fill="#a9bed7" font-size="14" font-weight="700">第三层：未来才问“能不能走向真实世界”</text>
+
+      <rect x="48" y="78" width="235" height="166" rx="16" fill="url(#verifiedFill)" stroke="#65d49b" stroke-width="1.5"/>
+      <circle cx="73" cy="105" r="9" fill="#65d49b"/>
+      <text x="93" y="111" fill="#b8f2d0" font-size="16" font-weight="800">已验证：模块能学习</text>
+      <text x="70" y="143" fill="#eef8f2" font-size="15" font-weight="700">复制、逆序、左移、加一、交换</text>
+      <text x="70" y="172" fill="#c4dcd3" font-size="13">每个小工具可以单独训练</text>
+      <text x="70" y="195" fill="#c4dcd3" font-size="13">并在新输入上给出正确结果</text>
+      <text x="70" y="224" fill="#65d49b" font-size="20" font-weight="850">单步任务：100%</text>
+
+      <line x1="283" y1="161" x2="334" y2="161" stroke="#78a9ff" stroke-width="3" marker-end="url(#arrowBlue)"/>
+      <rect x="350" y="78" width="235" height="166" rx="16" fill="url(#verifiedFill)" stroke="#65d49b" stroke-width="1.5"/>
+      <circle cx="375" cy="105" r="9" fill="#65d49b"/>
+      <text x="395" y="111" fill="#b8f2d0" font-size="16" font-weight="800">已验证：模块能组合</text>
+      <text x="372" y="143" fill="#eef8f2" font-size="15" font-weight="700">先逆序，再左移</text>
+      <text x="372" y="172" fill="#c4dcd3" font-size="13">系统把两个旧工具按顺序调用</text>
+      <text x="372" y="195" fill="#c4dcd3" font-size="13">完成训练时没见过的组合</text>
+      <text x="372" y="224" fill="#65d49b" font-size="20" font-weight="850">组合任务：100%</text>
+
+      <line x1="585" y1="161" x2="636" y2="161" stroke="#78a9ff" stroke-width="3" marker-end="url(#arrowBlue)"/>
+      <rect x="652" y="78" width="420" height="166" rx="16" fill="url(#verifiedFill)" stroke="#65d49b" stroke-width="1.5"/>
+      <circle cx="677" cy="105" r="9" fill="#65d49b"/>
+      <text x="697" y="111" fill="#b8f2d0" font-size="16" font-weight="800">已验证：新工具可以隔离生长</text>
+      <text x="674" y="143" fill="#eef8f2" font-size="15" font-weight="700">学新规则时，不必毁掉旧工具</text>
+      <text x="674" y="172" fill="#c4dcd3" font-size="13">复用旧模块，解释不了时新增隔离模块</text>
+      <text x="674" y="195" fill="#c4dcd3" font-size="13">20 个任务流中，旧能力仍然保留</text>
+      <text x="674" y="224" fill="#65d49b" font-size="20" font-weight="850">任务流：200/200</text>
+
+      <path d="M560 244 C560 270 560 270 560 300" fill="none" stroke="#f3bf69" stroke-width="3" marker-end="url(#arrowAmber)"/>
+      <rect x="48" y="313" width="300" height="143" rx="16" fill="url(#pendingFill)" stroke="#f3bf69" stroke-width="1.5"/>
+      <circle cx="73" cy="340" r="9" fill="#f3bf69"/>
+      <text x="93" y="346" fill="#ffe0a7" font-size="16" font-weight="800">下一步 1A：去掉特权信息</text>
+      <text x="70" y="377" fill="#fff4de" font-size="15" font-weight="700">不再用真实操作和人工逆函数</text>
+      <text x="70" y="405" fill="#e4d5b7" font-size="13">改用学到的模块完成前向计算</text>
+      <text x="70" y="430" fill="#f3bf69" font-size="14" font-weight="800">要证明：不是靠答案作弊</text>
+
+      <line x1="348" y1="384" x2="391" y2="384" stroke="#f3bf69" stroke-width="3" marker-end="url(#arrowAmber)"/>
+      <rect x="407" y="313" width="300" height="143" rx="16" fill="url(#pendingFill)" stroke="#f3bf69" stroke-width="1.5"/>
+      <circle cx="432" cy="340" r="9" fill="#f3bf69"/>
+      <text x="452" y="346" fill="#ffe0a7" font-size="16" font-weight="800">下一步 1B：自己找程序</text>
+      <text x="429" y="377" fill="#fff4de" font-size="15" font-weight="700">只给输入和最终答案</text>
+      <text x="429" y="405" fill="#e4d5b7" font-size="13">同时搜索已知工具的组合和新工具位置</text>
+      <text x="429" y="430" fill="#f3bf69" font-size="14" font-weight="800">要证明：不是人类提前告诉它</text>
+
+      <line x1="707" y1="384" x2="750" y2="384" stroke="#f3bf69" stroke-width="3" marker-end="url(#arrowAmber)"/>
+      <rect x="766" y="313" width="306" height="143" rx="16" fill="url(#pendingFill)" stroke="#f3bf69" stroke-width="1.5"/>
+      <circle cx="791" cy="340" r="9" fill="#f3bf69"/>
+      <text x="811" y="346" fill="#ffe0a7" font-size="16" font-weight="800">并行：L0 生命周期</text>
+      <text x="788" y="377" fill="#fff4de" font-size="15" font-weight="700">工具内部换了，功能还在吗？</text>
+      <text x="788" y="405" fill="#e4d5b7" font-size="13">重置、改宽度、剪枝，再测旧组合</text>
+      <text x="788" y="430" fill="#f3bf69" font-size="14" font-weight="800">要证明：身份来自契约</text>
+
+      <path d="M560 456 C560 482 560 482 560 510" fill="none" stroke="#a98af7" stroke-width="2.5" stroke-dasharray="7 7" marker-end="url(#arrowBlue)"/>
+      <rect x="48" y="519" width="330" height="54" rx="13" fill="url(#futureFill)" stroke="#a98af7"/>
+      <text x="70" y="542" fill="#d9cfff" font-size="15" font-weight="800">远期 2B：不可逆操作</text>
+      <text x="70" y="562" fill="#c8bde9" font-size="12">sort、max、去重，逼近真实计算</text>
+      <rect x="395" y="519" width="330" height="54" rx="13" fill="url(#futureFill)" stroke="#a98af7"/>
+      <text x="417" y="542" fill="#d9cfff" font-size="15" font-weight="800">远期 2A：变长度输入</text>
+      <text x="417" y="562" fill="#c8bde9" font-size="12">训练 3–8，测试 10–15</text>
+      <rect x="742" y="519" width="330" height="54" rx="13" fill="url(#futureFill)" stroke="#a98af7"/>
+      <text x="764" y="542" fill="#d9cfff" font-size="15" font-weight="800">更远：真实任务与连续接口</text>
+      <text x="764" y="562" fill="#c8bde9" font-size="12">自然语言、代码、潜在向量模块</text>
+    </svg>
+    <div class="bottom">
+      <div class="callout"><strong>一句话结论</strong><p>我们已经证明了“模块可以学习、组合、隔离生长”。还要证明“系统能自己发现模块的位置、摆脱人工逆函数，并在模块内部变化后保持功能”。</p></div>
+      <div class="callout next"><strong>最短验证路线</strong><p>P0 修正评价 → 1A 去掉真实逆 → 1B 自己搜程序 → L0 测模块身份 → 再进入不可逆、变长度和真实任务。</p></div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,19 @@
+﻿'use strict';
+// 5A: independent supervised basic-rule baselines. No growth or task sharing.
+const fs = require('fs'), crypto = require('crypto'), path = require('path');
+const output = process.argv[2] || 'runs/phase5/5a-v1';
+if (fs.existsSync(output)) throw Error('Output already exists: ' + output);
+fs.mkdirSync(output, {recursive:true});
+const cfg = {version:'5a-v1', seeds:[501,502,503,504,505,506,507,508,509,510], alphabet:5, length:4, hidden:32, train:400, validation:100, test:125, epochs:30, checks:[1,2,5,10,20,30], learning_rate:0.035, threshold:0.95, rules:['copy','reverse','substitute'], split_seed:55501, shuffle_seed_offset:100000, evaluation:'exact whole sequence and per-token accuracy', selection:'first validation checkpoint >= 0.95 sequence accuracy; otherwise final checkpoint', code_sha256:crypto.createHash('sha256').update(fs.readFileSync(__filename)).digest('hex')};
+fs.writeFileSync(path.join(output,'protocol.json'), JSON.stringify(cfg,null,2));
+function rng(seed){let x=seed>>>0;return ()=>{x=(x+0x6D2B79F5)|0;let t=Math.imul(x^(x>>>15),1|x);t=(t+Math.imul(t^(t>>>7),61|t))^t;return ((t^(t>>>14))>>>0)/4294967296;};}
+function shuffle(a,r){for(let i=a.length-1;i>0;i--){let j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+const all=[]; for(let n=0;n<625;n++){let k=n,s=[];for(let i=0;i<4;i++){s.push(k%5);k=Math.floor(k/5);} all.push(s);}
+shuffle(all,rng(cfg.split_seed)); const sets={train:all.slice(0,400),validation:all.slice(400,500),test:all.slice(500)};
+function target(x,rule){return rule==='copy'?x:rule==='reverse'?[...x].reverse():x.map(v=>(v+1)%5);}
+function model(seed){const r=rng(seed);const a=new Float64Array(32*20),b=new Float64Array(32),c=new Float64Array(20*32),d=new Float64Array(20);for(let i=0;i<a.length;i++)a[i]=(r()*2-1)*Math.sqrt(6/52);for(let i=0;i<c.length;i++)c[i]=(r()*2-1)*Math.sqrt(6/52);return {a,b,c,d};}
+function forward(m,x){let h=new Float64Array(32),o=new Float64Array(20);for(let j=0;j<32;j++){let z=m.b[j];for(let p=0;p<4;p++)z+=m.a[j*20+p*5+x[p]];h[j]=Math.tanh(z);}for(let q=0;q<20;q++){let z=m.d[q];for(let j=0;j<32;j++)z+=m.c[q*32+j]*h[j];o[q]=z;}return {h,o};}
+function learn(m,x,y){const {h,o}=forward(m,x), grad=new Float64Array(20),dh=new Float64Array(32);for(let p=0;p<4;p++){let max=-Infinity,sum=0;for(let v=0;v<5;v++) max=Math.max(max,o[p*5+v]);for(let v=0;v<5;v++)sum+=Math.exp(o[p*5+v]-max);for(let v=0;v<5;v++){let q=p*5+v;grad[q]=(Math.exp(o[q]-max)/sum-(v===y[p]?1:0))/4;}}for(let j=0;j<32;j++){let z=0;for(let q=0;q<20;q++)z+=m.c[q*32+j]*grad[q];dh[j]=z*(1-h[j]*h[j]);}for(let q=0;q<20;q++){m.d[q]-=cfg.learning_rate*grad[q];for(let j=0;j<32;j++)m.c[q*32+j]-=cfg.learning_rate*grad[q]*h[j];}for(let j=0;j<32;j++){m.b[j]-=cfg.learning_rate*dh[j];for(let p=0;p<4;p++)m.a[j*20+p*5+x[p]]-=cfg.learning_rate*dh[j];}}
+function evaluate(m,data,rule){let exact=0,correct=0;for(const x of data){const y=target(x,rule),o=forward(m,x).o;let ok=true;for(let p=0;p<4;p++){let best=0;for(let v=1;v<5;v++)if(o[p*5+v]>o[p*5+best])best=v;if(best===y[p])correct++;else ok=false;}if(ok)exact++;}return {sequence:exact/data.length,token:correct/(data.length*4)};}
+const result=[];for(const seed of cfg.seeds){for(const rule of cfg.rules){const m=model(seed),r=rng(seed+cfg.shuffle_seed_offset),history=[];let selected=null;for(let epoch=1;epoch<=cfg.epochs;epoch++){for(const x of shuffle([...sets.train],r))learn(m,x,target(x,rule));if(cfg.checks.includes(epoch)){let validation=evaluate(m,sets.validation,rule);history.push({epoch,examples:epoch*sets.train.length,validation});if(!selected && (validation.sequence>=cfg.threshold || epoch===cfg.epochs)){selected={epoch,examples:epoch*sets.train.length,validation,test:evaluate(m,sets.test,rule)};}}}result.push({seed,rule,history,selected});console.log(seed,rule,JSON.stringify(selected));}}
+fs.writeFileSync(path.join(output,'results.json'),JSON.stringify({config:cfg,results:result},null,2));

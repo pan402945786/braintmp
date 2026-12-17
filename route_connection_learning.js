@@ -1,0 +1,29 @@
+﻿'use strict';
+const fs=require('fs'),crypto=require('crypto'),assert=require('assert/strict');
+const {dataset,digest}=require('./route_differentiation_core');const {DifferentiationPredictor,score}=require('./route_differentiation_model');
+const {streamBook}=require('./route_coexistence_core');const {seedFor}=require('./route_growth_trial');const {RNG}=require('./ten_neuron_context_experiment');
+const {corr}=require('./route_connection_diagnostic');
+const input='runs/adaptive-growth/4f-v1-development',out='runs/adaptive-growth/4g-cd-v1';
+const groups=['K','S','R','U','H','I','DR','DU','DI','DF'],points=[0,1,4,8,16,32,64],eta=.015;
+const read=f=>JSON.parse(fs.readFileSync(f)),hash=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex'),mean=x=>x.reduce((a,b)=>a+b,0)/x.length;
+const modelOf=x=>Object.assign(Object.create(DifferentiationPredictor.prototype),structuredClone(x));
+function selection(model,data){const x=Array.from({length:16},()=>[]),y=Array.from({length:16},()=>[]),u=Array(16).fill(0);for(const ep of data){const {hidden}=model.forward(ep);for(let t=1;t<12;t++)for(let k=0;k<16;k++){let d=k>>2,s=k%4,a=hidden[t-1][s];x[k].push(a);y[k].push(hidden[t][d]);u[k]+=Math.abs(model.recurrentWeights[d][s]*a);}}
+ const base=score(model,data);return u.map((v,k)=>{let d=k>>2,s=k%4,w=model.recurrentWeights[d][s];model.recurrentWeights[d][s]=0;let z;try{z=score(model,data);}finally{model.recurrentWeights[d][s]=w;}return {k,U:v/x[k].length,H:Math.abs(corr(x[k],y[k])??0),I:z.loss-base.loss};});}
+function rank(edges,key,descending){return [...edges].sort((a,b)=>(descending?b[key]-a[key]:a[key]-b[key])||a.k-b.k).slice(0,4).map(e=>e.k);}
+function applyStep(model,episode,method,selected){const before=selected.map(k=>model.recurrentWeights[k>>2][k%4]);model.trainEpisode(episode,method==='S'?eta*.25:eta);if(['R','U','H','I'].includes(method))selected.forEach((k,i)=>{let d=k>>2,s=k%4;model.recurrentWeights[d][s]=before[i]+.1*(model.recurrentWeights[d][s]-before[i]);});if(method==='DF')selected.forEach(k=>{model.recurrentWeights[k>>2][k%4]=0;});}
+function runSeed(seed,old){let ledger={},used=new Set([seed,...Object.values(old.streams)]);const stream=key=>{if(!(key in ledger)){const v=seedFor(seed,`4G-CD:v1:${key}`);assert(!used.has(v));used.add(v);ledger[key]=v;}return ledger[key];};
+ const select=dataset(stream,'old-selection','A',400,.6),test=Object.fromEntries(['A','C'].map(t=>[t,dataset(stream,'test',t,400,.6)]));
+ const sb=streamBook(seed);const training=Array.from({length:64},(_,i)=>dataset(sb.stream,`train:next:${i+1}`,'C',60,.6));assert.deepEqual(training.map(digest),old.dataHashes.training.C);
+ const base=modelOf(old.oldFinal),sourceHash=digest(base),edges=selection(base,select);assert.equal(digest(base),sourceHash);
+ let rng=new RNG(stream('random-edges')),order=Array.from({length:16},(_,i)=>i);for(let i=15;i>0;i--){let j=rng.int(0,i);[order[i],order[j]]=[order[j],order[i]];}
+ const selected={K:[],S:[],R:order.slice(0,4),U:rank(edges,'U',true),H:rank(edges,'H',true),I:rank(edges,'I',true),DR:order.slice(0,4),DU:rank(edges,'U',false),DI:rank(edges,'I',false),DF:rank(edges,'U',false)};
+ const evaluations=m=>({A:score(m,test.A),C:score(m,test.C)}),before=evaluations(base),arms={};
+ for(const g of groups){const m=modelOf(old.oldFinal),chosen=selected[g];if(g.startsWith('D'))for(const k of chosen)m.recurrentWeights[k>>2][k%4]=0;
+ const curve=[{window:0,...evaluations(m)}];for(let w=1;w<=64;w++){for(const episode of training[w-1])applyStep(m,episode,g,chosen);if(points.includes(w))curve.push({window:w,...evaluations(m)});}
+ assert.equal(m.activeNeurons,4);assert.equal(curve.length,points.length);arms[g]={selected:chosen,curve,finalModel:structuredClone(m)};}
+ return {seed,stable:old.stable,sourceHash,ledger,hashes:{select:digest(select),testA:digest(test.A),testC:digest(test.C),training:training.map(digest)},edges,before,arms};}
+const dual=p=>p.A.accuracy>=.9&&p.C.accuracy>=.9;
+function summarize(rows){const result={};for(const [label,pop] of [['all',rows],['stable',rows.filter(r=>r.stable)]]){const output={};for(const g of groups){const k=pop.map(r=>r.arms.K.curve.at(-1));const v=pop.map(r=>r.arms[g].curve.at(-1));let cells={both:0,onlyGroup:0,onlyK:0,neither:0};v.forEach((p,i)=>{let a=dual(p),b=dual(k[i]);cells[a&&b?'both':a?'onlyGroup':b?'onlyK':'neither']++;});const pre=pop.map(r=>r.arms[g].curve[0]);output[g]={dual:v.filter(dual).length,A:mean(v.map(x=>x.A.accuracy)),C:mean(v.map(x=>x.C.accuracy)),lossA:mean(v.map(x=>x.A.loss)),lossC:mean(v.map(x=>x.C.loss)),resetLossA:mean(pre.map((x,i)=>x.A.loss-pop[i].before.A.loss)),resetAccuracyA:mean(pre.map((x,i)=>x.A.accuracy-pop[i].before.A.accuracy)),cells};}result[label]={n:pop.length,groups:output};}return result;}
+function main(){assert(!fs.existsSync(out));const p=read(`${input}/protocol.json`);const sources=['experiment_4g_cd.md','route_connection_learning.js','route_connection_diagnostic.js','route_coexistence_core.js','route_differentiation_model.js','route_differentiation_core.js','route_growth_trial.js','ten_neuron_context_experiment.js'];const protocol={version:'4G-CD:v1',seeds:p.seedList,groups,points,sourceHashes:Object.fromEntries(sources.map(f=>[f,hash(f)])),inputProtocolHash:hash(`${input}/protocol.json`),inputHashes:Object.fromEntries(p.seedList.map(s=>[s,hash(`${input}/seed-${s}.json`)]))};fs.mkdirSync(out);fs.writeFileSync(`${out}/protocol.json`,JSON.stringify(protocol,null,2));
+ const rows=p.seedList.map((s,i)=>{let r=runSeed(s,read(`${input}/seed-${s}.json`));console.log(`${i+1}/40 ${s}`);return r;});assert.equal(rows.filter(r=>r.stable).length,36);for(const f of sources)assert.equal(hash(f),protocol.sourceHashes[f]);fs.writeFileSync(`${out}/rows.json`,JSON.stringify(rows,null,2));fs.writeFileSync(`${out}/summary.json`,JSON.stringify(summarize(rows),null,2));}
+if(require.main===module)main();module.exports={runSeed,summarize,applyStep,selection,rank,groups,dual};

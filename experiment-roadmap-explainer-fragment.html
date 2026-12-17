@@ -1,0 +1,252 @@
+<style>
+
+  :root {
+    --bg: #08111f;
+    --panel: #0e1a2c;
+    --panel-2: #12233a;
+    --line: #2b4564;
+    --text: #edf4ff;
+    --muted: #9eb2ca;
+    --cyan: #68d5e8;
+    --blue: #78a9ff;
+    --green: #67d39a;
+    --amber: #f4bd68;
+    --red: #f07882;
+    --violet: #b99cff;
+    --shadow: 0 18px 45px rgba(0,0,0,.24);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(circle at 15% 0%, #162b49 0, var(--bg) 44%, #060b14 100%);
+    color: var(--text);
+    font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+    line-height: 1.5;
+  }
+  .page { max-width: 1180px; margin: 0 auto; padding: 28px 22px 44px; }
+  .eyebrow { color: var(--cyan); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; }
+  h1 { margin: 7px 0 8px; font-size: clamp(30px, 5vw, 54px); line-height: 1.05; letter-spacing: -.04em; }
+  .lead { max-width: 810px; color: #c9d8eb; font-size: clamp(16px, 2vw, 20px); margin: 0 0 24px; }
+  .summary {
+    display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin: 24px 0 28px;
+  }
+  .metric, .panel { background: linear-gradient(145deg, rgba(20,39,64,.94), rgba(10,22,38,.94)); border: 1px solid rgba(112,161,213,.24); box-shadow: var(--shadow); border-radius: 18px; }
+  .metric { padding: 16px 17px; min-height: 120px; }
+  .metric .value { font-size: 30px; font-weight: 800; letter-spacing: -.04em; margin: 5px 0 1px; }
+  .metric .label { color: var(--muted); font-size: 13px; }
+  .metric.good .value { color: var(--green); }
+  .metric.warn .value { color: var(--amber); }
+  .metric.info .value { color: var(--cyan); }
+  .metric.alert .value { color: var(--red); }
+  .panel { padding: 22px; margin-top: 18px; }
+  .panel h2 { font-size: 20px; margin: 0 0 5px; letter-spacing: -.02em; }
+  .panel h3 { font-size: 15px; margin: 0 0 7px; }
+  .sub { margin: 0 0 16px; color: var(--muted); font-size: 14px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+  button { font: inherit; color: inherit; }
+  .tab, .stage-btn { border: 1px solid rgba(122,163,207,.3); background: rgba(11,27,47,.8); color: #cbd9eb; border-radius: 999px; padding: 9px 14px; cursor: pointer; transition: .18s ease; }
+  .tab:hover, .stage-btn:hover { border-color: var(--cyan); color: white; transform: translateY(-1px); }
+  .tab.active, .stage-btn.active { background: rgba(104,213,232,.14); border-color: var(--cyan); color: white; box-shadow: 0 0 0 3px rgba(104,213,232,.08); }
+  .two-col { display: grid; grid-template-columns: 1.08fr .92fr; gap: 16px; align-items: stretch; }
+  .explain { background: rgba(6,16,30,.47); border-radius: 14px; padding: 16px; min-height: 210px; }
+  .explain p { margin: 7px 0; color: #c5d3e5; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 9px; }
+  .pill.green { color: #b9f5d2; background: rgba(103,211,154,.14); }
+  .pill.amber { color: #ffe1a9; background: rgba(244,189,104,.14); }
+  .pill.red { color: #ffc0c4; background: rgba(240,120,130,.14); }
+  .flow-wrap { overflow-x: auto; padding-bottom: 5px; }
+  .flow { min-width: 840px; display: grid; grid-template-columns: 1.1fr .18fr 1fr .18fr 1fr .18fr 1fr; align-items: center; gap: 9px; }
+  .box { min-height: 110px; padding: 13px; border-radius: 14px; border: 1px solid rgba(122,163,207,.32); background: #0b1a2d; position: relative; }
+  .box .small { color: var(--muted); font-size: 12px; display: block; margin-bottom: 4px; }
+  .box strong { display: block; font-size: 16px; }
+  .box em { display: block; color: #cad7e8; font-size: 13px; font-style: normal; margin-top: 7px; }
+  .box.input { border-color: rgba(120,169,255,.62); }
+  .box.known { border-color: rgba(103,211,154,.62); }
+  .box.unknown { border-color: rgba(244,189,104,.75); background: linear-gradient(145deg, #302818, #171b24); }
+  .arrow { color: var(--cyan); font-size: 26px; text-align: center; }
+  .route-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .route { padding: 15px; border-radius: 14px; background: rgba(5,15,28,.48); border: 1px solid rgba(122,163,207,.22); }
+  .route-title { display: flex; align-items: center; gap: 8px; font-weight: 750; margin-bottom: 10px; }
+  .route-title .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  .route.good .dot { background: var(--green); box-shadow: 0 0 14px rgba(103,211,154,.75); }
+  .route.bad .dot { background: var(--amber); box-shadow: 0 0 14px rgba(244,189,104,.7); }
+  .route .sequence { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; color: #d9e6f5; font-family: "Cascadia Code", Consolas, monospace; font-size: 13px; }
+  .route .node { padding: 7px 9px; border-radius: 8px; background: #17283e; border: 1px solid rgba(136,175,218,.25); }
+  .route .result { margin-top: 11px; color: var(--muted); font-size: 13px; }
+  .stage-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0 18px; }
+  .stage-btn { border-radius: 12px; padding: 10px 12px; text-align: left; min-width: 132px; }
+  .stage-btn b { display: block; font-size: 13px; color: white; }
+  .stage-btn span { display: block; color: var(--muted); font-size: 11px; margin-top: 3px; }
+  .stage-content { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .stage-card { background: rgba(6,16,30,.48); border-radius: 14px; padding: 16px; min-height: 195px; }
+  .stage-card ul { margin: 8px 0 0; padding-left: 20px; color: #c8d6e8; }
+  .stage-card li { margin: 6px 0; }
+  .gate { margin-top: 14px; padding: 12px 14px; border-radius: 11px; background: rgba(104,213,232,.08); border-left: 3px solid var(--cyan); color: #d5e8f7; }
+  .plan { display: grid; grid-template-columns: repeat(7, minmax(130px,1fr)); gap: 9px; align-items: stretch; overflow-x: auto; padding-bottom: 4px; }
+  .plan-step { min-width: 130px; min-height: 130px; padding: 13px; border-radius: 13px; border: 1px solid rgba(122,163,207,.26); background: #0b1a2d; }
+  .plan-step .num { color: var(--cyan); font-size: 12px; font-weight: 800; }
+  .plan-step strong { display: block; margin-top: 5px; font-size: 14px; }
+  .plan-step span { display: block; color: var(--muted); font-size: 12px; margin-top: 8px; }
+  .plan-step.done { border-color: rgba(103,211,154,.55); }
+  .plan-step.next { border-color: rgba(244,189,104,.75); background: linear-gradient(145deg, #2b2519, #101b2b); }
+  .plan-step.later { border-color: rgba(185,156,255,.38); }
+  .footer-note { color: var(--muted); font-size: 13px; margin-top: 17px; }
+  @media (max-width: 850px) {
+    .summary { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .two-col, .stage-content, .route-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 470px) {
+    .page { padding: 20px 13px 32px; }
+    .summary { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .metric { padding: 12px; min-height: 104px; }
+    .metric .value { font-size: 24px; }
+    .panel { padding: 16px; }
+  }
+
+</style>
+<main class="page">
+  <div class="eyebrow">实验路线图 · 2026-12-16</div>
+  <h1>从“能做对”到“真的学会”</h1>
+  <p class="lead">当前系统已经能复用学到的模块完成任务，但还没有证明自己发现了真实的程序结构。下面用一张图把已完成的部分、还没解决的部分和下一步实验连起来。</p>
+
+  <section class="summary" aria-label="当前关键结果">
+    <div class="metric good"><div class="label">5F 验证集</div><div class="value">10/10</div><div class="label">行为正确</div></div>
+    <div class="metric good"><div class="label">5F 未见上下文</div><div class="value">10/10</div><div class="label">组合仍然正确</div></div>
+    <div class="metric alert"><div class="label">真实位置匹配</div><div class="value">0/10</div><div class="label">位置存在等价解</div></div>
+    <div class="metric info"><div class="label">5E 任务流</div><div class="value">200/200</div><div class="label">复用优先控制器</div></div>
+  </section>
+
+  <section class="panel">
+    <h2>一、当前实验到底在做什么</h2>
+    <p class="sub">系统试图从“输入 → 最终答案”中推断一个缺失模块，并把它放回已知模块组成的程序里。</p>
+    <div class="flow-wrap" aria-label="当前实验流程图">
+      <div class="flow">
+        <div class="box input"><span class="small">给系统</span><strong>输入序列</strong><em>[x₀, x₁, x₂, x₃]</em></div>
+        <div class="arrow">→</div>
+        <div class="box known"><span class="small">已知模块</span><strong>前缀 / 后缀</strong><em>reverse、left、increment…</em></div>
+        <div class="arrow">→</div>
+        <div class="box unknown"><span class="small">要学的新模块</span><strong>swap23</strong><em>交换中间两个位置</em></div>
+        <div class="arrow">→</div>
+        <div class="box input"><span class="small">系统看到</span><strong>最终答案</strong><em>只看输出，不看中间过程</em></div>
+      </div>
+    </div>
+    <div class="route-grid">
+      <div class="route good">
+        <div class="route-title"><span class="dot"></span>已经证明的能力</div>
+        <div class="sequence"><span class="node">输入</span><span>→</span><span class="node">未知模块</span><span>→</span><span class="node">答案</span></div>
+        <div class="result">学到的模块可以在新的前缀、后缀和组合任务中复用。它不是只记住一条训练样本。</div>
+      </div>
+      <div class="route bad">
+        <div class="route-title"><span class="dot"></span>还没有证明的能力</div>
+        <div class="sequence"><span class="node">输入</span><span>→</span><span class="node">哪个位置？</span><span>→</span><span class="node">哪个程序？</span><span>→</span><span class="node">答案</span></div>
+        <div class="result">目前已知操作顺序由任务配置直接提供，残差构造还调用真实操作和人工逆函数。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>二、为什么“真实位置 0/10”不等于实验失败</h2>
+    <p class="sub">有些不同的内部程序，对所有输入都会给出相同答案。最终答案监督无法区分它们。</p>
+    <div class="two-col">
+      <div class="explain">
+        <span class="pill amber">同一个外部结果</span>
+        <h3>两条路线都得到同一个答案</h3>
+        <p><b>路线 A</b>　reverse → swap23</p>
+        <p><b>路线 B</b>　swap23 → reverse</p>
+        <p>因为这两个操作在这个输入空间里可交换，所以系统选中了位置 0，但位置 1 也完全正确。</p>
+      </div>
+      <div class="explain">
+        <span class="pill green">正确的评价方式</span>
+        <h3>分三层看结果</h3>
+        <p>① 最终答案是否正确。</p>
+        <p>② 候选程序是否与真实程序外延等价。</p>
+        <p>③ 在改变前后文、屏蔽模块、替换中间结果后，模块是否仍表现出它声明的功能。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>三、下一步实验会逐层拆掉哪些“特权信息”</h2>
+    <p class="sub">点击下面的阶段，查看这一阶段解除什么限制、怎么测试、通过后意味着什么。</p>
+    <div class="stage-buttons" role="tablist" aria-label="实验阶段">
+      <button class="stage-btn active" type="button" data-stage="p0"><b>P0</b><span>修正指标</span></button>
+      <button class="stage-btn" type="button" data-stage="a0"><b>1A-0</b><span>用学到的模块</span></button>
+      <button class="stage-btn" type="button" data-stage="a1"><b>1A-1</b><span>前向联合训练</span></button>
+      <button class="stage-btn" type="button" data-stage="b1"><b>1B</b><span>联合结构搜索</span></button>
+      <button class="stage-btn" type="button" data-stage="l0"><b>L0</b><span>生命周期测试</span></button>
+      <button class="stage-btn" type="button" data-stage="b2"><b>2B</b><span>不可逆操作</span></button>
+      <button class="stage-btn" type="button" data-stage="a2"><b>2A</b><span>变长度输入</span></button>
+    </div>
+    <div class="stage-content" aria-live="polite">
+      <div class="stage-card" id="stage-left"></div>
+      <div class="stage-card" id="stage-right"></div>
+    </div>
+    <div class="gate" id="stage-gate"></div>
+  </section>
+
+  <section class="panel">
+    <h2>四、完整路线</h2>
+    <p class="sub">绿色是已经有证据的基础，黄色是最近要做的关键验证，紫色是更远的研究问题。</p>
+    <div class="plan" aria-label="实验路线时间顺序">
+      <div class="plan-step done"><div class="num">已完成</div><strong>模块组合</strong><span>已知模块可以按顺序复用。</span></div>
+      <div class="plan-step done"><div class="num">已完成</div><strong>隔离式生长</strong><span>新增模块可以保留旧能力。</span></div>
+      <div class="plan-step next"><div class="num">现在</div><strong>去掉符号逆</strong><span>让残差经过学到的模块。</span></div>
+      <div class="plan-step next"><div class="num">随后</div><strong>联合搜程序</strong><span>不再给出 known 序列。</span></div>
+      <div class="plan-step later"><div class="num">下一阶段</div><strong>不可逆操作</strong><span>加入 sort、max、deduplicate。</span></div>
+      <div class="plan-step later"><div class="num">下一阶段</div><strong>变长度</strong><span>训练 3–8，测试 10–15。</span></div>
+      <div class="plan-step later"><div class="num">长期</div><strong>潜在接口</strong><span>检验连续表征能否保持契约。</span></div>
+    </div>
+    <p class="footer-note">最短判断路径是 P0 → 1A-0 → 1A-1 → 非交换任务确认 → L0 → 1B。只有这条链通过，才值得把任务规模和输入长度继续扩大。</p>
+  </section>
+</main>
+<script>
+  const stages = {
+    p0: {
+      left: '<span class="pill amber">先修正尺子</span><h3>解除什么限制</h3><ul><li>不再把“等价位置”误报为失败。</li><li>把行为、外延等价和反事实结构分开。</li><li>加入 reverse、left、swap 等非交换任务。</li></ul>',
+      right: '<span class="pill green">怎样算通过</span><h3>实验输出</h3><ul><li>全输入空间比较候选程序。</li><li>报告等价类，而不是只报告一个位置。</li><li>锁定协议、种子、候选顺序和重放结果。</li></ul>',
+      gate: '<b>这一阶段的意义</b>　先确认我们测量的是“学会了什么”，避免把评价错误当成模型失败。'
+    },
+    a0: {
+      left: '<span class="pill amber">解除第一项特权</span><h3>残差不再调用真实操作</h3><ul><li>用 <code>ms[op].predict()</code> 执行已知模块。</li><li>先保留人工 inv()，把误差来源单独测出来。</li><li>比较真实操作、学到操作和学到逆模块三种对照。</li></ul>',
+      right: '<span class="pill green">怎样算通过</span><h3>模块误差不破坏残差</h3><ul><li>已知模块在全输入集达到 100%。</li><li>非交换任务的整序列准确率至少 99%。</li><li>残差训练路径完全不读取 truePos。</li></ul>',
+      gate: '<b>如果这里失败</b>　先修模块调用接口，不进入更复杂的结构搜索。'
+    },
+    a1: {
+      left: '<span class="pill amber">真正去掉人工逆</span><h3>改成前向联合训练</h3><ul><li>前缀模块冻结，未知模块可训练。</li><li>后缀模块冻结，但梯度穿过后缀传播。</li><li>用 soft symbol 传递中间状态，不能用 argmax 截断梯度。</li></ul>',
+      right: '<span class="pill green">怎样算通过</span><h3>既能学会又能复用</h3><ul><li>非交换任务验证准确率达到 100%。</li><li>未见上下文达到至少 95%。</li><li>后缀参数不变，未知模块梯度明确大于零。</li></ul>',
+      gate: '<b>这是当前最关键的门</b>　它直接检验系统是否还依赖“所有操作可逆且逆已知”。'
+    },
+    b1: {
+      left: '<span class="pill amber">解除程序结构特权</span><h3>只给输入和最终答案</h3><ul><li>不再提供 task.known。</li><li>规划器同时搜索已知操作组合和未知模块位置。</li><li>先做穷举上界，再比较束宽 8、16、32。</li></ul>',
+      right: '<span class="pill green">怎样算通过</span><h3>避免把整段任务塞进新模块</h3><ul><li>未知模块必须通过未见前后文测试。</li><li>已知组合任务不能被误报成新模块。</li><li>同时报告准确率和搜索成本。</li></ul>',
+      gate: '<b>这一阶段的真正问题</b>　系统能否找到可复用的缺失模块，而不是只找到一个能完成当前任务的黑箱。'
+    },
+    l0: {
+      left: '<span class="pill amber">检验模块身份</span><h3>内部可以变化吗</h3><ul><li>随机重置后蒸馏。</li><li>改变隐藏层宽度。</li><li>剪枝后局部再生。</li><li>不重训下游模块，检查组合程序保持率。</li></ul>',
+      right: '<span class="pill green">怎样算通过</span><h3>契约比参数更重要</h3><ul><li>旧组合保持率至少 95%。</li><li>最多用 1% 锚点样本恢复。</li><li>模块 ID 和调用关系不需要重新规划。</li></ul>',
+      gate: '<b>这对应“神经元换了，人还是那个人”</b>　这里先在离散接口上检验，再考虑连续潜在接口。'
+    },
+    b2: {
+      left: '<span class="pill amber">解除可逆性特权</span><h3>加入不可逆操作</h3><ul><li>加入 sort、max、deduplicate。</li><li>固定长度，避免同时引入变长度变量。</li><li>所有训练使用前向联合训练。</li></ul>',
+      right: '<span class="pill green">怎样算通过</span><h3>区分可识别和不可识别</h3><ul><li>可识别任务中恢复行为等价模块。</li><li>天然不可区分的任务按外延等价评分。</li><li>不调用 inv()，不使用真实中间状态。</li></ul>',
+      gate: '<b>这一阶段的意义</b>　从“符号可逆玩具”推进到更接近真实计算的操作。'
+    },
+    a2: {
+      left: '<span class="pill amber">解除固定长度特权</span><h3>测试长度外推</h3><ul><li>训练长度 3–8。</li><li>测试长度 10–15。</li><li>比较固定位置 MLP 和 Transformer / 位置无关结构。</li></ul>',
+      right: '<span class="pill green">怎样算通过</span><h3>模块身份不依赖位置数量</h3><ul><li>20 个确认种子达到规定准确率。</li><li>随机测试平均至少 95%。</li><li>模块库不因长度变化而重新命名或手工路由。</li></ul>',
+      gate: '<b>这一步放在后面</b>　先把残差和结构推断稳定下来，再引入长度泛化，结果更容易解释。'
+    }
+  };
+  const left = document.getElementById('stage-left');
+  const right = document.getElementById('stage-right');
+  const gate = document.getElementById('stage-gate');
+  document.querySelectorAll('.stage-btn').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('.stage-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const s = stages[btn.dataset.stage];
+    left.innerHTML = s.left;
+    right.innerHTML = s.right;
+    gate.innerHTML = s.gate;
+  }));
+  document.querySelector('.stage-btn.active').click();
+</script>
